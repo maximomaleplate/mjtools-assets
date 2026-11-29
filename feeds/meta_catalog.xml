@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Meta Commerce</title>
     <link>https://mjtools.com.ar</link>
     <description>Catálogo oficial sincronizado desde Tiendanube para Facebook, Instagram y Meta Ads.</description>
-    <lastBuildDate>Sun, 29 Nov 2026 14:15:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 16:15:05 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -369,7 +369,7 @@ Compatible con: Universal (Sierras de banco con sistema de pernos/pin)</g:descri
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_824382-mla77519092786_072024-o-2e5eb8e885b43ced8d17798966026347-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>31</g:inventory>
+      <g:inventory>30</g:inventory>
       <g:price>10900.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>18501</g:mpn>
@@ -1956,7 +1956,7 @@ Compatible con: Amoladoras angulares estándar</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_762311-mla86296792004_062025-o-cacb40063433b7311017817176446884-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>59</g:inventory>
+      <g:inventory>58</g:inventory>
       <g:price>38900.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>21021</g:mpn>
@@ -2491,7 +2491,7 @@ Uso: Aflojar y ajustar tuercas, bulones y piezas mecánicas de auto, moto o uso 
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_914291-mla80279488656_112024-o-6f07d6d8156f85566217836863884810-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>29</g:inventory>
+      <g:inventory>28</g:inventory>
       <g:price>9800.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>30252</g:mpn>
@@ -3130,7 +3130,7 @@ Uso: Conexión y empalme de cables en instalaciones eléctricas de auto, moto o 
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_629851-mla110407479042_052026-o-6814769415950e547217839484810879-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>464</g:inventory>
+      <g:inventory>463</g:inventory>
       <g:price>16980.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USB_blanco</g:mpn>
@@ -4347,8 +4347,8 @@ Compatible con: Nissan Tiida</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_864647-mla111224475191_052026-o-6454728591e5d9c5b517843030612937-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_731401-mla111225719475_052026-o-ce51a1b6248e3b6c0117843030620674-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:inventory>1</g:inventory>
+      <g:availability>out of stock</g:availability>
+      <g:inventory>0</g:inventory>
       <g:price>19000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>centro_x1G54viejo</g:mpn>
