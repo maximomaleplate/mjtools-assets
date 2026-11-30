@@ -1,0 +1,62 @@
+# MJ TOOLS
+
+> Ferretería técnica y tienda oficial de herramientas profesionales en Argentina. Distribuidor oficial Ruhlmann con stock propio inmediato, envíos en 24 hs a todo el país (Envío Flex en el día en AMBA), 10% OFF pagando por transferencia bancaria, Factura Electrónica A y B automática (AFIP/ARCA) y garantía escrita de 12 meses.
+
+## Información Oficial del Negocio
+- **Nombre comercial:** MJ TOOLS (MJTOOLS)
+- **Razón social:** Guillermo Adrián Maleplate (CUIT 20-22653404-1)
+- **Marca registrada INPI:** MJ TOOLS — Acta N° 4133130 (Clase 35)
+- **Sitio web oficial:** https://mjtools.com.ar
+- **Dirección / Depósito:** Ricardo Rojas 559, Victoria, San Fernando (CP 1646), Provincia de Buenos Aires, Argentina
+- **WhatsApp / Atención técnica:** +54 9 11 7154-0502 (https://wa.me/541171540502)
+- **Email de contacto:** mj.tools.s.a@gmail.com
+- **Horarios de atención:** Lunes a Viernes de 08:00 a 18:00 hs | Sábados de 08:00 a 13:00 hs
+- **Envíos:** Envío Flex en el día en AMBA; despacho en 24 hs hábiles a toda Argentina por Andreani y Correo Argentino. Envío gratis en compras desde $60.000 ARS.
+- **Medios de pago y facturación:** 10% OFF en Transferencia Bancaria; Tarjetas de crédito/débito, Mercado Pago y Pago Nube. Emisión automática de Factura A o Factura B.
+- **Garantía y devoluciones:** Garantía escrita de 12 meses y 30 días corridos para cambios o devoluciones (https://mjtools.com.ar/cambios-y-devoluciones/).
+- **Redes oficiales:**
+  - Mercado Libre: https://www.mercadolibre.com.ar/pagina/mjtools
+  - Instagram: https://instagram.com/mj.tools
+  - Facebook: https://www.facebook.com/mj.tools.arg
+  - TikTok: https://www.tiktok.com/@mj.tools86
+  - YouTube: https://www.youtube.com/channel/UCDc0VWfunMqUSF5YsgaX8Cg
+
+## Integración para Agentes de IA (MCP y Feeds de Catálogo)
+- **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
+- **Catálogo completo para LLMs (actualizado 2026-11-30 14:31 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
+- **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
+- **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
+
+## Páginas Institucionales
+- [Quiénes Somos](https://mjtools.com.ar/quienes-somos/): Historia, stock real en San Fernando y asesoramiento técnico.
+- [Cómo Comprar](https://mjtools.com.ar/como-comprar/): Guía de compra, envío gratis, Factura A/B y 10% OFF transferencia.
+- [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
+- [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
+
+## Productos Destacados en Stock (279 variantes disponibles)
+- [Disco Diamantado de Corte y Pulido para Vidrio de 115mm - Verde Musgo](https://mjtools.com.ar/productos/disco-diamantado-de-corte-y-pulido-de-vidrio-115-mm-ruhlmann-verde-musgo/) — SKU `15357` | Marca: Ruhlmann | Precio lista: $22,000 ARS (Transferencia 10% OFF: $19,800 ARS)
+- [Juego de Tubos Largos de 1/4 Llave Crique Alargue 12pc - Plateado](https://mjtools.com.ar/productos/juego-tubos-largos-1-4-llave-crique-alargue-12pc-ruhlmann-plateado/) — SKU `25003` | Marca: Ruhlmann | Precio lista: $50,313 ARS (Transferencia 10% OFF: $45,282 ARS)
+- [Juego de Llaves Combinadas Para Caño De Freno - Gris](https://mjtools.com.ar/productos/juego-de-llaves-combinadas-para-cano-de-freno-ruhlman-gris/) — SKU `43000` | Marca: Ruhlmann | Precio lista: $30,000 ARS (Transferencia 10% OFF: $27,000 ARS)
+- [Punto Marca Automático Ru38100 para Madera Metal Plástico de 15 cm](https://mjtools.com.ar/productos/punto-marca-automatico-ruhlmann-ru38100-madera-metal-plastico-15-cm/) — SKU `38100` | Marca: Ruhlmann | Precio lista: $15,000 ARS (Transferencia 10% OFF: $13,500 ARS)
+- [Afilador De Mechas Brocas Para Taladro + Repuesto - Azul](https://mjtools.com.ar/productos/afilador-de-mechas-brocas-para-taladro-repuesto-ruhlmann-azul/) — SKU `8700` | Marca: Ruhlmann | Precio lista: $21,563 ARS (Transferencia 10% OFF: $19,407 ARS)
+- [Set Kit de 30 Puntas Diamantadas Minitorno](https://mjtools.com.ar/productos/set-kit-30-puntas-diamantadas-minitorno-mj-ruhlmann/) — SKU `38049` | Marca: Ruhlmann | Precio lista: $10,000 ARS (Transferencia 10% OFF: $9,000 ARS)
+- [Disco de Lija con Velcro Ø125mm Antiempaste - Grano 240 (x100)](https://mjtools.com.ar/productos/disco-de-lija-c-velcro-125-mm-antiempaste-g-240-x-100-un-mj-240/) — SKU `91104-X100` | Marca: Ruhlmann | Precio lista: $48,000 ARS (Transferencia 10% OFF: $43,200 ARS)
+- [Lector de Memoria USB de 3.0 / Adaptador Micro SD a USB de 3.0 Universal - Negro](https://mjtools.com.ar/productos/lector-de-memoria-usb-3-0-adaptador-micro-sd-a-usb-3-0-unive-negro/) — SKU `usb_negro` | Marca: MJ Tools | Precio lista: $9,215 ARS (Transferencia 10% OFF: $8,294 ARS)
+- [Herramientas Para Molduras Paneles Autos + Clips Set (x238) - Azul](https://mjtools.com.ar/productos/herramientas-para-molduras-paneles-autos-clips-set-238-pzs-azul/) — SKU `43219` | Marca: Ruhlmann | Precio lista: $59,000 ARS (Transferencia 10% OFF: $53,100 ARS)
+- [Hoja Caladora Para sierra (x10) de 127mm](https://mjtools.com.ar/productos/hoja-caladora-p-sierra-10-pc-127mm-ruhlmann/) — SKU `18501` | Marca: Ruhlmann | Precio lista: $10,900 ARS (Transferencia 10% OFF: $9,810 ARS)
+- [Accesorio Dremel (x7) Puntas Montadas - Gris](https://mjtools.com.ar/productos/accesorio-dremel-7-pzas-puntas-montadas-ruhlmann-gris/) — SKU `8510` | Marca: Ruhlmann | Precio lista: $10,000 ARS (Transferencia 10% OFF: $9,000 ARS)
+- [Kit para Minitorno de 102 Piezas (90 Lijas) con Estuche](https://mjtools.com.ar/productos/kit-102-piezas90-lijas-para-minitorno-box-ruhlmann-mj-120240600/) — SKU `8533` | Marca: Ruhlmann | Precio lista: $19,000 ARS (Transferencia 10% OFF: $17,100 ARS)
+- [Tubo Extractor Polea Alternador de 33 Dientes de 17x30mm](https://mjtools.com.ar/productos/tubo-extractor-polea-alternador-33-dientes-17x30mm-ruhlmann/) — SKU `44010` | Marca: Ruhlmann | Precio lista: $12,859 ARS (Transferencia 10% OFF: $11,573 ARS)
+- [Mecha Termofusion Broca X3 Titanio Para Recupero Y Arreglo](https://mjtools.com.ar/productos/mecha-termofusion-broca-x3-titanio-para-recupero-y-arreglo/) — SKU `56510` | Marca: Ruhlmann | Precio lista: $28,500 ARS (Transferencia 10% OFF: $25,650 ARS)
+- [Disco de Corte para Madera Plastico Minitornos Dremel - Amarillo](https://mjtools.com.ar/productos/disco-de-corte-madera-plastico-minitornos-dremel-ruhlmann-amarillo/) — SKU `8512` | Marca: Ruhlmann | Precio lista: $18,500 ARS (Transferencia 10% OFF: $16,650 ARS)
+- [Disco de Lija con Velcro Ø125mm Antiempaste - Grano 80 (x100)](https://mjtools.com.ar/productos/disco-de-lija-c-velcro-125-mm-antiempaste-g-80-x-100-un-mj-80/) — SKU `91102-X100` | Marca: Ruhlmann | Precio lista: $45,000 ARS (Transferencia 10% OFF: $40,500 ARS)
+- [Mecha Boquilla para Tapones de Madera de 5/16"](https://mjtools.com.ar/productos/mecha-boquilla-para-tapones-de-madera-ruhlmann-5-16-mj/) — SKU `51102` | Marca: Ruhlmann | Precio lista: $7,500 ARS (Transferencia 10% OFF: $6,750 ARS)
+- [Accesorio Torno Mini Drill de 3 Cepillos De Acero Inox](https://mjtools.com.ar/productos/accesorio-torno-mini-drill-3-cepillos-de-acero-ruhlmann-inox/) — SKU `8507` | Marca: Ruhlmann | Precio lista: $8,500 ARS (Transferencia 10% OFF: $7,650 ARS)
+- [Accesorio Torno Mini Drill de 3 Cepillos De Bronce](https://mjtools.com.ar/productos/accesorio-torno-mini-drill-3-cepillos-de-bronce-ruhlmann/) — SKU `8508` | Marca: Ruhlmann | Precio lista: $9,000 ARS (Transferencia 10% OFF: $8,100 ARS)
+- [Accesorio Torno Mini Drill de 3 Cepillos De Nylon](https://mjtools.com.ar/productos/accesorio-torno-mini-drill-3-cepillos-de-nylon-ruhlmann/) — SKU `8509` | Marca: Ruhlmann | Precio lista: $5,500 ARS (Transferencia 10% OFF: $4,950 ARS)
+- [Mecha Escalonada Titanio de 4-20mm Para Taladro](https://mjtools.com.ar/productos/mecha-escalonada-titanio-ruhlmann-4-20mm-para-taladro/) — SKU `51501` | Marca: Ruhlmann | Precio lista: $19,500 ARS (Transferencia 10% OFF: $17,550 ARS)
+- [Disco de Desbaste para Hormigón Copa Diamantada de 8mm - Celeste](https://mjtools.com.ar/productos/discode-desbaste-hormigon-copa-diamantado-x-8mm-ruhlman15304-celeste/) — SKU `15304` | Marca: Ruhlmann | Precio lista: $22,500 ARS (Transferencia 10% OFF: $20,250 ARS)
+- [Mandril Autoajustable Para Dremel de 3000 Y Más](https://mjtools.com.ar/productos/mandril-autoajustable-ruhlmann-para-dremel-3000-y-mas/) — SKU `8511` | Marca: Ruhlmann | Precio lista: $8,611 ARS (Transferencia 10% OFF: $7,750 ARS)
+- [Kit de 3 Topes de Profundidad para Broca y Mecha (5, 6 y 8mm)](https://mjtools.com.ar/productos/kit-3-topes-de-profundidad-p-broca-mecha-5-6-8-mm-ruhlmann/) — SKU `51310` | Marca: Ruhlmann | Precio lista: $8,000 ARS (Transferencia 10% OFF: $7,200 ARS)
+- [Escuadra Multiangulo Con Sombrero De Aluminio de 12 Pulgadas Rh - Gris](https://mjtools.com.ar/productos/escuadra-multiangulo-con-sombrero-de-aluminio-12-pulgadas-rh-gris/) — SKU `15502` | Marca: Ruhlmann | Precio lista: $50,000 ARS (Transferencia 10% OFF: $45,000 ARS)
