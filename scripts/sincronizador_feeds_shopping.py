@@ -602,7 +602,7 @@ def generar_llms_txt(items: List[Dict[str, Any]]) -> Tuple[str, str]:
         "- **Razón social:** Guillermo Adrián Maleplate (CUIT 20-22653404-1)",
         "- **Marca registrada INPI:** MJ TOOLS — Acta N° 4133130 (Clase 35)",
         "- **Sitio web oficial:** https://mjtools.com.ar",
-        "- **Dirección / Depósito:** Ricardo Rojas 559, Victoria, San Fernando (CPA B1644CLG), Provincia de Buenos Aires, Argentina",
+        "- **Modalidad y cobertura:** Tienda 100% online con despacho desde San Fernando (Zona Norte, Buenos Aires) hacia toda Argentina",
         "- **WhatsApp / Atención técnica:** +54 9 11 7154-0502 (https://wa.me/541171540502)",
         "- **Email de contacto:** mj.tools.s.a@gmail.com",
         "- **Horarios de atención:** Lunes a Viernes de 08:00 a 18:00 hs | Sábados de 08:00 a 13:00 hs",
