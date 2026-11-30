@@ -7,7 +7,7 @@
 - **Razón social:** Guillermo Adrián Maleplate (CUIT 20-22653404-1)
 - **Marca registrada INPI:** MJ TOOLS — Acta N° 4133130 (Clase 35)
 - **Sitio web oficial:** https://mjtools.com.ar
-- **Dirección / Depósito:** Ricardo Rojas 559, Victoria, San Fernando (CPA B1644CLG), Provincia de Buenos Aires, Argentina
+- **Modalidad y cobertura:** Tienda 100% online con despacho desde San Fernando (Zona Norte, Buenos Aires) hacia toda Argentina
 - **WhatsApp / Atención técnica:** +54 9 11 7154-0502 (https://wa.me/541171540502)
 - **Email de contacto:** mj.tools.s.a@gmail.com
 - **Horarios de atención:** Lunes a Viernes de 08:00 a 18:00 hs | Sábados de 08:00 a 13:00 hs
@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-11-30 15:43 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-11-30 15:51 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (278 ítems activos al 2026-11-30 15:43 UTC)
+## Catálogo Completo en Stock (278 ítems activos al 2026-11-30 15:51 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -232,7 +232,7 @@
 - **Juego de Llaves L Torx Tamper Extra Larg (x9) - Negro** (SKU: `30601` | Marca: Ruhlmann) — $18,000 ARS (Transf: $16,200 ARS) — En stock — https://mjtools.com.ar/productos/juego-de-llaves-l-torx-tumper-extra-larg-9-pzas-mj-ruhlmann-negro/
 - **Llave Saca Filtro De Aceites Cromada de 3 Garras** (SKU: `39005` | Marca: Ruhlmann) — $24,000 ARS (Transf: $21,600 ARS) — En stock — https://mjtools.com.ar/productos/llave-saca-filtro-de-aceites-cromada-3-garras-ruhlmann-mj/
 - **Llave Plana Combinada de 8-10 Mm Tensor Poly-v** (SKU: `43194` | Marca: Ruhlmann) — $18,000 ARS (Transf: $16,200 ARS) — En stock — https://mjtools.com.ar/productos/llave-plana-combinada-8-10-mm-tensor-poly-v-ruhlmann-mj/
-- **Set de 5 Llaves Estriadas Largas Polea Tensores Poly V** (SKU: `43015` | Marca: Ruhlmann) — $90,000 ARS (Transf: $81,000 ARS) — En stock — https://mjtools.com.ar/productos/set-5-llaves-estriadas-largas-polea-tensores-poly-v-rulhmann/
+- **Set de 5 Llaves Estriadas Largas Polea Tensores Poly V** (SKU: `43015` | Marca: Ruhlmann) — $100,000 ARS (Transf: $90,000 ARS) — En stock — https://mjtools.com.ar/productos/set-5-llaves-estriadas-largas-polea-tensores-poly-v-rulhmann/
 - **Sacafiltro A Fleje de 65-100mm** (SKU: `39016` | Marca: Ruhlmann) — $14,000 ARS (Transf: $12,600 ARS) — En stock — https://mjtools.com.ar/productos/sacafiltro-a-fleje-ruhlmann-65-100mm/
 - **Llave Saca Filtro Aceite Cadena Profesional Sacafiltro** (SKU: `39015` | Marca: Ruhlmann) — $21,000 ARS (Transf: $18,900 ARS) — En stock — https://mjtools.com.ar/productos/llave-saca-filtro-aceite-cadena-profesional-sacafiltro-mj/
 - **Llave Estriada Extra Larga de 17 x 19mm Tensora Poly-v - Plateado** (SKU: `43197` | Marca: Ruhlmann) — $43,000 ARS (Transf: $38,700 ARS) — En stock — https://mjtools.com.ar/productos/llave-estriada-extra-larga-17-x-19mm-tensora-poly-v-ruhlmann/
