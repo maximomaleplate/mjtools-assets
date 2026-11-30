@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Mon, 30 Nov 2026 14:38:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 14:57:02 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -688,7 +688,7 @@ Uso: Desbaste y lijado de superficies (madera, metal o mampostería según el mo
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_985065-mla78065857518_082024-o-7df6d33f4ed761b1eb17799816469343-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>45000.00 ARS</g:price>
+      <g:price>56000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Discos para amoladora</g:product_type>
       <g:brand>Ruhlmann</g:brand>
@@ -4580,7 +4580,7 @@ Compatible con: Nissan Tiida</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_840402-mla109666908796_042026-o-9e4538d2d37e5c34eb17842939401814-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_669369-mla110551406291_042026-o-fe80962c7e19beef4c17842939409302-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>18000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Repuestos de moto y auto &gt; Accesorios de carrocería &gt; Repuestos Nissan Tiida</g:product_type>
