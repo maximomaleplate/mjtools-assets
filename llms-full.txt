@@ -7,7 +7,7 @@
 - **Razón social:** Guillermo Adrián Maleplate (CUIT 20-22653404-1)
 - **Marca registrada INPI:** MJ TOOLS — Acta N° 4133130 (Clase 35)
 - **Sitio web oficial:** https://mjtools.com.ar
-- **Dirección / Depósito:** Ricardo Rojas 559, Victoria, San Fernando (CP 1646), Provincia de Buenos Aires, Argentina
+- **Dirección / Depósito:** Ricardo Rojas 559, Victoria, San Fernando (CPA B1644CLG), Provincia de Buenos Aires, Argentina
 - **WhatsApp / Atención técnica:** +54 9 11 7154-0502 (https://wa.me/541171540502)
 - **Email de contacto:** mj.tools.s.a@gmail.com
 - **Horarios de atención:** Lunes a Viernes de 08:00 a 18:00 hs | Sábados de 08:00 a 13:00 hs
@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-11-30 14:38 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-11-30 14:57 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (279 ítems activos al 2026-11-30 14:38 UTC)
+## Catálogo Completo en Stock (278 ítems activos al 2026-11-30 14:57 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -87,7 +87,7 @@
 
 ### Discos para amoladora
 - **Disco de Lija con Velcro Ø125mm Antiempaste - Grano 240 (x100)** (SKU: `91104-X100` | Marca: Ruhlmann) — $48,000 ARS (Transf: $43,200 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-c-velcro-125-mm-antiempaste-g-240-x-100-un-mj-240/
-- **Disco de Lija con Velcro Ø125mm Antiempaste - Grano 80 (x100)** (SKU: `91102-X100` | Marca: Ruhlmann) — $45,000 ARS (Transf: $40,500 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-c-velcro-125-mm-antiempaste-g-80-x-100-un-mj-80/
+- **Disco de Lija con Velcro Ø125mm Antiempaste - Grano 80 (x100)** (SKU: `91102-X100` | Marca: Ruhlmann) — $56,000 ARS (Transf: $50,400 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-c-velcro-125-mm-antiempaste-g-80-x-100-un-mj-80/
 - **Disco de Desbaste para Hormigón Copa Diamantada de 8mm - Celeste** (SKU: `15304` | Marca: Ruhlmann) — $22,500 ARS (Transf: $20,250 ARS) — En stock — https://mjtools.com.ar/productos/discode-desbaste-hormigon-copa-diamantado-x-8mm-ruhlman15304-celeste/
 - **Disco Pulir Metal Lana de 115mm Flap de 4,5 Pulgadas - Blanco** (SKU: `15355` | Marca: Ruhlmann) — $8,000 ARS (Transf: $7,200 ARS) — En stock — https://mjtools.com.ar/productos/disco-pulir-metal-lana-115mm-flap-45-pulgadas-ruhlmann-blanco/
 - **Disco de Lija con Velcro Ø125mm Antiempaste - Grano 240 (x50)** (SKU: `91104-X50` | Marca: Ruhlmann) — $28,000 ARS (Transf: $25,200 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-c-velcro-125-mm-antiempaste-g-240-x-50-un-mj-240/
@@ -371,7 +371,6 @@
 ### Repuestos de moto y auto > Accesorios de carrocería > Repuestos Nissan Tiida
 - **Guia Soporte Paragolpe Delantero Nissan Tiida Lado Derecho** (SKU: `soporte_der` | Marca: MJ Tools) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/guia-soporte-paragolpe-delantero-nissan-tiida-lado-derecho/
 - **Guia Soporte Paragolpe Delantero Nissan Tiida Lado Izquierdo** (SKU: `soporte_izq` | Marca: MJ Tools) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/guia-soporte-paragolpe-delantero-nissan-tiida-lado-izquierdo/
-- **Kit Soporte Paragolpe Nissan Tiida Combo Ambos Lados Izq/der** (SKU: `soporte_kit` | Marca: MJ Tools) — $18,000 ARS (Transf: $16,200 ARS) — En stock — https://mjtools.com.ar/productos/kit-soporte-paragolpe-nissan-tiida-combo-ambos-lados-izq-der/
 - **Moldura Grilla Parabrisas Derecha Nissan Tiida (x1) - Negro** (SKU: `Der_mold_parabrisa` | Marca: MJ Tools) — $13,500 ARS (Transf: $12,150 ARS) — En stock — https://mjtools.com.ar/productos/moldura-grilla-parabrisas-derecha-nissan-tiida-1-unidad-negro/
 - **Centro de Llanta Nissan Frontier de 63mm Linea Nueva Tapa - Negro** (SKU: `Centro63_x1NmodNuevo` | Marca: MJ Tools) — $30,000 ARS (Transf: $27,000 ARS) — En stock — https://mjtools.com.ar/productos/centro-de-llanta-nissan-frontier-63mm-linea-nueva-tapa-negro/
 
