@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-04 06:51 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-04 17:02 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (267 ítems activos al 2026-12-04 06:51 UTC)
+## Catálogo Completo en Stock (274 ítems activos al 2026-12-04 17:02 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -74,6 +74,7 @@
 - **Mecha Para Realizar Agujeros Cuadrados de 9/16** (SKU: `56503` | Marca: Ruhlmann) — $27,100 ARS (Transf: $24,390 ARS) — En stock — https://mjtools.com.ar/productos/mecha-para-realizar-agujeros-cuadrados-9-16-ruhlmann/
 - **Mecha Copa Diamantada Cónica de 2-38mm para Porcelanato Biselado** (SKU: `15371` | Marca: Ruhlmann) — $32,000 ARS (Transf: $28,800 ARS) — En stock — https://mjtools.com.ar/productos/mecha-copa-diamantada-conica-2-38mm-porcelanato-biselado/
 - **Set de 5 Mecha Copa De Acero Rápido Para Metales Hss** (SKU: `60041` | Marca: Ruhlmann) — $45,000 ARS (Transf: $40,500 ARS) — En stock — https://mjtools.com.ar/productos/set-5-mecha-copa-de-acero-rapido-para-metales-hss/
+- **Set de 3 Mechas Broca Para Agujeros Cuadrados Con Guia** (SKU: `56500,56501,56502,56505` | Marca: MJ Tools) — $172,500 ARS (Transf: $155,250 ARS) — En stock — https://mjtools.com.ar/productos/set-3-mechas-broca-para-agujeros-cuadrados-con-guia-mj/
 - **Mecha Copa Diamantada de 8mm para Porcelanato Amoladora Tungsteno** (SKU: `15601` | Marca: Ruhlmann) — $11,500 ARS (Transf: $10,350 ARS) — En stock — https://mjtools.com.ar/productos/mecha-copa-diamantada-8mm-porcelanato-amoladora-tungsteno/
 - **Mecha Copa Diamante de 6mm para Cerámica y Mármol Alto Rendimiento** (SKU: `15600` | Marca: Ruhlmann) — $10,500 ARS (Transf: $9,450 ARS) — En stock — https://mjtools.com.ar/productos/mecha-copa-diamante-6mm-ceramica-marmol-alto-rendimiento/
 - **Set de 5 Mechas Copa Diamantada para Porcelanato y Cerámica de 1/4** (SKU: `15603` | Marca: Ruhlmann) — $23,200 ARS (Transf: $20,880 ARS) — En stock — https://mjtools.com.ar/productos/juego-set-5-mechas-copa-diamantada-porcelanato-ceramica-1-4/
@@ -101,6 +102,8 @@
 - **Disco de Lija con Velcro Ø125mm Antiempaste - Grano 240 (x100)** (SKU: `91104-X100` | Marca: Ruhlmann) — $42,828 ARS (Transf: $38,545 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-con-velcro-125mm-antiempaste-grano-240-x100-slvn2/
 - **Disco de Lija con Velcro Ø125mm Antiempaste - Grano 320 (x50)** (SKU: `91105-X50` | Marca: Ruhlmann) — $18,000 ARS (Transf: $16,200 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-con-velcro-125mm-antiempaste-grano-320-x50-1sjoh/
 - **Disco de Lija con Velcro Ø125mm Antiempaste - Grano 320 (x100)** (SKU: `91105-X100` | Marca: Ruhlmann) — $40,000 ARS (Transf: $36,000 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-con-velcro-125mm-antiempaste-grano-320-x100-u067b/
+- **Disco de Lija con Velcro Ø125mm Antiempaste - Grano 60 (x50)** (SKU: `91101-X50` | Marca: Ruhlmann) — $27,312 ARS (Transf: $24,581 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-con-velcro-125mm-antiempaste-grano-60-x50-11ymu/
+- **Disco de Lija con Velcro Ø125mm Antiempaste - Grano 60 (x100)** (SKU: `91101-X100` | Marca: Ruhlmann) — $52,000 ARS (Transf: $46,800 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-con-velcro-125mm-antiempaste-grano-60-x100-1m5m0/
 
 ### Discos para amoladora > Accesorios para discos
 - **Soporte De Corte de 45 Grados Amoladora de 115** (SKU: `21021` | Marca: Ruhlmann) — $38,900 ARS (Transf: $35,010 ARS) — En stock — https://mjtools.com.ar/productos/soporte-de-corte-45-grados-amoladora-115-ruhlmann-mj/
@@ -138,6 +141,7 @@
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x10** (SKU: `USBC_X10N` | Marca: MJ Tools) — $40,000 ARS (Transf: $36,000 ARS) — En stock — https://mjtools.com.ar/productos/10-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-negro/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x2** (SKU: `USBC_X2N` | Marca: MJ Tools) — $9,489 ARS (Transf: $8,540 ARS) — En stock — https://mjtools.com.ar/productos/2-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-negro/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x4** (SKU: `USBC_X4N` | Marca: MJ Tools) — $16,486 ARS (Transf: $14,837 ARS) — En stock — https://mjtools.com.ar/productos/4-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-negro/
+- **Conectores Usb-c de Carga para Panel a Presión (Blanco) x20** (SKU: `USBC_X20B` | Marca: MJ Tools) — $69,109 ARS (Transf: $62,198 ARS) — En stock — https://mjtools.com.ar/productos/20-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-blanco/
 - **Conectores Usb-c de Carga para Panel a Presión (Transparente) x5** (SKU: `usbc_x5T` | Marca: MJ Tools) — $21,832 ARS (Transf: $19,649 ARS) — En stock — https://mjtools.com.ar/productos/5-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-transparente/
 - **Conectores Usb-c de Carga para Panel a Presión (Transparente) x2** (SKU: `usbc_x2T` | Marca: MJ Tools) — $9,489 ARS (Transf: $8,540 ARS) — En stock — https://mjtools.com.ar/productos/2-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-transparente/
 - **Conectores Usb-c de Carga para Panel a Presión (Transparente) x3** (SKU: `usbc_x3T` | Marca: MJ Tools) — $13,306 ARS (Transf: $11,975 ARS) — En stock — https://mjtools.com.ar/productos/3-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-transparente/
@@ -148,6 +152,7 @@
 - **Ficha Conector Estanco Superseal de 2 Vías, Macho y Hembra** (SKU: `ficha_2_vias_cat` | Marca: MJ Tools) — $9,650 ARS (Transf: $8,685 ARS) — En stock — https://mjtools.com.ar/productos/ficha-conector-estanco-superseal-2-vias-macho-hembra-x-1-col/
 - **Set de Clavija y Borne de Bronce para Soldadora, 13mm - Macho y Hembra** (SKU: `57101` | Marca: Ruhlmann) — $37,940 ARS (Transf: $34,146 ARS) — En stock — https://mjtools.com.ar/productos/set-2-clavija-2-borne-bronce-p-soldadora-13mm-macho-hembra/
 - **2 Conectores de Cable Rápido Enchufables de 2 Vías para Vehículos** (SKU: `conector_rapido_2vias_xPar` | Marca: MJ Tools) — $5,000 ARS (Transf: $4,500 ARS) — En stock — https://mjtools.com.ar/productos/2-conectores-de-cable-rapido-enchufables-de-2-vias-para-vehi/
+- **Conectores Usb-c de Carga para Panel a Presión (Negro) x100** (SKU: `USBC_X100N` | Marca: MJ Tools) — $299,700 ARS (Transf: $269,730 ARS) — En stock — https://mjtools.com.ar/productos/100-conectores-usb-c-de-carga-panel-presion-2-cables-negros/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x50** (SKU: `usbc_x50T` | Marca: MJ Tools) — $158,039 ARS (Transf: $142,235 ARS) — En stock — https://mjtools.com.ar/productos/50-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x4** (SKU: `USBC_X4B` | Marca: MJ Tools) — $16,486 ARS (Transf: $14,837 ARS) — En stock — https://mjtools.com.ar/productos/4-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x5** (SKU: `USBC_X5B` | Marca: MJ Tools) — $21,832 ARS (Transf: $19,649 ARS) — En stock — https://mjtools.com.ar/productos/5-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros/
@@ -158,11 +163,13 @@
 - **2 Conectores Usb-c De Carga Panel A Presion 2 Cables Negros Blanco** (SKU: `USBC_X2B` | Marca: MJ Tools) — $9,489 ARS (Transf: $8,540 ARS) — En stock — https://mjtools.com.ar/productos/2-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-blanco-bfyb0/
 - **10 Conectores Usb-c De Carga Panel A Presion 2 Cables Negros Blanco** (SKU: `USBC_X10B` | Marca: MJ Tools) — $40,000 ARS (Transf: $36,000 ARS) — En stock — https://mjtools.com.ar/productos/10-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-blanco-1dfue/
 - **6 Conectores Usb-c De Carga Panel A Presion 2 Cables Negros Blanco** (SKU: `USBC_X6B` | Marca: MJ Tools) — $24,536 ARS (Transf: $22,082 ARS) — En stock — https://mjtools.com.ar/productos/6-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-blanco-1nkcy/
+- **100 Conectores Usb-c De Carga Panel Presion 2 Cables Negros Blanco - Usbc_x100** (SKU: `USBC_X100B` | Marca: MJ Tools) — $299,700 ARS (Transf: $269,730 ARS) — En stock — https://mjtools.com.ar/productos/100-conectores-usb-c-de-carga-panel-presion-2-cables-negros-blanco-usbc_x100-4f6zm/
 - **Sensor Autolevel Simil Bltouch Auto Nivelacion Impresora 3d - MakerParts** (SKU: `sensor_3D` | Marca: MJ Tools) — $39,500 ARS (Transf: $35,550 ARS) — En stock — https://mjtools.com.ar/productos/sensor-autolevel-simil-bltouch-auto-nivelacion-impresora-3d-makerparts-80dls/
 - **6 Conectores Usb-c De Carga Panel A Presion 2 Cables Negros Transparente** (SKU: `usbc_x6T` | Marca: MJ Tools) — $24,536 ARS (Transf: $22,082 ARS) — En stock — https://mjtools.com.ar/productos/6-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-transparente-1teub/
 - **Ficha Conector Estanco Superseal 1 Via Completo Macho Hembra Negro** (SKU: `ficha_1via` | Marca: MJ Tools) — $4,900 ARS (Transf: $4,410 ARS) — En stock — https://mjtools.com.ar/productos/ficha-conector-estanco-superseal-1-via-completo-macho-hembra-negro-99vt1/
 - **4 Conectores Usb-c De Carga Panel A Presion 2 Cables Negros Transparente** (SKU: `usbc_x4T` | Marca: MJ Tools) — $16,486 ARS (Transf: $14,838 ARS) — En stock — https://mjtools.com.ar/productos/4-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-transparente-14bcp/
 - **20 Conectores Usb-c De Carga Panel A Presion 2 Cables Negros Transparente - Elumiled** (SKU: `usbc_x20T` | Marca: MJ Tools) — $64,000 ARS (Transf: $57,600 ARS) — En stock — https://mjtools.com.ar/productos/20-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-transparente-elumiled-hexq8/
+- **50 Conectores Usb-c De Carga Panel A Presion 2 Cables Negros Blanco** (SKU: `usbc_x50B` | Marca: MJ Tools) — $145,000 ARS (Transf: $130,500 ARS) — En stock — https://mjtools.com.ar/productos/50-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-blanco-10mjs/
 - **Precintos Con Ojal Para Anclaje Cables Caños 200mm 100u Negro** (SKU: `55009` | Marca: MJ Tools) — $8,000 ARS (Transf: $7,200 ARS) — En stock — https://mjtools.com.ar/productos/precintos-con-ojal-para-anclaje-cables-canos-200mm-100u-negro-1v672/
 - **Kit 3 Conectores Usb-c Hembra Panel A Presión Negro, Blanco Y Transparente Ficha Chasis Carga Y** (SKU: `usb-c-ch-2c-n` | Marca: MJ Tools) — $14,127 ARS (Transf: $12,715 ARS) — En stock — https://mjtools.com.ar/productos/kit-3-conectores-usb-c-hembra-panel-a-presion-negro-blanco-y-transparente-ficha-chasis-carga-y-k90pa/
 - **50 Conectores Usb-c De Carga Panel A Presion 2 Cables Negros Negro - Elumiled** (SKU: `USBC_X50N` | Marca: MJ Tools) — $173,843 ARS (Transf: $156,459 ARS) — En stock — https://mjtools.com.ar/productos/50-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-negro-elumiled-176e2/
@@ -195,7 +202,6 @@
 - **Pack X10 Chip Led Smd 3 Watts Alta Potencia Diodo Blanco Cálido** (SKU: `led_pastilla_calido_x10` | Marca: MJ Tools) — $7,000 ARS (Transf: $6,300 ARS) — En stock — https://mjtools.com.ar/productos/pack-x10-chip-led-smd-3-watts-alta-potencia-diodo-blanco-calido-vz00p/
 - **Tapon De Aceite Royal Enfield Aluminio Anodizado Cnc** (SKU: `taponCnc_gris` | Marca: MJ Tools) — $40,000 ARS (Transf: $36,000 ARS) — En stock — https://mjtools.com.ar/productos/tapon-de-aceite-royal-enfield-aluminio-anodizado-cnc-z6mjb/
 - **Llave Estriada Larga 10x11 Mm Tensora Correa Poly-v Taller** (SKU: `43195` | Marca: MJ Tools) — $14,500 ARS (Transf: $13,050 ARS) — En stock — https://mjtools.com.ar/productos/llave-estriada-larga-10x11-mm-tensora-correa-poly-v-taller-frbw6/
-- **Kit Agujas Bloqueo Sellado Reparo Tubería Agua 1/2 3/4 1** (SKU: `43381` | Marca: MJ Tools) — $21,500 ARS (Transf: $19,350 ARS) — En stock — https://mjtools.com.ar/productos/kit-agujas-bloqueo-sellado-reparo-tuberia-agua-1-2-3-4-1-19bki/
 - **Lector Memoria Usb 2.0 Adaptador Micro Sd Usb 2.0 Universal Blanco** (SKU: `usb2.0Blanco` | Marca: MJ Tools) — $9,500 ARS (Transf: $8,550 ARS) — En stock — https://mjtools.com.ar/productos/lector-memoria-usb-2-0-adaptador-micro-sd-usb-2-0-universal-blanco-11gnx/
 - **Lector Memoria Usb 2.0 Adaptador Micro Sd Usb 2.0 Universal Negro** (SKU: `usb2.0Negro` | Marca: MJ Tools) — $9,500 ARS (Transf: $8,550 ARS) — En stock — https://mjtools.com.ar/productos/lector-memoria-usb-2-0-adaptador-micro-sd-usb-2-0-universal-negro-1y1f9/
 - **Tapon De Aceite Royal Enfield Aluminio Anodizado Cnc** (SKU: `TaponCnc_negro` | Marca: MJ Tools) — $38,500 ARS (Transf: $34,650 ARS) — En stock — https://mjtools.com.ar/productos/tapon-de-aceite-royal-enfield-aluminio-anodizado-cnc-7wqnd/
@@ -229,6 +235,7 @@
 - **Juego de Llaves L Torx Tamper Extra Larg (x9) - Negro** (SKU: `30601` | Marca: Ruhlmann) — $18,000 ARS (Transf: $16,200 ARS) — En stock — https://mjtools.com.ar/productos/juego-de-llaves-l-torx-tumper-extra-larg-9-pzas-mj-ruhlmann-negro/
 - **Llave Saca Filtro De Aceites Cromada de 3 Garras** (SKU: `39005` | Marca: Ruhlmann) — $24,000 ARS (Transf: $21,600 ARS) — En stock — https://mjtools.com.ar/productos/llave-saca-filtro-de-aceites-cromada-3-garras-ruhlmann-mj/
 - **Llave Plana Combinada de 8-10 Mm Tensor Poly-v** (SKU: `43194` | Marca: Ruhlmann) — $18,000 ARS (Transf: $16,200 ARS) — En stock — https://mjtools.com.ar/productos/llave-plana-combinada-8-10-mm-tensor-poly-v-ruhlmann-mj/
+- **Adaptador Extensor De Llave Universal Encastre de 1/2 Pulgada** (SKU: `43212` | Marca: Ruhlmann) — $11,500 ARS (Transf: $10,350 ARS) — En stock — https://mjtools.com.ar/productos/adaptador-extensor-de-llave-universal-encastre-1-2-pulgada/
 - **Set de 5 Llaves Estriadas Largas Polea Tensores Poly V** (SKU: `43015` | Marca: Ruhlmann) — $100,000 ARS (Transf: $90,000 ARS) — En stock — https://mjtools.com.ar/productos/set-5-llaves-estriadas-largas-polea-tensores-poly-v-rulhmann/
 - **Sacafiltro A Fleje de 65-100mm** (SKU: `39016` | Marca: Ruhlmann) — $14,000 ARS (Transf: $12,600 ARS) — En stock — https://mjtools.com.ar/productos/sacafiltro-a-fleje-ruhlmann-65-100mm/
 - **Llave Saca Filtro Aceite Cadena Profesional Sacafiltro** (SKU: `39015` | Marca: Ruhlmann) — $21,000 ARS (Transf: $18,900 ARS) — En stock — https://mjtools.com.ar/productos/llave-saca-filtro-aceite-cadena-profesional-sacafiltro-mj/

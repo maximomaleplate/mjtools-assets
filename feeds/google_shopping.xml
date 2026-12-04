@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Fri, 04 Dec 2026 06:51:24 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:02:28 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -4247,7 +4247,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_773008-mla103672745137_012026-o-af28789ad5397b5c1617840460233492-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_647727-mla103671391031_012026-o-7ed562cb323ba6682417840460235339-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>69109.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Electrónica y conectores &gt; Conectores y terminales</g:product_type>
@@ -7699,7 +7699,7 @@ Garantía 1 meses</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>mecha cuadrada</g:id>
+      <g:id>56500,56501,56502,56505</g:id>
       <g:item_group_id>359031648</g:item_group_id>
       <g:title>Set de 3 Mechas Broca Para Agujeros Cuadrados Con Guia</g:title>
       <g:description>Material de fabricacion: Acero especial para herramientas de alta velocidad (HSS) tratado termicamente para maxima retencion de filo y dureza.
@@ -7727,7 +7727,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_925300-mla86516697503_062025-o-35aabe66d44bf991cd17857668106329-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_706233-mla86515903811_062025-o-63a3e35b235b006f5f17857668101386-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>172500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
@@ -7917,7 +7917,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_970549-mla110688840932_052026-o-1d3f991d83379b25be17858533705395-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_810968-mla110689369718_052026-o-192ceb29812273163b17858533707643-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>11500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Herramientas de mano &gt; Llaves y alicates</g:product_type>
@@ -8979,7 +8979,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_934915-mla98622147279_112025-o-2672ee4cf4586c86a717859449885517-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_873316-mla98149868068_112025-o-3d02f670b55f115fd617859449892872-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>299700.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Electrónica y conectores &gt; Conectores y terminales</g:product_type>
@@ -11442,7 +11442,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_710612-mla103671390281_012026-o-64836cf81a579b122817955470406612-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_738999-mla103671390303_012026-o-44a5fa451c497fdc0917955470411301-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>299700.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Electrónica y conectores &gt; Conectores y terminales</g:product_type>
@@ -12629,7 +12629,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_651463-mla117077838579_092026-o-93d46fa95192007fdd17955472298621-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_801465-mla117078957039_092026-o-10f73988a5f04dcc4117955472304492-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>145000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Electrónica y conectores &gt; Conectores y terminales</g:product_type>
@@ -12703,7 +12703,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_810172-mla116052235548_092026-o-d6e5906026675bef3417955472415421-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_679191-mla116052166064_092026-o-e98844a63c271dffdf17955472416652-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>21500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Herramientas de mano</g:product_type>
@@ -14148,7 +14148,7 @@ Zona: Estamos en San Fernando, Buenos Aires.</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_866513-mla78699570615_082024-o-1b492cb00b533c426117961772215606-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_878992-mla78467648512_082024-o-033b899aef98e83d1d17961772217227-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>27312.50 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Discos para amoladora</g:product_type>
@@ -14188,7 +14188,7 @@ Zona: Estamos en San Fernando, Buenos Aires.</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_610849-mla78042478154_082024-o-fc6f8a0421910b513f17961772265848-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_741143-mla78268367405_082024-o-e6be9eabac1644a1eb17961772272287-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>52000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Discos para amoladora</g:product_type>
