@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-03 07:31 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-04 06:51 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (269 ítems activos al 2026-12-03 07:31 UTC)
+## Catálogo Completo en Stock (267 ítems activos al 2026-12-04 06:51 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -146,9 +146,8 @@
 - **Ficha Hembra Dc Con Cable Alimentacion Camara Cctv Led - Negro** (SKU: `fichaH_Cable` | Marca: MJ Tools) — $4,000 ARS (Transf: $3,600 ARS) — En stock — https://mjtools.com.ar/productos/ficha-hembra-dc-con-cable-alimentacion-camara-cctv-led-negro/
 - **Conector Estanco Superseal de 6 Vias Kit Completo Macho Hembra - Negro** (SKU: `ficha_6vias` | Marca: MJ Tools) — $10,500 ARS (Transf: $9,450 ARS) — En stock — https://mjtools.com.ar/productos/conector-estanco-superseal-6-vias-kit-completo-macho-hembra-negro/
 - **Ficha Conector Estanco Superseal de 2 Vías, Macho y Hembra** (SKU: `ficha_2_vias_cat` | Marca: MJ Tools) — $9,650 ARS (Transf: $8,685 ARS) — En stock — https://mjtools.com.ar/productos/ficha-conector-estanco-superseal-2-vias-macho-hembra-x-1-col/
-- **Set de Clavija y Borne de Bronce para Soldadora, 13mm - Macho y Hembra** (SKU: `57101` | Marca: Ruhlmann) — $35,000 ARS (Transf: $31,500 ARS) — En stock — https://mjtools.com.ar/productos/set-2-clavija-2-borne-bronce-p-soldadora-13mm-macho-hembra/
+- **Set de Clavija y Borne de Bronce para Soldadora, 13mm - Macho y Hembra** (SKU: `57101` | Marca: Ruhlmann) — $37,940 ARS (Transf: $34,146 ARS) — En stock — https://mjtools.com.ar/productos/set-2-clavija-2-borne-bronce-p-soldadora-13mm-macho-hembra/
 - **2 Conectores de Cable Rápido Enchufables de 2 Vías para Vehículos** (SKU: `conector_rapido_2vias_xPar` | Marca: MJ Tools) — $5,000 ARS (Transf: $4,500 ARS) — En stock — https://mjtools.com.ar/productos/2-conectores-de-cable-rapido-enchufables-de-2-vias-para-vehi/
-- **Conectores Usb-c de Carga para Panel a Presión (Negro) x100** (SKU: `USBC_X100N` | Marca: MJ Tools) — $299,700 ARS (Transf: $269,730 ARS) — En stock — https://mjtools.com.ar/productos/100-conectores-usb-c-de-carga-panel-presion-2-cables-negros/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x50** (SKU: `usbc_x50T` | Marca: MJ Tools) — $158,039 ARS (Transf: $142,235 ARS) — En stock — https://mjtools.com.ar/productos/50-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x4** (SKU: `USBC_X4B` | Marca: MJ Tools) — $16,486 ARS (Transf: $14,837 ARS) — En stock — https://mjtools.com.ar/productos/4-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x5** (SKU: `USBC_X5B` | Marca: MJ Tools) — $21,832 ARS (Transf: $19,649 ARS) — En stock — https://mjtools.com.ar/productos/5-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros/
@@ -326,7 +325,6 @@
 - **Traba Poleas Arbol De Levas Puesta A Punto De Correa** (SKU: `43404` | Marca: MJ Tools) — $28,200 ARS (Transf: $25,380 ARS) — En stock — https://mjtools.com.ar/productos/traba-poleas-arbol-de-levas-puesta-a-punto-de-correa-72nfu/
 
 ### Mecánica automotriz > Motor y distribución > Herramientas de Alto Impacto
-- **Tubo Extractor Polea Alternador de 33 Dientes de 17x30mm** (SKU: `44010` | Marca: Ruhlmann) — $12,859 ARS (Transf: $11,573 ARS) — En stock — https://mjtools.com.ar/productos/tubo-extractor-polea-alternador-33-dientes-17x30mm-ruhlmann/
 - **Llave De Extension Universal Herramienta Crique Impacto** (SKU: `43016` | Marca: Ruhlmann) — $64,000 ARS (Transf: $57,600 ARS) — En stock — https://mjtools.com.ar/productos/llave-de-extension-universal-herramienta-crique-impacto-v6pi9/
 - **Adaptador De Alto Impacto Encastre 1/2 A Hexagonal 1/4 Con Acople Rapido Para Llave De Impacto** (SKU: `43352` | Marca: MJ Tools) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/adaptador-de-alto-impacto-encastre-1-2-a-hexagonal-1-4-con-acople-rapido-para-llave-de-impacto-19xp2/
 - **Llave Prolongador Extension De Impacto Crique Encastre 1/2 Largo 43 Cm Torque 37 A 150** (SKU: `30026` | Marca: MJ Tools) — $140,000 ARS (Transf: $126,000 ARS) — En stock — https://mjtools.com.ar/productos/llave-prolongador-extension-de-impacto-crique-encastre-1-2-largo-43-cm-torque-37-a-150-5l510/
@@ -348,6 +346,7 @@
 - **Accesorio Dremel (x7) Puntas Montadas - Gris** (SKU: `8510` | Marca: Ruhlmann) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/accesorio-dremel-7-pzas-puntas-montadas-ruhlmann-gris/
 - **Kit para Minitorno de 102 Piezas (90 Lijas) con Estuche** (SKU: `8533` | Marca: Ruhlmann) — $19,000 ARS (Transf: $17,100 ARS) — En stock — https://mjtools.com.ar/productos/kit-102-piezas90-lijas-para-minitorno-box-ruhlmann-mj-120240600/
 - **Disco de Corte para Madera Plastico Minitornos Dremel - Amarillo** (SKU: `8512` | Marca: Ruhlmann) — $18,500 ARS (Transf: $16,650 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-corte-madera-plastico-minitornos-dremel-ruhlmann-amarillo/
+- **Accesorio Dremel Discos Diamantados (x5) Dremel - Gris** (SKU: `8506` | Marca: Ruhlmann) — $9,500 ARS (Transf: $8,550 ARS) — En stock — https://mjtools.com.ar/productos/accesorio-dremel-discos-diamantados-5-piezas-ruhlmann-dremel-gris/
 - **Mandril Autoajustable Para Dremel de 3000 Y Más** (SKU: `8511` | Marca: Ruhlmann) — $8,611 ARS (Transf: $7,750 ARS) — En stock — https://mjtools.com.ar/productos/mandril-autoajustable-ruhlmann-para-dremel-3000-y-mas/
 - **Juego de 10 Fresa Lima Rotativa Titanio Dremel Encastre de 1/8** (SKU: `8519` | Marca: Ruhlmann) — $19,500 ARS (Transf: $17,550 ARS) — En stock — https://mjtools.com.ar/productos/juego-10-fresa-lima-rotativa-titanio-dremel-enc-1-8-ruhlmann/
 - **Disco Diamantado Trf de 40mm x 2mm Vastago de 6mm - Gris** (SKU: `8535` | Marca: Ruhlmann) — $19,000 ARS (Transf: $17,100 ARS) — En stock — https://mjtools.com.ar/productos/disco-diamantado-trf-40mm-x-2mm-vastago-6mm-mj-ruhlmann-gris/
@@ -368,7 +367,6 @@
 - **Combo de 2 Pares Porta Patente Liberacion Rapida Auto - Negro** (SKU: `portaPatente_Nx2` | Marca: MJ Tools) — $29,000 ARS (Transf: $26,100 ARS) — En stock — https://mjtools.com.ar/productos/combo-x2-pares-porta-patente-negro-liberacion-rapida-auto/
 
 ### Repuestos de moto y auto > Accesorios de carrocería > Repuestos Nissan Tiida
-- **Moldura Grilla Parabrisas Derecha Nissan Tiida (x1) - Negro** (SKU: `Der_mold_parabrisa` | Marca: MJ Tools) — $13,500 ARS (Transf: $12,150 ARS) — En stock — https://mjtools.com.ar/productos/moldura-grilla-parabrisas-derecha-nissan-tiida-1-unidad-negro/
 - **Centro de Llanta Nissan Frontier de 63mm Linea Nueva Tapa - Negro** (SKU: `Centro63_x1NmodNuevo` | Marca: MJ Tools) — $30,000 ARS (Transf: $27,000 ARS) — En stock — https://mjtools.com.ar/productos/centro-de-llanta-nissan-frontier-63mm-linea-nueva-tapa-negro/
 
 ### Repuestos de moto y auto > Iluminación > Electrónica y conectores
