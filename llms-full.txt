@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-04 17:02 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-05 01:00 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (274 ítems activos al 2026-12-04 17:02 UTC)
+## Catálogo Completo en Stock (278 ítems activos al 2026-12-05 01:00 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -289,6 +289,11 @@
 - **Seguro de Envío y Garantía Extendida MJ Tools - Plan 10% - $7.500** (SKU: `GARANTIA-7500` | Marca: MJ Tools) — $7,500 ARS (Transf: $6,750 ARS) — En stock — https://mjtools.com.ar/productos/seguro-de-envio-y-garantia-extendida-mj-tools-1uyvy/?variant=1646384768
 - **Seguro de Envío y Garantía Extendida MJ Tools - Plan 10% - $10.000** (SKU: `GARANTIA-10000` | Marca: MJ Tools) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/seguro-de-envio-y-garantia-extendida-mj-tools-1uyvy/?variant=1646384780
 - **Seguro de Envío y Garantía Extendida MJ Tools - Plan 10% - $15.000** (SKU: `GARANTIA-15000` | Marca: MJ Tools) — $15,000 ARS (Transf: $13,500 ARS) — En stock — https://mjtools.com.ar/productos/seguro-de-envio-y-garantia-extendida-mj-tools-1uyvy/?variant=1646384784
+- **Espátula De Construcción Mj Tools Set Espátulas C/cuchilla** (SKU: `51226` | Marca: MJ Tools) — $14,100 ARS (Transf: $12,690 ARS) — En stock — https://mjtools.com.ar/productos/espatula-de-construccion-mj-tools-set-espatulas-c-cuchilla-17x96/
+- **Topes Calibradores Para Escuadra De Carpintero Trazador De Escaleras Escalones Stair Gauge 2 Piezas Aluminio Anodizado Con Gancho Corte De Angulos Gui** (SKU: `51312` | Marca: MJ Tools) — $30,000 ARS (Transf: $27,000 ARS) — En stock — https://mjtools.com.ar/productos/topes-calibradores-para-escuadra-de-carpintero-trazador-de-escaleras-escalones-stair-gauge-2-piezas-aluminio-anodizado-con-gancho-corte-de-angulos-guias-para-regla-mj-tools-zona-norte-ua7i2/
+- **Mj Tools Sondas Doble X26** (SKU: `47454` | Marca: MJ Tools) — $28,500 ARS (Transf: $25,650 ARS) — En stock — https://mjtools.com.ar/productos/mj-tools-sondas-doble-x26-o267q/
+- **Embudo De Cocina Mj Tools Kit Embudo Multifunción** (SKU: `43408` | Marca: MJ Tools) — $94,000 ARS (Transf: $84,600 ARS) — En stock — https://mjtools.com.ar/productos/embudo-de-cocina-mj-tools-kit-embudo-multifuncion-2eyuc/
+- **Tuerca Mj Tools Insertos Para Madera** (SKU: `56506` | Marca: MJ Tools) — $53,500 ARS (Transf: $48,150 ARS) — En stock — https://mjtools.com.ar/productos/tuerca-mj-tools-insertos-para-madera-1b5az/
 
 ### Mecánica automotriz > Carpintería y construcción > Accesorios de perforación > Herramientas de Alto Impacto
 - **Set de 4 Adaptadores Hexagonal Impacto Taladro** (SKU: `8576` | Marca: Ruhlmann) — $16,500 ARS (Transf: $14,850 ARS) — En stock — https://mjtools.com.ar/productos/set-juego-4-adaptadores-hexagonal-impacto-taladro-ruhlmann/
@@ -308,7 +313,6 @@
 - **Emulador de Airbag Universal (x6)** (SKU: `airbag_x6` | Marca: MJ Tools) — $21,500 ARS (Transf: $19,350 ARS) — En stock — https://mjtools.com.ar/productos/emulador-de-airbag-universal-x-6-unidades/
 - **Kit Reparacion Rueda Auto Moto Bici (x7)** (SKU: `43707` | Marca: Ruhlmann) — $7,000 ARS (Transf: $6,300 ARS) — En stock — https://mjtools.com.ar/productos/kit-reparacion-rueda-auto-moto-bici-7-pc-ruhlmann/
 - **Kit Reparacion Rueda Auto Moto Bici (x9)** (SKU: `43706` | Marca: Ruhlmann) — $14,999 ARS (Transf: $13,499 ARS) — En stock — https://mjtools.com.ar/productos/kit-reparacion-rueda-auto-moto-bici-9-pc-ruhlmann/
-- **Kit de 2 Eslinga Cinta Amarre Con Crique Resist de 700kg - Naranja** (SKU: `90100` | Marca: Ruhlmann) — $30,906 ARS (Transf: $27,815 ARS) — En stock — https://mjtools.com.ar/productos/kit-2-eslinga-cinta-amarre-c-crique-resist-700kg-mj-ruhlman-naranja/
 - **Medidor De Aire Presión Neumático Manguera 100psi** (SKU: `46003` | Marca: Ruhlmann) — $15,500 ARS (Transf: $13,950 ARS) — En stock — https://mjtools.com.ar/productos/medidor-de-aire-presion-neumatico-manguera-100psi-mjruhlmann/
 
 ### Mecánica automotriz > Motor y distribución
