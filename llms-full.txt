@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-06 13:34 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-06 21:54 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (277 ítems activos al 2026-12-06 13:34 UTC)
+## Catálogo Completo en Stock (276 ítems activos al 2026-12-06 21:54 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -240,9 +240,6 @@
 - **Sacafiltro A Fleje de 65-100mm** (SKU: `39016` | Marca: Ruhlmann) — $14,000 ARS (Transf: $12,600 ARS) — En stock — https://mjtools.com.ar/productos/sacafiltro-a-fleje-ruhlmann-65-100mm/
 - **Llave Saca Filtro Aceite Cadena Profesional Sacafiltro** (SKU: `39015` | Marca: Ruhlmann) — $21,000 ARS (Transf: $18,900 ARS) — En stock — https://mjtools.com.ar/productos/llave-saca-filtro-aceite-cadena-profesional-sacafiltro-mj/
 - **Llave Estriada Extra Larga de 17 x 19mm Tensora Poly-v - Plateado** (SKU: `43197` | Marca: Ruhlmann) — $43,000 ARS (Transf: $38,700 ARS) — En stock — https://mjtools.com.ar/productos/llave-estriada-extra-larga-17-x-19mm-tensora-poly-v-ruhlmann/
-
-### Herramientas de mano > Llaves y alicates > Mecánica automotriz
-- **Juego de Llaves Combinadas Para Caño De Freno - Gris** (SKU: `43000` | Marca: Ruhlmann) — $30,000 ARS (Transf: $27,000 ARS) — En stock — https://mjtools.com.ar/productos/juego-de-llaves-combinadas-para-cano-de-freno-ruhlman-gris/
 
 ### Herramientas de mano > Mecánica automotriz > Herramientas de Alto Impacto
 - **Juego Bocallaves Tubos Puntas Torx 1/2 X 32 Pz Maletin** (SKU: `43386` | Marca: MJ Tools) — $160,000 ARS (Transf: $144,000 ARS) — En stock — https://mjtools.com.ar/productos/juego-bocallaves-tubos-puntas-torx-1-2-x-32-pz-maletin-3d9gk/

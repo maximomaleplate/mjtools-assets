@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Sun, 06 Dec 2026 13:34:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 21:54:25 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -192,7 +192,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/fotos-para-portadas-tn-15-c657d00fa60d82277617798937990182-1024-1024.png</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_719960-mla74343834215_022024-o-7fe7e0670220a93bf817798937989054-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>30000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Herramientas de mano &gt; Llaves y alicates &gt; Mecánica automotriz</g:product_type>
