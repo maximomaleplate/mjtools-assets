@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-05 20:33 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-06 03:17 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (278 ítems activos al 2026-12-05 20:33 UTC)
+## Catálogo Completo en Stock (277 ítems activos al 2026-12-06 03:17 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -322,7 +322,6 @@
 - **Llave Saca Tapón de Aceite para BMW Boxer R1200 / R1250 / R1300 GS** (SKU: `llavetapon` | Marca: MJ Tools) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/llave-saca-tapon-aceite-bmw-motor-boxer-gs-1200-1250-1300-r/
 - **Llave Saca Tapón de Aceite para BMW Boxer R1200 / R1250 / R1300 GS** (SKU: `llaveTaponMarron` | Marca: MJ Tools) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/llave-saca-tapon-aceite-bmw-boxer-r-1200-1250-1300-gs/
 - **Valvula Pcv De Venteo Motor Autos Genérica Universal** (SKU: `valvula_venteo` | Marca: MJ Tools) — $11,310 ARS (Transf: $10,179 ARS) — En stock — https://mjtools.com.ar/productos/valvula-pcv-de-venteo-motor-autores-generica-universal/
-- **Torquímetro Zafe de 1/2 Rango de 2,9 A 21kg Con Estuche Mecánica - Plateado** (SKU: `40557` | Marca: MJ Tools) — $75,000 ARS (Transf: $67,500 ARS) — En stock — https://mjtools.com.ar/productos/torquimetro-zafe-1-2-rango-29-a-21kg-con-estuche-mecanica-plateado/
 - **Rompe Tuercas de 12-16 Mm** (SKU: `23052` | Marca: Ruhlmann) — $19,406 ARS (Transf: $17,465 ARS) — En stock — https://mjtools.com.ar/productos/rompe-tuercas-12-16-mm-mj-ruhlmann/
 - **Kit de Puesta a Punto para Motores Renault K4M K4J F4P F4R 16V - Profesional** (SKU: `6385` | Marca: Ruhlmann) — $45,000 ARS (Transf: $40,500 ARS) — En stock — https://mjtools.com.ar/productos/puesta-a-punto-renault-motores-k4m-k4j-f4p-f4r-16v-profesion/
 - **Bruñidor Cilindro Auto Camioneta de 3 Pulgadas de 51-177mm** (SKU: `90061` | Marca: Ruhlmann) — $57,780 ARS (Transf: $52,002 ARS) — En stock — https://mjtools.com.ar/productos/brunidor-cilindro-auto-camioneta-3-pulg-51-177mm-ruhlmann/
