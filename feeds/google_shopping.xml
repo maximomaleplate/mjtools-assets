@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Mon, 07 Dec 2026 03:32:44 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 15:28:36 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -2176,7 +2176,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>91000</g:id>
+      <g:id>91103-X50</g:id>
       <g:item_group_id>348000902</g:item_group_id>
       <g:title>Disco de Lija con Velcro Ø125mm Antiempaste - Grano 120 (x50)</g:title>
       <g:description>Optimiza tus proyectos de lijado con el pack de 100 lijas redondas de velcro Nopast de 125mm y grano G40 para lijadoras roto orbitales
@@ -2480,7 +2480,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_759297-mla88626595681_072025-o-0be2e77b0bc84dbacb17835201583607-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_683637-mla88625633615_072025-o-640fd5f4c512ca5e1a17835201590075-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>10000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Herramientas de mano &gt; Prensas y sargento</g:product_type>
@@ -5688,7 +5688,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_729505-mla111224940311_052026-o-d21dc2aa97d2dd67bf17843030618848-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_747114-mla111224940693_052026-o-dd66c4868826f7a5b817843030621354-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>18000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Repuestos de moto y auto &gt; Accesorios de carrocería &gt; Repuestos Nissan Tiida</g:product_type>
@@ -13409,7 +13409,7 @@ Garantía 30 días</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>55032404</g:id>
+      <g:id>8518-1645846608</g:id>
       <g:item_group_id>383181605</g:item_group_id>
       <g:title>Disco Corte Diamantado Ultrafino 50mm Dremel Cerámica Plateado</g:title>
       <g:description>Tipo: Disco de corte diamantado de borde continuo (Extra Fino).
@@ -13447,7 +13447,7 @@ Garantía 30 días</g:description>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
       <g:brand>Ruhlmann</g:brand>
-      <g:mpn>55032404</g:mpn>
+      <g:mpn>8518</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
@@ -13456,7 +13456,7 @@ Garantía 30 días</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>55072259</g:id>
+      <g:id>8516-1645846785</g:id>
       <g:item_group_id>383181643</g:item_group_id>
       <g:title>Disco Diamantado 30mm Corte Porcelanato Torno Plateado</g:title>
       <g:description>Tipo: Disco de corte diamantado continuo (Ultra Fino)
@@ -13493,7 +13493,7 @@ Garantía 30 días</g:description>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
       <g:brand>Ruhlmann</g:brand>
-      <g:mpn>55072259</g:mpn>
+      <g:mpn>8516</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
@@ -13502,7 +13502,7 @@ Garantía 30 días</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>55366455</g:id>
+      <g:id>USBC_X10T</g:id>
       <g:item_group_id>383181693</g:item_group_id>
       <g:title>Interface Usb-c Carga A Presión Panel Robótica Alta Gama 10u Transparente - Genérico</g:title>
       <g:description>Montaje: A presión (Snap-in) para panel
@@ -13541,7 +13541,7 @@ Garantía 30 días</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>55755699</g:id>
+      <g:id>8701-1645847127</g:id>
       <g:item_group_id>383181738</g:item_group_id>
       <g:title>Piedra Repuesto Afilador Mechas Abrasivo Grado Industrial Rosa Chicle</g:title>
       <g:description>Material: Corindón / Piedra de esmeril de alta resistencia
@@ -13580,7 +13580,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
       <g:brand>Ruhlmann</g:brand>
-      <g:mpn>55755699</g:mpn>
+      <g:mpn>8701</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
@@ -13589,7 +13589,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>55710450</g:id>
+      <g:id>MEDESP</g:id>
       <g:item_group_id>383181785</g:item_group_id>
       <g:title>Medidor Espesor Pintura Tester Magnético Peritaje Negro</g:title>
       <g:description>Sistema de medición: Escala de colores de alta visibilidad
@@ -13628,7 +13628,7 @@ Garantía 30 días</g:description>
       <g:google_product_category>1279</g:google_product_category>
       <g:product_type>Herramientas de mano</g:product_type>
       <g:brand>Ruhlmann</g:brand>
-      <g:mpn>55710450</g:mpn>
+      <g:mpn>MEDESP</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
@@ -13637,7 +13637,7 @@ Garantía 30 días</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>55786013</g:id>
+      <g:id>15506-1645847525</g:id>
       <g:item_group_id>383181830</g:item_group_id>
       <g:title>Escuadra De Aluminio 12 Pulgadas 300mm Para Trazado Plateado</g:title>
       <g:description>Material: Aluminio de alta resistencia (Inoxidable)
@@ -13668,7 +13668,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Herramientas de mano</g:product_type>
       <g:brand>Ruhlmann</g:brand>
-      <g:mpn>55786013</g:mpn>
+      <g:mpn>15506</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
@@ -13677,7 +13677,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>56048479</g:id>
+      <g:id>CENTRO63_X1NMODNUEVO</g:id>
       <g:item_group_id>383181871</g:item_group_id>
       <g:title>Centro Llanta Nissan Frontier 63mm Black Edition Linea New</g:title>
       <g:description>Compatibilidad: Nissan Frontier (Línea Nueva).
@@ -13718,7 +13718,7 @@ Garantía 30 días</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>56562949</g:id>
+      <g:id>30251-1645847881</g:id>
       <g:item_group_id>383181911</g:item_group_id>
       <g:title>Kit Elevador Deslizador Muebles Pesados Uso Industrial 5pzs Azul</g:title>
       <g:description>Tipo de producto: Sistema elevador y mudador de muebles / objetos pesados.
@@ -13756,7 +13756,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Herramientas de mano</g:product_type>
       <g:brand>Ruhlmann</g:brand>
-      <g:mpn>56562949</g:mpn>
+      <g:mpn>30251</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
@@ -13765,7 +13765,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>52486143</g:id>
+      <g:id>15366-1645848004</g:id>
       <g:item_group_id>383181945</g:item_group_id>
       <g:title>Disco Escofina Desbaste Madera Carburo Tungsteno 115mm Elite Plateado</g:title>
       <g:description>Potenciá tu amoladora angular con el Disco Escofina Redonda Ruhlmann, la herramienta indispensable para desbaste y modelado rápido de madera.
@@ -13799,7 +13799,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
       <g:brand>Ruhlmann</g:brand>
-      <g:mpn>52486143</g:mpn>
+      <g:mpn>15366</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
