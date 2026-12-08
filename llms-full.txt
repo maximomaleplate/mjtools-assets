@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-07 15:28 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-08 05:05 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (278 ítems activos al 2026-12-07 15:28 UTC)
+## Catálogo Completo en Stock (277 ítems activos al 2026-12-08 05:05 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -149,7 +149,6 @@
 - **Conectores Usb-c de Carga para Panel a Presión (Transparente) x10** (SKU: `usbc_x10T` | Marca: MJ Tools) — $44,336 ARS (Transf: $39,902 ARS) — En stock — https://mjtools.com.ar/productos/10-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-transparente/
 - **Ficha Hembra Dc Con Cable Alimentacion Camara Cctv Led - Negro** (SKU: `fichaH_Cable` | Marca: MJ Tools) — $4,000 ARS (Transf: $3,600 ARS) — En stock — https://mjtools.com.ar/productos/ficha-hembra-dc-con-cable-alimentacion-camara-cctv-led-negro/
 - **Conector Estanco Superseal de 6 Vias Kit Completo Macho Hembra - Negro** (SKU: `ficha_6vias` | Marca: MJ Tools) — $10,500 ARS (Transf: $9,450 ARS) — En stock — https://mjtools.com.ar/productos/conector-estanco-superseal-6-vias-kit-completo-macho-hembra-negro/
-- **Ficha Conector Estanco Superseal de 2 Vías, Macho y Hembra** (SKU: `ficha_2_vias_cat` | Marca: MJ Tools) — $9,650 ARS (Transf: $8,685 ARS) — En stock — https://mjtools.com.ar/productos/ficha-conector-estanco-superseal-2-vias-macho-hembra-x-1-col/
 - **Set de Clavija y Borne de Bronce para Soldadora, 13mm - Macho y Hembra** (SKU: `57101` | Marca: Ruhlmann) — $37,940 ARS (Transf: $34,146 ARS) — En stock — https://mjtools.com.ar/productos/set-2-clavija-2-borne-bronce-p-soldadora-13mm-macho-hembra/
 - **2 Conectores de Cable Rápido Enchufables de 2 Vías para Vehículos** (SKU: `conector_rapido_2vias_xPar` | Marca: MJ Tools) — $5,000 ARS (Transf: $4,500 ARS) — En stock — https://mjtools.com.ar/productos/2-conectores-de-cable-rapido-enchufables-de-2-vias-para-vehi/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x100** (SKU: `USBC_X100N` | Marca: MJ Tools) — $299,700 ARS (Transf: $269,730 ARS) — En stock — https://mjtools.com.ar/productos/100-conectores-usb-c-de-carga-panel-presion-2-cables-negros/
