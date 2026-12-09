@@ -5,7 +5,7 @@
 
   var WEBHOOK_URL = 'https://maxisv.tail91b4e7.ts.net/webhook/mjtools-popup-lead';
   var WA_NUMBER = '5491171540502';
-  var STORAGE_KEY = 'mj_exit_popup_done_v1';
+  var STORAGE_KEY = 'mj_exit_popup_done_v2';
 
   // 1. Boton sutil de duda por WhatsApp en PDP
   function injectPdpWhatsappHelper() {
@@ -28,11 +28,19 @@
     injectPdpWhatsappHelper();
   }
 
-  // 2. Exit-intent popup 5% OFF
+  // 2. Exit-intent popup 5% OFF (solo al intentar cerrar/salir, sin pisar el popup de bienvenida 10% OFF)
   if (sessionStorage.getItem(STORAGE_KEY)) return;
 
   var shown = false;
   var startTs = Date.now();
+
+  function hasOtherModalOpen() {
+    var modals = document.querySelectorAll('.modal.show, .modal-show, .modal-visible, [id*="promotional"].show, [id*="newsletter"].show');
+    for (var i = 0; i < modals.length; i++) {
+      if (modals[i].offsetParent !== null) return true;
+    }
+    return false;
+  }
 
   function getSku() {
     var el = document.querySelector('[data-product-sku], .js-product-sku, input[name="sku"]');
@@ -41,7 +49,7 @@
   }
 
   function showPopup() {
-    if (shown || sessionStorage.getItem(STORAGE_KEY)) return;
+    if (shown || sessionStorage.getItem(STORAGE_KEY) || hasOtherModalOpen()) return;
     shown = true;
     sessionStorage.setItem(STORAGE_KEY, '1');
 
@@ -116,13 +124,27 @@
     };
   }
 
-  // Desktop exit intent
-  document.addEventListener('mouseleave', function(e) {
-    if (e.clientY <= 12 && (Date.now() - startTs) > 5000) showPopup();
+  // Solo Desktop exit intent real (cursor sale hacia arriba de la ventana tras >= 8s)
+  document.addEventListener('mouseout', function(e) {
+    if (!e.relatedTarget && !e.toElement && e.clientY <= 5 && (Date.now() - startTs) > 8000) {
+      showPopup();
+    }
   });
 
-  // Fallback on PDP / cart after 25s
-  if (location.pathname.indexOf('/productos/') !== -1 || location.pathname.indexOf('/cart') !== -1) {
-    setTimeout(function() { showPopup(); }, 25000);
-  }
+  // Mobile exit intent: scroll rapido hacia arriba despues de haber bajado >= 350px y pasado >= 12s
+  var maxScrollY = 0;
+  var lastScrollY = window.scrollY || 0;
+  var lastScrollTs = Date.now();
+  window.addEventListener('scroll', function() {
+    var y = window.scrollY || 0;
+    if (y > maxScrollY) maxScrollY = y;
+    var now = Date.now();
+    var dy = lastScrollY - y;
+    var dt = now - lastScrollTs;
+    if (maxScrollY > 350 && (now - startTs) > 12000 && dy > 160 && dt < 350) {
+      showPopup();
+    }
+    lastScrollY = y;
+    lastScrollTs = now;
+  }, { passive: true });
 })();
