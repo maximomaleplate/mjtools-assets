@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-11 05:54 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-11 23:36 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Productos Destacados en Stock (278 variantes disponibles)
+## Productos Destacados en Stock (277 variantes disponibles)
 - [Disco Diamantado de Corte y Pulido para Vidrio de 115mm - Verde Musgo](https://mjtools.com.ar/productos/disco-diamantado-de-corte-y-pulido-de-vidrio-115-mm-ruhlmann-verde-musgo/) — SKU `15357` | Marca: Ruhlmann | Precio lista: $22,000 ARS (Transferencia 10% OFF: $19,800 ARS)
 - [Juego de Tubos Largos de 1/4 Llave Crique Alargue 12pc - Plateado](https://mjtools.com.ar/productos/juego-tubos-largos-1-4-llave-crique-alargue-12pc-ruhlmann-plateado/) — SKU `25003` | Marca: Ruhlmann | Precio lista: $50,313 ARS (Transferencia 10% OFF: $45,282 ARS)
 - [Punto Marca Automático Ru38100 para Madera Metal Plástico de 15 cm](https://mjtools.com.ar/productos/punto-marca-automatico-ruhlmann-ru38100-madera-metal-plastico-15-cm/) — SKU `38100` | Marca: Ruhlmann | Precio lista: $15,000 ARS (Transferencia 10% OFF: $13,500 ARS)
