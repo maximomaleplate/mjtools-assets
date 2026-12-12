@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-11 23:36 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-12 14:52 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (277 ítems activos al 2026-12-11 23:36 UTC)
+## Catálogo Completo en Stock (276 ítems activos al 2026-12-12 14:52 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -246,7 +246,6 @@
 ### Herramientas de mano > Niveles y medición
 - **Punto Marca Automático Ru38100 para Madera Metal Plástico de 15 cm** (SKU: `38100` | Marca: Ruhlmann) — $15,000 ARS (Transf: $13,500 ARS) — En stock — https://mjtools.com.ar/productos/punto-marca-automatico-ruhlmann-ru38100-madera-metal-plastico-15-cm/
 - **Escuadra Multiangulo Con Sombrero De Aluminio de 12 Pulgadas Rh - Gris** (SKU: `15502` | Marca: Ruhlmann) — $50,000 ARS (Transf: $45,000 ARS) — En stock — https://mjtools.com.ar/productos/escuadra-multiangulo-con-sombrero-de-aluminio-12-pulgadas-rh-gris/
-- **Escuadra Multiangulo Con Sombrero De Aluminio Speed Square** (SKU: `15500` | Marca: Ruhlmann) — $14,500 ARS (Transf: $13,050 ARS) — En stock — https://mjtools.com.ar/productos/escuadra-multiangulo-con-sombrero-de-aluminio-speed-square/
 - **Escuadra Carpinteria Aluminio Reforzado de 300 x 164 mm de 12 Pulgadas - Plateado** (SKU: `15506` | Marca: Ruhlmann) — $13,450 ARS (Transf: $12,105 ARS) — En stock — https://mjtools.com.ar/productos/escuadra-carpinteria-aluminio-reforzado-300-x-164-mm-12-pulg-plateado/
 - **Sondas Milimetricas Valvula Galgas Auto Moto (x20)** (SKU: `47450` | Marca: Ruhlmann) — $13,000 ARS (Transf: $11,700 ARS) — En stock — https://mjtools.com.ar/productos/sondas-milimetricas-valvula-galgas-auto-moto-20-pzs-ruhlmann/
 - **Nivel Laser Tipo Mouse Lineas En Cruz de 10 Mts Profesional de 90°** (SKU: `55053` | Marca: Ruhlmann) — $34,860 ARS (Transf: $31,374 ARS) — En stock — https://mjtools.com.ar/productos/nivel-laser-tipo-mouse-lineas-en-cruz-10-mts-profesional-90/

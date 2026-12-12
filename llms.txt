@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-11 23:36 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-12 14:52 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Productos Destacados en Stock (277 variantes disponibles)
+## Productos Destacados en Stock (276 variantes disponibles)
 - [Disco Diamantado de Corte y Pulido para Vidrio de 115mm - Verde Musgo](https://mjtools.com.ar/productos/disco-diamantado-de-corte-y-pulido-de-vidrio-115-mm-ruhlmann-verde-musgo/) — SKU `15357` | Marca: Ruhlmann | Precio lista: $22,000 ARS (Transferencia 10% OFF: $19,800 ARS)
 - [Juego de Tubos Largos de 1/4 Llave Crique Alargue 12pc - Plateado](https://mjtools.com.ar/productos/juego-tubos-largos-1-4-llave-crique-alargue-12pc-ruhlmann-plateado/) — SKU `25003` | Marca: Ruhlmann | Precio lista: $50,313 ARS (Transferencia 10% OFF: $45,282 ARS)
 - [Punto Marca Automático Ru38100 para Madera Metal Plástico de 15 cm](https://mjtools.com.ar/productos/punto-marca-automatico-ruhlmann-ru38100-madera-metal-plastico-15-cm/) — SKU `38100` | Marca: Ruhlmann | Precio lista: $15,000 ARS (Transferencia 10% OFF: $13,500 ARS)
@@ -57,6 +57,6 @@
 - [Mandril Autoajustable Para Dremel de 3000 Y Más](https://mjtools.com.ar/productos/mandril-autoajustable-ruhlmann-para-dremel-3000-y-mas/) — SKU `8511` | Marca: Ruhlmann | Precio lista: $8,611 ARS (Transferencia 10% OFF: $7,750 ARS)
 - [Kit de 3 Topes de Profundidad para Broca y Mecha (5, 6 y 8mm)](https://mjtools.com.ar/productos/kit-3-topes-de-profundidad-p-broca-mecha-5-6-8-mm-ruhlmann/) — SKU `51310` | Marca: Ruhlmann | Precio lista: $8,000 ARS (Transferencia 10% OFF: $7,200 ARS)
 - [Escuadra Multiangulo Con Sombrero De Aluminio de 12 Pulgadas Rh - Gris](https://mjtools.com.ar/productos/escuadra-multiangulo-con-sombrero-de-aluminio-12-pulgadas-rh-gris/) — SKU `15502` | Marca: Ruhlmann | Precio lista: $50,000 ARS (Transferencia 10% OFF: $45,000 ARS)
-- [Escuadra Multiangulo Con Sombrero De Aluminio Speed Square](https://mjtools.com.ar/productos/escuadra-multiangulo-con-sombrero-de-aluminio-speed-square/) — SKU `15500` | Marca: Ruhlmann | Precio lista: $14,500 ARS (Transferencia 10% OFF: $13,050 ARS)
 - [Plantilla Guia Centrador Tarugos para Madera Carpinteria](https://mjtools.com.ar/productos/plantilla-guia-centrador-tarugos-madera-carpinteria-ruhlmann/) — SKU `51304` | Marca: Ruhlmann | Precio lista: $18,500 ARS (Transferencia 10% OFF: $16,650 ARS)
 - [Mecha Boquilla para Tapones de Madera de 3/8"](https://mjtools.com.ar/productos/mecha-boquilla-para-tapones-de-madera-ruhlmann-3-8-mj/) — SKU `51101` | Marca: Ruhlmann | Precio lista: $6,412 ARS (Transferencia 10% OFF: $5,771 ARS)
+- [Mecha Escalonada de Titanio 4-32mm, Acero Rápido, para Baño](https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-32-acero-rapido-ruhlmann/) — SKU `51502` | Marca: Ruhlmann | Precio lista: $29,000 ARS (Transferencia 10% OFF: $26,100 ARS)
