@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Sun, 13 Dec 2026 06:27:52 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 23:50:39 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -2565,7 +2565,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_822254-mla78064547799_072024-o-13b6c9d501651d76a517835202184551-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_660390-mla77843590464_072024-o-255ccfa2b704eae8a017835202192678-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>20000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
@@ -3547,7 +3547,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_986451-mla110352221871_042026-o-44d46a61403cf3605917839467605019-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_790654-mla110352661155_042026-o-cb062ffb8b9d25ec1b17839467612776-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>20500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Herramientas de mano &gt; Llaves y alicates</g:product_type>
@@ -7367,7 +7367,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_673266-mla80538272613_112024-f-ddec0ff51dac4f582517857644926422-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_909800-mla80532137561_112024-f-df456de61f7895b43e17857644929413-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>30906.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Mecánica automotriz &gt; Kits de mecánica</g:product_type>
@@ -7727,7 +7727,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_925300-mla86516697503_062025-o-35aabe66d44bf991cd17857668106329-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_706233-mla86515903811_062025-o-63a3e35b235b006f5f17857668101386-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>172500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
@@ -8188,7 +8188,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_877941-mla109143770398_042026-o-4872607bb7ffabe95c17858558387154-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_834133-mla109143592098_042026-o-7b1d2741f01aceea1d17858558394631-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>10500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Carpintería y construcción &gt; Accesorios de perforación</g:product_type>
@@ -12285,7 +12285,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_832985-mla111690579165_052026-o-c295114f403c9a985617955471745885-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_947645-mla111690966441_052026-o-ae0737045098d6cb0717955471752990-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>10000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
@@ -12324,7 +12324,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_861586-mla110884722458_052026-o-0c0e78e1ac8d3bde4f17955471805448-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_923487-mla110884053896_052026-o-a514d850afe2f33dda17955471812868-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>11500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
@@ -15044,9 +15044,23 @@ Garantía 30 días</g:description>
     <item>
       <g:id>51226</g:id>
       <g:item_group_id>385801362</g:item_group_id>
-      <g:title>Espátula De Construcción Mj Tools Set Espátulas C/cuchilla</g:title>
-      <g:description>Espátula De Construcción Mj Tools Set Espátulas C/cuchilla</g:description>
-      <g:link>https://mjtools.com.ar/productos/espatula-de-construccion-mj-tools-set-espatulas-c-cuchilla-17x96/</g:link>
+      <g:title>Set 2 Rasquetas Raspador Quita Calcos y Adhesivos + 100 Cuchillas Plásticas - MJ Tools</g:title>
+      <g:description>Set de 2 rasquetas ergonómicas con 100 cuchillas plásticas de repuesto de doble filo, ideal para despegar calcomanías, etiquetas, restos de pegamento, vinilos y polarizados sin rayar la superficie.
+Incluye 2 mangos raspadores ergonómicos con agarre firme y ojal para colgar en el taller
+100 hojas plásticas antirayas de doble filo para máxima duración y recambio rápido a presión
+Seguro sobre superficies delicadas: vidrios, parabrisas, polarizados, pintura automotriz, vitrocerámica y acrílico
+Remueve adhesivos secos, etiquetas comerciales, restos de cinta, silicona y grasa adherida en segundos
+Herramienta práctica para detailing automotor, colocadores de vinilo, vidriería y hogar Ver ficha técnica completa
+Marca MJ Tools
+Modelo 51226 - Set Raspador con 100 Hojas
+Cantidad de rasquetas 2 mangos raspadores
+Repuestos incluidos 100 cuchillas plásticas doble filo
+Material del mango Plástico rígido ergonómico
+Material de la hoja Plástico de alta densidad antirayas
+Es colgable Sí
+Usos recomendados Remoción de etiquetas, calcos, polarizados y adhesivos
+Garantía 30 días</g:description>
+      <g:link>https://mjtools.com.ar/productos/set-2-rasquetas-raspador-quita-calcos-adhesivos-100-cuchillas-mj-tools/</g:link>
       <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_628912-mla121077314368_122026-o-920ac0cc8f0943ff4717964048099155-1024-1024.jpg</g:image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_751367-mla121077835342_122026-o-fab4bfcc7764a08cf917964048105425-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_697402-mla122874534623_122026-o-aff76ebc92d73b577817964048106833-1024-1024.webp</g:additional_image_link>
@@ -15057,7 +15071,7 @@ Garantía 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>14100.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Herramientas y Taller</g:product_type>
+      <g:product_type>Herramientas de mano &gt; Mecánica automotriz &gt; Carrocería</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.55 kg</g:shipping_weight>
       <g:shipping>
@@ -15119,42 +15133,20 @@ Garantía 30 días</g:description>
     <item>
       <g:id>43408</g:id>
       <g:item_group_id>385801440</g:item_group_id>
-      <g:title>Embudo De Cocina Mj Tools Kit Embudo Multifunción</g:title>
-      <g:description>FICHA TECNICA
-Tipo de producto: Kit de embudo para carga de aceite de motor con adaptadores universales.
-Capacidad del embudo: 1,5 Qt (aprox. 1,4 litros).
-Material del embudo: PVC transparente.
-Sistema antiderrame: Cono interno que dirige el flujo de aceite.
-Conexión: Adaptadores roscados intercambiables y codos de nylon de 45°.
-CONTENIDO DEL KIT
-- 1 embudo transparente de 1,5 Qt (aprox. 1,4 L) con cono antiderrame.
-- 12 adaptadores multicolor para distintas bocas de carga de aceite.
-- 2 codos de nylon de 45°.
-- 1 conector con válvula de cierre.
-- 1 tapa.
-- 2 placas organizadoras magnéticas.
-- Clips de sujeción.
-DESCRIPCION DEL PRODUCTO
-Kit completo para cargar aceite de motor de forma limpia y sin derrames. El adaptador correspondiente se enrosca en la boca de carga del motor y el embudo queda firme en su lugar, con las manos libres para volcar el aceite.
-El vaso transparente permite controlar visualmente el nivel de llenado y el cono antiderrame dirige el flujo hacia la boca de carga. La válvula de cierre permite cortar el paso del aceite en cualquier momento, por ejemplo para retirar el embudo sin que gotee. Los codos de 45° facilitan el acceso a bocas de carga ubicadas en lugares incómodos del vano motor, y la tapa protege el contenido del polvo y la suciedad.
-Los 12 adaptadores de colores cubren distintas medidas y roscas de bocas de carga, por lo que el kit sirve para una gran variedad de autos, camionetas, motos y otras máquinas. Las placas organizadoras magnéticas mantienen los adaptadores ordenados y a mano durante el trabajo.
-CARACTERISTICAS PRINCIPALES
-Llenado limpio y seguro: Evita derrames y mantiene limpio el motor y el área de trabajo.
-12 adaptadores universales: Se adapta a distintas bocas de carga de aceite.
-Válvula de cierre: Controla el paso del aceite de forma segura.
-Codos de 45°: Mayor comodidad y acceso en espacios reducidos.
-Vaso transparente: Control visual del llenado.
-Reutilizable: Para uso en taller o en casa, en cada cambio de aceite.
-APLICACIONES
-Cambio y reposición de aceite de motor en autos, camionetas, motos, cuatriciclos, utilitarios y maquinaria. También puede usarse para otros fluidos como líquido refrigerante.
-PREGUNTAS FRECUENTES
-¿Qué incluye el kit?
-1 embudo de 1,5 Qt, 12 adaptadores, 2 codos de 45°, 1 conector con válvula de cierre, 1 tapa, 2 placas organizadoras magnéticas y clips de sujeción.
-¿Sirve para mi auto?
-Los 12 adaptadores cubren las bocas de carga más comunes. Recomendamos verificar la medida de la boca de carga de tu vehículo.
-¿El embudo queda fijo solo?
-Sí, el adaptador se enrosca en la boca de carga y el embudo queda firme, sin necesidad de sostenerlo.</g:description>
-      <g:link>https://mjtools.com.ar/productos/embudo-de-cocina-mj-tools-kit-embudo-multifuncion-2eyuc/</g:link>
+      <g:title>Kit Embudo Carga de Aceite de Motor con 12 Adaptadores Antiderrame - MJ Tools</g:title>
+      <g:description>Kit profesional para carga de aceite de motor manos libres y sin derrames, con vaso transparente de 1,4 L, válvula de paso, codos de 45° y 12 adaptadores roscados y bayoneta universales.
+12 adaptadores codificados por color para bocas de carga de aceite de múltiples marcas de autos y camionetas
+Válvula de cierre integrada y cono interno antiderrame que evitan goteos sobre el motor
+2 codos acodados de 45° para acceder cómodamente a bocas de llenado profundas o inclinadas
+Vaso graduado de PVC transparente de 1,5 Qt (1,4 litros) con tapa protectora antipolvo
+Incluye 2 placas organizadoras para mantener todos los adaptadores ordenados en el taller Ver ficha técnica completa
+Marca MJ Tools
+Modelo 43408 - Kit Embudo Multifunción Motor
+Capacidad 1,5 Qt (aprox. 1,4 litros)
+Material PVC transparente y adaptadores de nylon reforzado
+Piezas incluidas Embudo 1,4 L + tapa + válvula + 2 codos 45° + 12 adaptadores + 2 organizadores
+Garantía 30 días</g:description>
+      <g:link>https://mjtools.com.ar/productos/kit-embudo-carga-aceite-motor-12-adaptadores-antiderrame-mj-tools/</g:link>
       <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_771974-mla122870390163_122026-o-4eb2213066c379950317964048311564-1024-1024.jpg</g:image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_938077-mla121073167918_122026-o-4666bdf671c35c63b317964048318578-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_826822-mla122870092741_122026-o-2125abd032932e2b4f17964048319949-1024-1024.webp</g:additional_image_link>
@@ -15164,7 +15156,7 @@ Sí, el adaptador se enrosca en la boca de carga y el embudo queda firme, sin ne
       <g:availability>in_stock</g:availability>
       <g:price>94000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Herramientas y Taller</g:product_type>
+      <g:product_type>Mecánica automotriz &gt; Kits de mecánica</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.90 kg</g:shipping_weight>
       <g:shipping>
@@ -15193,6 +15185,43 @@ Sí, el adaptador se enrosca en la boca de carga y el embudo queda firme, sin ne
       <g:product_type>Herramientas y Taller</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.80 kg</g:shipping_weight>
+      <g:shipping>
+        <g:country>AR</g:country>
+        <g:service>Envío Estándar a Domicilio</g:service>
+        <g:price>6500.00 ARS</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>56515, 56516</g:id>
+      <g:item_group_id>387934518</g:item_group_id>
+      <g:title>Combo x2 Terrajas Macho Roscar Ext. e Int. 1/2 y 3/4 Para Taladro - Ruhlmann</g:title>
+      <g:description>Combo plomero x2 terrajas macho roscadoras duales (rosca interna y externa) medidas 1/2" y 3/4" marca Ruhlmann, diseñadas para roscar caños de PVC y polipropileno en segundos con cualquier taladro.
+Incluye ambas medidas estándar de instalaciones de agua: 1 cabezal de 1/2" (RU56515) + 1 cabezal de 3/4" (RU56516)
+Doble función en cada pieza: talla rosca macho exterior y hembra interior limpia y sin fugas
+Vástago hexagonal compatible con taladros inalámbricos, eléctricos y atornilladores
+Fabricadas en acero de aleación de alta dureza para uso intensivo en obra y reparaciones
+Apto para caños plásticos de agua fría/caliente (PVC blanco, polipropileno verde y PPR) Ver ficha técnica completa
+Marca Ruhlmann
+Modelos incluidos RU56515 (1/2") + RU56516 (3/4")
+Cantidad de piezas 2 terrajas duales (interna y externa)
+Herramienta compatible Taladro eléctrico o inalámbrico
+Caños compatibles PVC, Polipropileno y PPR
+Material Acero de aleación templado
+Garantía 30 días</g:description>
+      <g:link>https://mjtools.com.ar/productos/combo-x2-terrajas-macho-roscar-ext-int-1-2-y-3-4-para-taladro-ruhlmann/</g:link>
+      <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/combo_terrajas_1_2_y_3_4-012cf6f205a1a9cf6717971963010146-1024-1024.png</g:image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/fotos-para-portadas-tn-9-748ae7c26bf579414c17858580776692-1024-1024-56102de4319798470f17971963023940-1024-1024.png</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/fotos-para-portadas-tn-5-44de0a3b0a94e39eb617863671706355-1024-1024-f27e715fd95c130f1817971963062782-1024-1024.png</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_997076-mla107653049561_022026-o-525776e82c1ed9252a17858558358278-1024-1024-b1491e47d047f28e0c17971963096329-1024-1024.jpg</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_692403-mla106752356322_022026-o-36fe0af5de1842a2c917861106191765-1024-1024-7b6ae40cef68cc74c617971963104271-1024-1024.webp</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>22000.00 ARS</g:price>
+      <g:google_product_category>1167</g:google_product_category>
+      <g:product_type>Carpintería y construcción &gt; Accesorios de perforación</g:product_type>
+      <g:brand>Ruhlmann</g:brand>
+      <g:mpn>56515, 56516</g:mpn>
+      <g:shipping_weight>0.25 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
         <g:service>Envío Estándar a Domicilio</g:service>

@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-13 06:27 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-13 23:50 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (273 ítems activos al 2026-12-13 06:27 UTC)
+## Catálogo Completo en Stock (273 ítems activos al 2026-12-13 23:50 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -45,8 +45,10 @@
 - **Kit de 3 Topes de Profundidad para Mecha (5, 6 y 8mm)** (SKU: `51311` | Marca: Ruhlmann) — $7,500 ARS (Transf: $6,750 ARS) — En stock — https://mjtools.com.ar/productos/kit-3-topes-de-profundidad-para-mecha-5-6-8-mm-ruhlmann-mj/
 - **Piedra Repuesto Para Afilador De Mechas Y Brocas Universal Chicle - Rosa** (SKU: `8701` | Marca: Ruhlmann) — $4,000 ARS (Transf: $3,600 ARS) — En stock — https://mjtools.com.ar/productos/piedra-repuesto-para-afilador-de-mechas-y-brocas-universal-rosa-chicle/
 - **Soporte Para Mecha Cuadrada** (SKU: `56505` | Marca: Ruhlmann) — $48,000 ARS (Transf: $43,200 ARS) — En stock — https://mjtools.com.ar/productos/soporte-para-mecha-cuadrada-ruhlmann-mj/
+- **Terraja Macho Roscar Ext. Int. de 1/2 Modelo Ru56515 Redonda** (SKU: `56515` | Marca: Ruhlmann) — $10,500 ARS (Transf: $9,450 ARS) — En stock — https://mjtools.com.ar/productos/terraja-macho-roscar-ext-int-1-2-modelo-ru56515-ruhlmann-redonda/
 - **Terraja Macho Roscar Ext. Int. de 3/4 Para Taladro** (SKU: `56516` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/terraja-macho-roscar-ext-int-3-4-ruhlmann-para-taladro-mj/
 - **Mini Mandril Taladro Encastre de 1/4 Mechas de 0.3 A 6.5mm** (SKU: `56080` | Marca: Ruhlmann) — $22,000 ARS (Transf: $19,800 ARS) — En stock — https://mjtools.com.ar/productos/mini-mandril-taladro-enc-1-4-mechas-0-3-a-6-5mm-ruhlmann/
+- **Combo x2 Terrajas Macho Roscar Ext. e Int. 1/2 y 3/4 Para Taladro - Ruhlmann** (SKU: `56515, 56516` | Marca: Ruhlmann) — $22,000 ARS (Transf: $19,800 ARS) — En stock — https://mjtools.com.ar/productos/combo-x2-terrajas-macho-roscar-ext-int-1-2-y-3-4-para-taladro-ruhlmann/
 
 ### Carpintería y construcción > Hardware y ferretería > Tornillería y fijaciones
 - **Tornillos Pocket Hole para Madera Surtidos Carpinteria (x260)** (SKU: `75000` | Marca: Ruhlmann) — $32,999 ARS (Transf: $29,699 ARS) — En stock — https://mjtools.com.ar/productos/tornillos-pocket-hole-madera-surtidos-carpinteria-260-unid/
@@ -64,7 +66,6 @@
 - **Mecha Boquilla para Tapones de Madera de 3/8"** (SKU: `51101` | Marca: Ruhlmann) — $6,412 ARS (Transf: $5,771 ARS) — En stock — https://mjtools.com.ar/productos/mecha-boquilla-para-tapones-de-madera-ruhlmann-3-8-mj/
 - **Mecha Escalonada de Titanio 4-32mm, Acero Rápido, para Baño** (SKU: `51502` | Marca: Ruhlmann) — $29,000 ARS (Transf: $26,100 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-32-acero-rapido-ruhlmann/
 - **Kit de 3 Boquillas Tapones para Madera (1/2", 3/8" y 5/16")** (SKU: `51100, 51101, 51102` | Marca: Ruhlmann) — $25,300 ARS (Transf: $22,770 ARS) — En stock — https://mjtools.com.ar/productos/kit-3-boquillas-tapones-madera-1-2-3-8-5-16-ruhlmann-mjtools/
-- **Mecha Cuadrada de 1/2** (SKU: `56502` | Marca: Ruhlmann) — $20,000 ARS (Transf: $18,000 ARS) — En stock — https://mjtools.com.ar/productos/mecha-cuadrada-1-2-ruhlmann-mj/
 - **Mecha Para Realizar Agujeros Cuadrados de 5/16** (SKU: `56500` | Marca: Ruhlmann) — $14,999 ARS (Transf: $13,499 ARS) — En stock — https://mjtools.com.ar/productos/mecha-para-realizar-agujeros-cuadrados-5-16-ruhlmann/
 - **Mecha Para Realizar Agujeros Cuadrados de 3/8** (SKU: `56501` | Marca: Ruhlmann) — $25,000 ARS (Transf: $22,500 ARS) — En stock — https://mjtools.com.ar/productos/mecha-para-realizar-agujeros-cuadrados-3-8-ruhlmann/
 - **Mecha Biselador Avellanador de 6mm de 16mm** (SKU: `51004` | Marca: Ruhlmann) — $6,000 ARS (Transf: $5,400 ARS) — En stock — https://mjtools.com.ar/productos/mecha-biselador-avellanador-6mm-16mm-ruhlmann-mjtools/
@@ -73,7 +74,6 @@
 - **Mecha Para Realizar Agujeros Cuadrados de 9/16** (SKU: `56503` | Marca: Ruhlmann) — $27,100 ARS (Transf: $24,390 ARS) — En stock — https://mjtools.com.ar/productos/mecha-para-realizar-agujeros-cuadrados-9-16-ruhlmann/
 - **Mecha Copa Diamantada Cónica de 2-38mm para Porcelanato Biselado** (SKU: `15371` | Marca: Ruhlmann) — $32,000 ARS (Transf: $28,800 ARS) — En stock — https://mjtools.com.ar/productos/mecha-copa-diamantada-conica-2-38mm-porcelanato-biselado/
 - **Set de 5 Mecha Copa De Acero Rápido Para Metales Hss** (SKU: `60041` | Marca: Ruhlmann) — $45,000 ARS (Transf: $40,500 ARS) — En stock — https://mjtools.com.ar/productos/set-5-mecha-copa-de-acero-rapido-para-metales-hss/
-- **Set de 3 Mechas Broca Para Agujeros Cuadrados Con Guia** (SKU: `56500,56501,56502,56505` | Marca: MJ Tools) — $172,500 ARS (Transf: $155,250 ARS) — En stock — https://mjtools.com.ar/productos/set-3-mechas-broca-para-agujeros-cuadrados-con-guia-mj/
 - **Mecha Copa Diamantada de 8mm para Porcelanato Amoladora Tungsteno** (SKU: `15601` | Marca: Ruhlmann) — $11,500 ARS (Transf: $10,350 ARS) — En stock — https://mjtools.com.ar/productos/mecha-copa-diamantada-8mm-porcelanato-amoladora-tungsteno/
 - **Mecha Copa Diamante de 6mm para Cerámica y Mármol Alto Rendimiento** (SKU: `15600` | Marca: Ruhlmann) — $10,500 ARS (Transf: $9,450 ARS) — En stock — https://mjtools.com.ar/productos/mecha-copa-diamante-6mm-ceramica-marmol-alto-rendimiento/
 - **Set de 5 Mechas Copa Diamantada para Porcelanato y Cerámica de 1/4** (SKU: `15603` | Marca: Ruhlmann) — $23,200 ARS (Transf: $20,880 ARS) — En stock — https://mjtools.com.ar/productos/juego-set-5-mechas-copa-diamantada-porcelanato-ceramica-1-4/
@@ -122,8 +122,6 @@
 - **Disco de Corte de 115 mm para Hormigón, Granito y Mármol - Negro** (SKU: `15359` | Marca: Ruhlmann) — $22,500 ARS (Transf: $20,250 ARS) — En stock — https://mjtools.com.ar/productos/disco-corte-115-mm-ruhlmann-hormigon-granito-marmol-negro/
 - **Disco de Corte Amoladora de 115mm para Madera Yeso Clavo de 4,5 Pulgada - Negro** (SKU: `15302` | Marca: Ruhlmann) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/disco-corte-madera-115mm-ruhlmann-carburo-amoladora-negro/
 - **Kit Adaptador De Amoladora Lijadora De Banda M14/m10 40-42mm** (SKU: `51225` | Marca: Ruhlmann) — $23,000 ARS (Transf: $20,700 ARS) — En stock — https://mjtools.com.ar/productos/kit-adaptador-de-amoladora-lijadora-de-banda-m14-m10-40-42mm-11l45/
-- **Soporte De Pared Para Amoladora Milwaukee Organizador Taller** (SKU: `soporteAmoladoraAngular` | Marca: MJ Tools) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/soporte-de-pared-para-amoladora-milwaukee-organizador-taller-196u5/
-- **Soporte Pared Colgador Para Amoladora Angular 4.5 Universal** (SKU: `soporteParedAmoladora` | Marca: MJ Tools) — $11,500 ARS (Transf: $10,350 ARS) — En stock — https://mjtools.com.ar/productos/soporte-pared-colgador-para-amoladora-angular-4-5-universal-1xbfv/
 - **Disco Corte Diamantado Ultrafino 50mm Dremel Cerámica Plateado** (SKU: `8518` | Marca: Ruhlmann) — $24,750 ARS (Transf: $22,275 ARS) — En stock — https://mjtools.com.ar/productos/disco-corte-diamantado-ultrafino-50mm-dremel-ceramica-plateado-ptoub/
 - **Disco Diamantado 30mm Corte Porcelanato Torno Plateado** (SKU: `8516` | Marca: Ruhlmann) — $31,350 ARS (Transf: $28,215 ARS) — En stock — https://mjtools.com.ar/productos/disco-diamantado-30mm-corte-porcelanato-torno-plateado-1rwc9/
 - **Disco Lija Diamantado 115mm Pulido Mármol Cerámica Granito Grano 100** (SKU: `DISCO_GRANITO` | Marca: Ruhlmann) — $25,628 ARS (Transf: $23,065 ARS) — En stock — https://mjtools.com.ar/productos/disco-lija-diamantado-115mm-pulido-marmol-ceramica-granito-grano-100-15y30/
@@ -226,6 +224,7 @@
 ### Herramientas de mano > Llaves y alicates
 - **Juego de Llaves L Torx Tamper Cortas (x9) - Negro** (SKU: `30252` | Marca: Ruhlmann) — $9,800 ARS (Transf: $8,820 ARS) — En stock — https://mjtools.com.ar/productos/juego-de-llaves-l-torx-tumper-cortas-9-pzas-mj-ruhlmann-negro/
 - **Juego de Llaves Allen Extra Larga Milim (x9) Rulmann - Plateado** (SKU: `30505` | Marca: Ruhlmann) — $21,780 ARS (Transf: $19,602 ARS) — En stock — https://mjtools.com.ar/productos/juego-de-llaves-allen-extra-larga-milim-9-pzas-mj-rulmann-plateado/
+- **Llave Estriada Larga 14mm-15mm Polea Tensores Poly V** (SKU: `43196` | Marca: MJ Tools) — $20,500 ARS (Transf: $18,450 ARS) — En stock — https://mjtools.com.ar/productos/llave-estriada-larga-14mm-15mm-polea-tensores-poly-v-mj/
 - **Juego de Llaves Comb Fijas Torx de 6-8 A 20-24 - Gris** (SKU: `30303` | Marca: MJ Tools) — $47,699 ARS (Transf: $42,929 ARS) — En stock — https://mjtools.com.ar/productos/juego-llaves-comb-fijas-torx-6-8-a-20-24-ruhlmann-gris/
 - **Juego de Alicate Seeger de 4 Puntas Intercambiables de 160mm** (SKU: `1020` | Marca: MJ Tools) — $110,000 ARS (Transf: $99,000 ARS) — En stock — https://mjtools.com.ar/productos/juego-alicate-seeger-ruhlmann-4-puntas-intercambiables-160mm/
 - **Pinza Crimpeadora Terminales Tubulares 0.25-10mm Puntera** (SKU: `48108` | Marca: Ruhlmann) — $26,500 ARS (Transf: $23,850 ARS) — En stock — https://mjtools.com.ar/productos/pinza-crimpeadora-terminales-tubulares-0-25-10mm-puntera-mj/
@@ -237,6 +236,9 @@
 - **Sacafiltro A Fleje de 65-100mm** (SKU: `39016` | Marca: Ruhlmann) — $14,000 ARS (Transf: $12,600 ARS) — En stock — https://mjtools.com.ar/productos/sacafiltro-a-fleje-ruhlmann-65-100mm/
 - **Llave Saca Filtro Aceite Cadena Profesional Sacafiltro** (SKU: `39015` | Marca: Ruhlmann) — $21,000 ARS (Transf: $18,900 ARS) — En stock — https://mjtools.com.ar/productos/llave-saca-filtro-aceite-cadena-profesional-sacafiltro-mj/
 - **Llave Estriada Extra Larga de 17 x 19mm Tensora Poly-v - Plateado** (SKU: `43197` | Marca: Ruhlmann) — $43,000 ARS (Transf: $38,700 ARS) — En stock — https://mjtools.com.ar/productos/llave-estriada-extra-larga-17-x-19mm-tensora-poly-v-ruhlmann/
+
+### Herramientas de mano > Mecánica automotriz > Carrocería
+- **Set 2 Rasquetas Raspador Quita Calcos y Adhesivos + 100 Cuchillas Plásticas - MJ Tools** (SKU: `51226` | Marca: MJ Tools) — $14,100 ARS (Transf: $12,690 ARS) — En stock — https://mjtools.com.ar/productos/set-2-rasquetas-raspador-quita-calcos-adhesivos-100-cuchillas-mj-tools/
 
 ### Herramientas de mano > Mecánica automotriz > Herramientas de Alto Impacto
 - **Juego Bocallaves Tubos Puntas Torx 1/2 X 32 Pz Maletin** (SKU: `43386` | Marca: MJ Tools) — $160,000 ARS (Transf: $144,000 ARS) — En stock — https://mjtools.com.ar/productos/juego-bocallaves-tubos-puntas-torx-1-2-x-32-pz-maletin-3d9gk/
@@ -282,10 +284,8 @@
 - **Seguro de Envío y Garantía Extendida MJ Tools - Plan 10% - $7.500** (SKU: `GARANTIA-7500` | Marca: MJ Tools) — $7,500 ARS (Transf: $6,750 ARS) — En stock — https://mjtools.com.ar/productos/seguro-de-envio-y-garantia-extendida-mj-tools-1uyvy/?variant=1646384768
 - **Seguro de Envío y Garantía Extendida MJ Tools - Plan 10% - $10.000** (SKU: `GARANTIA-10000` | Marca: MJ Tools) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/seguro-de-envio-y-garantia-extendida-mj-tools-1uyvy/?variant=1646384780
 - **Seguro de Envío y Garantía Extendida MJ Tools - Plan 10% - $15.000** (SKU: `GARANTIA-15000` | Marca: MJ Tools) — $15,000 ARS (Transf: $13,500 ARS) — En stock — https://mjtools.com.ar/productos/seguro-de-envio-y-garantia-extendida-mj-tools-1uyvy/?variant=1646384784
-- **Espátula De Construcción Mj Tools Set Espátulas C/cuchilla** (SKU: `51226` | Marca: MJ Tools) — $14,100 ARS (Transf: $12,690 ARS) — En stock — https://mjtools.com.ar/productos/espatula-de-construccion-mj-tools-set-espatulas-c-cuchilla-17x96/
 - **Topes Calibradores Para Escuadra De Carpintero Trazador De Escaleras Escalones Stair Gauge 2 Piezas Aluminio Anodizado Con Gancho Corte De Angulos Gui** (SKU: `51312` | Marca: MJ Tools) — $30,000 ARS (Transf: $27,000 ARS) — En stock — https://mjtools.com.ar/productos/topes-calibradores-para-escuadra-de-carpintero-trazador-de-escaleras-escalones-stair-gauge-2-piezas-aluminio-anodizado-con-gancho-corte-de-angulos-guias-para-regla-mj-tools-zona-norte-ua7i2/
 - **Mj Tools Sondas Doble X26** (SKU: `47454` | Marca: MJ Tools) — $28,500 ARS (Transf: $25,650 ARS) — En stock — https://mjtools.com.ar/productos/mj-tools-sondas-doble-x26-o267q/
-- **Embudo De Cocina Mj Tools Kit Embudo Multifunción** (SKU: `43408` | Marca: MJ Tools) — $94,000 ARS (Transf: $84,600 ARS) — En stock — https://mjtools.com.ar/productos/embudo-de-cocina-mj-tools-kit-embudo-multifuncion-2eyuc/
 - **Tuerca Mj Tools Insertos Para Madera** (SKU: `56506` | Marca: MJ Tools) — $53,500 ARS (Transf: $48,150 ARS) — En stock — https://mjtools.com.ar/productos/tuerca-mj-tools-insertos-para-madera-1b5az/
 
 ### Mecánica automotriz > Carpintería y construcción > Accesorios de perforación > Herramientas de Alto Impacto
@@ -306,7 +306,9 @@
 - **Emulador de Airbag Universal (x6)** (SKU: `airbag_x6` | Marca: MJ Tools) — $21,500 ARS (Transf: $19,350 ARS) — En stock — https://mjtools.com.ar/productos/emulador-de-airbag-universal-x-6-unidades/
 - **Kit Reparacion Rueda Auto Moto Bici (x7)** (SKU: `43707` | Marca: Ruhlmann) — $7,000 ARS (Transf: $6,300 ARS) — En stock — https://mjtools.com.ar/productos/kit-reparacion-rueda-auto-moto-bici-7-pc-ruhlmann/
 - **Kit Reparacion Rueda Auto Moto Bici (x9)** (SKU: `43706` | Marca: Ruhlmann) — $14,999 ARS (Transf: $13,499 ARS) — En stock — https://mjtools.com.ar/productos/kit-reparacion-rueda-auto-moto-bici-9-pc-ruhlmann/
+- **Kit de 2 Eslinga Cinta Amarre Con Crique Resist de 700kg - Naranja** (SKU: `90100` | Marca: Ruhlmann) — $30,906 ARS (Transf: $27,815 ARS) — En stock — https://mjtools.com.ar/productos/kit-2-eslinga-cinta-amarre-c-crique-resist-700kg-mj-ruhlman-naranja/
 - **Medidor De Aire Presión Neumático Manguera 100psi** (SKU: `46003` | Marca: Ruhlmann) — $15,500 ARS (Transf: $13,950 ARS) — En stock — https://mjtools.com.ar/productos/medidor-de-aire-presion-neumatico-manguera-100psi-mjruhlmann/
+- **Kit Embudo Carga de Aceite de Motor con 12 Adaptadores Antiderrame - MJ Tools** (SKU: `43408` | Marca: MJ Tools) — $94,000 ARS (Transf: $84,600 ARS) — En stock — https://mjtools.com.ar/productos/kit-embudo-carga-aceite-motor-12-adaptadores-antiderrame-mj-tools/
 
 ### Mecánica automotriz > Motor y distribución
 - **Compresometro Tester Kit Ru42002** (SKU: `42002` | Marca: MJ Tools) — $40,000 ARS (Transf: $36,000 ARS) — En stock — https://mjtools.com.ar/productos/compresometro-tester-kit-mj-ruhlmann-ru42002/
