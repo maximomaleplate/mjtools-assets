@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-14 14:14 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-15 11:33 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (273 ítems activos al 2026-12-14 14:14 UTC)
+## Catálogo Completo en Stock (273 ítems activos al 2026-12-15 11:33 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -54,7 +54,6 @@
 - **Tornillos Pocket Hole para Madera Surtidos Carpinteria (x260)** (SKU: `75000` | Marca: Ruhlmann) — $32,999 ARS (Transf: $29,699 ARS) — En stock — https://mjtools.com.ar/productos/tornillos-pocket-hole-madera-surtidos-carpinteria-260-unid/
 
 ### Carpintería y construcción > Herramientas para carpintería
-- **Hoja Caladora Para sierra (x10) de 127mm** (SKU: `18501` | Marca: Ruhlmann) — $10,900 ARS (Transf: $9,810 ARS) — En stock — https://mjtools.com.ar/productos/hoja-caladora-p-sierra-10-pc-127mm-ruhlmann/
 - **Plantilla Guia Centrador Tarugos para Madera Carpinteria** (SKU: `51304` | Marca: Ruhlmann) — $18,500 ARS (Transf: $16,650 ARS) — En stock — https://mjtools.com.ar/productos/plantilla-guia-centrador-tarugos-madera-carpinteria-ruhlmann/
 - **Calisuar Escariador De Mano (x4) de 3-13mm Y 5-16 Mm** (SKU: `52030` | Marca: Ruhlmann) — $29,000 ARS (Transf: $26,100 ARS) — En stock — https://mjtools.com.ar/productos/calisuar-escariador-de-mano-4-pc-3-13mm-y-5-16-mm-ruhlmann/
 - **Hoja Sierra Caladora Profundidad Universal de 50653** (SKU: `18502_x1` | Marca: MJ Tools) — $9,265 ARS (Transf: $8,338 ARS) — En stock — https://mjtools.com.ar/productos/hoja-sierra-caladora-profundidad-universal-50653-mj-tools/
@@ -224,7 +223,6 @@
 ### Herramientas de mano > Llaves y alicates
 - **Juego de Llaves L Torx Tamper Cortas (x9) - Negro** (SKU: `30252` | Marca: Ruhlmann) — $9,800 ARS (Transf: $8,820 ARS) — En stock — https://mjtools.com.ar/productos/juego-de-llaves-l-torx-tumper-cortas-9-pzas-mj-ruhlmann-negro/
 - **Juego de Llaves Allen Extra Larga Milim (x9) Rulmann - Plateado** (SKU: `30505` | Marca: Ruhlmann) — $21,780 ARS (Transf: $19,602 ARS) — En stock — https://mjtools.com.ar/productos/juego-de-llaves-allen-extra-larga-milim-9-pzas-mj-rulmann-plateado/
-- **Llave Estriada Larga 14mm-15mm Polea Tensores Poly V** (SKU: `43196` | Marca: MJ Tools) — $20,500 ARS (Transf: $18,450 ARS) — En stock — https://mjtools.com.ar/productos/llave-estriada-larga-14mm-15mm-polea-tensores-poly-v-mj/
 - **Juego de Llaves Comb Fijas Torx de 6-8 A 20-24 - Gris** (SKU: `30303` | Marca: MJ Tools) — $47,699 ARS (Transf: $42,929 ARS) — En stock — https://mjtools.com.ar/productos/juego-llaves-comb-fijas-torx-6-8-a-20-24-ruhlmann-gris/
 - **Juego de Alicate Seeger de 4 Puntas Intercambiables de 160mm** (SKU: `1020` | Marca: MJ Tools) — $110,000 ARS (Transf: $99,000 ARS) — En stock — https://mjtools.com.ar/productos/juego-alicate-seeger-ruhlmann-4-puntas-intercambiables-160mm/
 - **Pinza Crimpeadora Terminales Tubulares 0.25-10mm Puntera** (SKU: `48108` | Marca: Ruhlmann) — $26,500 ARS (Transf: $23,850 ARS) — En stock — https://mjtools.com.ar/productos/pinza-crimpeadora-terminales-tubulares-0-25-10mm-puntera-mj/
@@ -371,9 +369,9 @@
 - **Combo de 2 Pares Porta Patente Liberacion Rapida Auto - Negro** (SKU: `portaPatente_Nx2` | Marca: MJ Tools) — $29,000 ARS (Transf: $26,100 ARS) — En stock — https://mjtools.com.ar/productos/combo-x2-pares-porta-patente-negro-liberacion-rapida-auto/
 
 ### Repuestos de moto y auto > Accesorios de carrocería > Repuestos Nissan Tiida
+- **Moldura Grilla Parabrisas Derecha Nissan Tiida (x1) - Negro** (SKU: `Der_mold_parabrisa` | Marca: MJ Tools) — $13,500 ARS (Transf: $12,150 ARS) — En stock — https://mjtools.com.ar/productos/moldura-grilla-parabrisas-derecha-nissan-tiida-1-unidad-negro/
 - **Centro de Llanta Nissan Tiida Sentra Versa Note Kicks de 54mm - Plateado** (SKU: `centro_x1G54viejo` | Marca: MJ Tools) — $19,000 ARS (Transf: $17,100 ARS) — En stock — https://mjtools.com.ar/productos/centro-llanta-nissan-tiida-sentra-versa-note-kicks-gris-54mm-plateado/
 - **Centro de Llanta Nissan Frontier de 63mm Linea Nueva Tapa - Negro** (SKU: `Centro63_x1NmodNuevo` | Marca: MJ Tools) — $30,000 ARS (Transf: $27,000 ARS) — En stock — https://mjtools.com.ar/productos/centro-de-llanta-nissan-frontier-63mm-linea-nueva-tapa-negro/
-- **Centro de Llanta Nissan Kicks Versa Sentra de 54mm Modelo Nuevo - Negro** (SKU: `Centro54_x1NmodNuevo` | Marca: MJ Tools) — $18,000 ARS (Transf: $16,200 ARS) — En stock — https://mjtools.com.ar/productos/centro-de-llanta-nissan-kicks-versa-sentra-54mm-modelo-nuevo-negro/
 
 ### Repuestos de moto y auto > Iluminación > Electrónica y conectores
 - **Linterna Led Minera Vincha Cabeza Recargable Sensor** (SKU: `26701` | Marca: Ruhlmann) — $35,938 ARS (Transf: $32,344 ARS) — En stock — https://mjtools.com.ar/productos/linterna-led-minera-vincha-cabeza-recargable-sensor-5vq85/
@@ -387,8 +385,12 @@
 
 ### Repuestos de moto y auto > Repuestos > Repuestos Nissan Tiida
 - **Cerradura Apertura Baúl Nissan Tiida Con Cierre Centralizado** (SKU: `B_baulMultiple` | Marca: MJ Tools) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/cerradura-apertura-baul-nissan-tiida-con-cierre-centralizado/
+- **Moldura Grilla Parabrisas Izquierda Nissan Tiida 1 Unidad Negro** (SKU: `izq_mold_parabrisa` | Marca: MJ Tools) — $13,500 ARS (Transf: $12,150 ARS) — En stock — https://mjtools.com.ar/productos/moldura-grilla-parabrisas-izquierda-nissan-tiida-1-unidad-negro-pitap/
 - **Cerradura Apertura Baúl Nissan Tiida Con Cierre Centralizado** (SKU: `B_baul` | Marca: MJ Tools) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/cerradura-apertura-baul-nissan-tiida-con-cierre-centralizado-167za/
 - **Par Soportes Optica Delantera Izq Y Der Nissan Tiida** (SKU: `soporteOpticaKit` | Marca: MJ Tools) — $43,500 ARS (Transf: $39,150 ARS) — En stock — https://mjtools.com.ar/productos/par-soportes-optica-delantera-izq-y-der-nissan-tiida-1rkxf/
 - **Soporte Optica Delantera Lado Derecho Nissan Tiida** (SKU: `soporteOpticaDer` | Marca: MJ Tools) — $27,828 ARS (Transf: $25,045 ARS) — En stock — https://mjtools.com.ar/productos/soporte-optica-delantera-lado-derecho-nissan-tiida-1l3q6/
 - **Soporte Optica Delantera Izquierda Nissan Tiida 07-15** (SKU: `soporteOpticaIzq` | Marca: MJ Tools) — $20,580 ARS (Transf: $18,522 ARS) — En stock — https://mjtools.com.ar/productos/soporte-optica-delantera-izquierda-nissan-tiida-07-15-ds2eo/
 - **Centro Llanta Nissan Frontier 63mm Black Edition Linea New** (SKU: `CENTRO63_X1NMODNUEVO` | Marca: MJ Tools) — $32,010 ARS (Transf: $28,809 ARS) — En stock — https://mjtools.com.ar/productos/centro-llanta-nissan-frontier-63mm-black-edition-linea-new-1uw3n/
+
+### Repuestos de moto y auto > Repuestos Nissan Tiida
+- **Kit Deflector Moldura Grilla Parabrisas Izq y Der Nissan Tiida Negro** (SKU: `IZQ+DER_MOLD_PARABRISA` | Marca: MJ Tools) — $22,000 ARS (Transf: $19,800 ARS) — En stock — https://mjtools.com.ar/productos/kit-deflector-moldura-grilla-parabrisas-izq-y-der-nissan-tiida-negro-1ra09/
