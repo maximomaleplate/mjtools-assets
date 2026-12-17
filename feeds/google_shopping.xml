@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Wed, 16 Dec 2026 17:17:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 00:08:52 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -4803,7 +4803,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_792974-mla109631673248_042026-o-9ff8612217bbb6546a17842938403000-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_698062-mla110514361135_042026-o-e1d36d7f10a5310c1d17842938405232-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>14000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Repuestos de moto y auto &gt; Accesorios de carrocería</g:product_type>
@@ -12385,7 +12385,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_923248-mla115654695457_082026-o-41bdad2eac561e3d0517955471874068-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_992331-mla115653924065_082026-o-5a526faac99cfd01be17955471880054-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>26600.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Repuestos de moto y auto &gt; Repuestos</g:product_type>
