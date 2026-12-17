@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-17 13:12 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-17 19:03 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -48,7 +48,7 @@
 - [Tubo Extractor Polea Alternador de 33 Dientes de 17x30mm](https://mjtools.com.ar/productos/tubo-extractor-polea-alternador-33-dientes-17x30mm-ruhlmann/) — SKU `44010` | Marca: Ruhlmann | Precio lista: $12,859 ARS (Transferencia 10% OFF: $11,573 ARS)
 - [Mecha Termofusion Broca X3 Titanio Para Recupero Y Arreglo](https://mjtools.com.ar/productos/mecha-termofusion-broca-x3-titanio-para-recupero-y-arreglo/) — SKU `56510` | Marca: Ruhlmann | Precio lista: $28,500 ARS (Transferencia 10% OFF: $25,650 ARS)
 - [Disco de Corte para Madera Plastico Minitornos Dremel - Amarillo](https://mjtools.com.ar/productos/disco-de-corte-madera-plastico-minitornos-dremel-ruhlmann-amarillo/) — SKU `8512` | Marca: Ruhlmann | Precio lista: $18,500 ARS (Transferencia 10% OFF: $16,650 ARS)
-- [Kit Adaptador Hexagonal Para Taladro (x3) de 1/4](https://mjtools.com.ar/productos/kit-adaptador-hexagonal-p-taladro-3-pc-1-4-ruhlmann/) — SKU `8574` | Marca: Ruhlmann | Precio lista: $7,500 ARS (Transferencia 10% OFF: $6,750 ARS)
+- [Kit Adaptador Hexagonal Para Taladro (x3) de 1/4](https://mjtools.com.ar/productos/kit-adaptador-hexagonal-p-taladro-3-pc-1-4-ruhlmann/) — SKU `8574` | Marca: Ruhlmann | Precio lista: $12,300 ARS (Transferencia 10% OFF: $11,070 ARS)
 - [Mecha Boquilla para Tapones de Madera de 5/16"](https://mjtools.com.ar/productos/mecha-boquilla-para-tapones-de-madera-ruhlmann-5-16-mj/) — SKU `51102` | Marca: Ruhlmann | Precio lista: $7,500 ARS (Transferencia 10% OFF: $6,750 ARS)
 - [Accesorio Torno Mini Drill de 3 Cepillos De Acero Inox](https://mjtools.com.ar/productos/accesorio-torno-mini-drill-3-cepillos-de-acero-ruhlmann-inox/) — SKU `8507` | Marca: Ruhlmann | Precio lista: $8,500 ARS (Transferencia 10% OFF: $7,650 ARS)
 - [Accesorio Torno Mini Drill de 3 Cepillos De Bronce](https://mjtools.com.ar/productos/accesorio-torno-mini-drill-3-cepillos-de-bronce-ruhlmann/) — SKU `8508` | Marca: Ruhlmann | Precio lista: $9,000 ARS (Transferencia 10% OFF: $8,100 ARS)
