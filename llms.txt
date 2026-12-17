@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-17 05:56 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-17 13:12 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -42,7 +42,7 @@
 - [Set Kit de 30 Puntas Diamantadas Minitorno](https://mjtools.com.ar/productos/set-kit-30-puntas-diamantadas-minitorno-mj-ruhlmann/) — SKU `38049` | Marca: Ruhlmann | Precio lista: $10,000 ARS (Transferencia 10% OFF: $9,000 ARS)
 - [Lector de Memoria USB de 3.0 / Adaptador Micro SD a USB de 3.0 Universal - Negro](https://mjtools.com.ar/productos/lector-de-memoria-usb-3-0-adaptador-micro-sd-a-usb-3-0-unive-negro/) — SKU `usb_negro` | Marca: MJ Tools | Precio lista: $9,215 ARS (Transferencia 10% OFF: $8,294 ARS)
 - [Herramientas Para Molduras Paneles Autos + Clips Set (x238) - Azul](https://mjtools.com.ar/productos/herramientas-para-molduras-paneles-autos-clips-set-238-pzs-azul/) — SKU `43219` | Marca: Ruhlmann | Precio lista: $59,000 ARS (Transferencia 10% OFF: $53,100 ARS)
-- [Hoja Caladora Para sierra (x10) de 127mm](https://mjtools.com.ar/productos/hoja-caladora-p-sierra-10-pc-127mm-ruhlmann/) — SKU `18501` | Marca: Ruhlmann | Precio lista: $10,900 ARS (Transferencia 10% OFF: $9,810 ARS)
+- [Hoja Caladora Para sierra (x10) de 127mm](https://mjtools.com.ar/productos/hoja-caladora-p-sierra-10-pc-127mm-ruhlmann/) — SKU `18501` | Marca: Ruhlmann | Precio lista: $14,500 ARS (Transferencia 10% OFF: $13,050 ARS)
 - [Accesorio Dremel (x7) Puntas Montadas - Gris](https://mjtools.com.ar/productos/accesorio-dremel-7-pzas-puntas-montadas-ruhlmann-gris/) — SKU `8510` | Marca: Ruhlmann | Precio lista: $10,000 ARS (Transferencia 10% OFF: $9,000 ARS)
 - [Kit para Minitorno de 102 Piezas (90 Lijas) con Estuche](https://mjtools.com.ar/productos/kit-102-piezas90-lijas-para-minitorno-box-ruhlmann-mj-120240600/) — SKU `8533` | Marca: Ruhlmann | Precio lista: $19,000 ARS (Transferencia 10% OFF: $17,100 ARS)
 - [Tubo Extractor Polea Alternador de 33 Dientes de 17x30mm](https://mjtools.com.ar/productos/tubo-extractor-polea-alternador-33-dientes-17x30mm-ruhlmann/) — SKU `44010` | Marca: Ruhlmann | Precio lista: $12,859 ARS (Transferencia 10% OFF: $11,573 ARS)
