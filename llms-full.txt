@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-19 05:17 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-19 12:17 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (280 ítems activos al 2026-12-19 05:17 UTC)
+## Catálogo Completo en Stock (280 ítems activos al 2026-12-19 12:17 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -382,7 +382,7 @@
 - **Centro de Llanta Nissan Kicks Versa Sentra de 54mm Modelo Nuevo - Negro** (SKU: `Centro54_x1NmodNuevo` | Marca: MJ Tools) — $18,000 ARS (Transf: $16,200 ARS) — En stock — https://mjtools.com.ar/productos/centro-de-llanta-nissan-kicks-versa-sentra-54mm-modelo-nuevo-negro/
 
 ### Repuestos de moto y auto > Iluminación > Electrónica y conectores
-- **Linterna Led Minera Vincha Cabeza Recargable Sensor** (SKU: `26701` | Marca: Ruhlmann) — $33,447 ARS (Transf: $30,102 ARS) — En stock — https://mjtools.com.ar/productos/linterna-led-minera-vincha-cabeza-recargable-sensor-5vq85/
+- **Linterna Led Minera Vincha Cabeza Recargable Sensor** (SKU: `26701` | Marca: Ruhlmann) — $35,938 ARS (Transf: $32,344 ARS) — En stock — https://mjtools.com.ar/productos/linterna-led-minera-vincha-cabeza-recargable-sensor-5vq85/
 
 ### Repuestos de moto y auto > Repuestos
 - **Porta Patentes Liberacion Rapida Exhibicion Auto X1 Par Negro** (SKU: `portapatente_N` | Marca: MJ Tools) — $14,000 ARS (Transf: $12,600 ARS) — En stock — https://mjtools.com.ar/productos/porta-patentes-liberacion-rapida-exhibicion-auto-x1-par-negro-6rfht/
@@ -392,7 +392,7 @@
 
 ### Repuestos de moto y auto > Repuestos > Repuestos Nissan Tiida
 - **Cerradura Apertura Baúl Nissan Tiida Con Cierre Centralizado** (SKU: `B_baulMultiple` | Marca: MJ Tools) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/cerradura-apertura-baul-nissan-tiida-con-cierre-centralizado/
-- **Moldura Grilla Parabrisas Izquierda Nissan Tiida 1 Unidad Negro** (SKU: `izq_mold_parabrisa` | Marca: MJ Tools) — $14,500 ARS (Transf: $13,050 ARS) — En stock — https://mjtools.com.ar/productos/moldura-grilla-parabrisas-izquierda-nissan-tiida-1-unidad-negro-pitap/
+- **Moldura Grilla Parabrisas Izquierda Nissan Tiida 1 Unidad Negro** (SKU: `izq_mold_parabrisa` | Marca: MJ Tools) — $13,500 ARS (Transf: $12,150 ARS) — En stock — https://mjtools.com.ar/productos/moldura-grilla-parabrisas-izquierda-nissan-tiida-1-unidad-negro-pitap/
 - **Cerradura Apertura Baúl Nissan Tiida Con Cierre Centralizado** (SKU: `B_baul` | Marca: MJ Tools) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/cerradura-apertura-baul-nissan-tiida-con-cierre-centralizado-167za/
 - **Par Soportes Optica Delantera Izq Y Der Nissan Tiida** (SKU: `soporteOpticaKit` | Marca: MJ Tools) — $43,500 ARS (Transf: $39,150 ARS) — En stock — https://mjtools.com.ar/productos/par-soportes-optica-delantera-izq-y-der-nissan-tiida-1rkxf/
 - **Soporte Optica Delantera Lado Derecho Nissan Tiida** (SKU: `soporteOpticaDer` | Marca: MJ Tools) — $27,828 ARS (Transf: $25,045 ARS) — En stock — https://mjtools.com.ar/productos/soporte-optica-delantera-lado-derecho-nissan-tiida-1l3q6/
