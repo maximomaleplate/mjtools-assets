@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Sun, 20 Dec 2026 18:28:24 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 23:37:12 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -15366,6 +15366,29 @@ MJ TOOLS - Innovacion y Precision a tu alcance.</g:description>
       <g:product_type>Herramientas y Taller</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
+      <g:shipping>
+        <g:country>AR</g:country>
+        <g:service>Envío Estándar a Domicilio</g:service>
+        <g:price>6500.00 ARS</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>CENTROLLANTAROJO</g:id>
+      <g:item_group_id>389574840</g:item_group_id>
+      <g:title>Centro de Llanta Tapa Cubo Nissan Frontier Pro-4X 4x4 63,5mm Negro y Rojo</g:title>
+      <g:description>Devolvele a tu Nissan Frontier PRO-4X 4x4 su estética original de fábrica con este Centro de Llanta en negro con detalles en rojo, que reemplaza de forma exacta la tapa perdida, dañada o desgastada por el sol y el uso diario.</g:description>
+      <g:link>https://mjtools.com.ar/productos/centro-de-llanta-tapa-cubo-nissan-frontier-pro-4x-4x4-635mm-negro-y-rojo-1484v/</g:link>
+      <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_659601-mla122366617422_122026-o-592171cff6ee5d7fe817977927316723-1024-1024.webp</g:image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_734750-mla122366704178_122026-o-b4f38567a44124b85617977927318574-1024-1024.jpg</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_607158-mla124230705875_122026-o-4a49628cfb2530640b17977927328045-1024-1024.jpg</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_962747-mla124231053185_122026-o-78dde0fc0f6b7b2a7717977927337626-1024-1024.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>20000.00 ARS</g:price>
+      <g:google_product_category>1167</g:google_product_category>
+      <g:product_type>Herramientas y Taller</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
         <g:service>Envío Estándar a Domicilio</g:service>
