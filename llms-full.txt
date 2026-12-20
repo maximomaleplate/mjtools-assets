@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-20 12:25 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-20 18:28 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (280 ítems activos al 2026-12-20 12:25 UTC)
+## Catálogo Completo en Stock (280 ítems activos al 2026-12-20 18:28 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -126,7 +126,7 @@
 - **Disco de Corte Diamantado Multi Proposito de 115mm** (SKU: `15303` | Marca: Ruhlmann) — $19,500 ARS (Transf: $17,550 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-corte-diamantado-multi-proposito-115mm-ruhlmann/
 - **Disco para Amoladora Cadena Motosierra de 13 Dientes de 115mm** (SKU: `15363` | Marca: Ruhlmann) — $12,000 ARS (Transf: $10,800 ARS) — En stock — https://mjtools.com.ar/productos/disco-amoladora-cadena-motosierra-13-dientes-115mm-ruhlmann/
 - **Disco de Corte de 115 mm para Hormigón, Granito y Mármol - Negro** (SKU: `15359` | Marca: Ruhlmann) — $22,500 ARS (Transf: $20,250 ARS) — En stock — https://mjtools.com.ar/productos/disco-corte-115-mm-ruhlmann-hormigon-granito-marmol-negro/
-- **Disco de Corte Amoladora de 115mm para Madera Yeso Clavo de 4,5 Pulgada - Negro** (SKU: `15302` | Marca: Ruhlmann) — $10,000 ARS (Transf: $9,000 ARS) — En stock — https://mjtools.com.ar/productos/disco-corte-madera-115mm-ruhlmann-carburo-amoladora-negro/
+- **Disco de Corte Amoladora de 115mm para Madera Yeso Clavo de 4,5 Pulgada - Negro** (SKU: `15302` | Marca: Ruhlmann) — $22,725 ARS (Transf: $20,452 ARS) — En stock — https://mjtools.com.ar/productos/disco-corte-madera-115mm-ruhlmann-carburo-amoladora-negro/
 - **Kit Adaptador De Amoladora Lijadora De Banda M14/m10 40-42mm** (SKU: `51225` | Marca: Ruhlmann) — $23,000 ARS (Transf: $20,700 ARS) — En stock — https://mjtools.com.ar/productos/kit-adaptador-de-amoladora-lijadora-de-banda-m14-m10-40-42mm-11l45/
 - **Disco Corte Diamantado Ultrafino 50mm Dremel Cerámica Plateado** (SKU: `8518` | Marca: Ruhlmann) — $24,750 ARS (Transf: $22,275 ARS) — En stock — https://mjtools.com.ar/productos/disco-corte-diamantado-ultrafino-50mm-dremel-ceramica-plateado-ptoub/
 - **Disco Diamantado 30mm Corte Porcelanato Torno Plateado** (SKU: `8516` | Marca: Ruhlmann) — $31,350 ARS (Transf: $28,215 ARS) — En stock — https://mjtools.com.ar/productos/disco-diamantado-30mm-corte-porcelanato-torno-plateado-1rwc9/
