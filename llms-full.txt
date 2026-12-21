@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-21 05:45 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-21 15:30 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (280 ítems activos al 2026-12-21 05:45 UTC)
+## Catálogo Completo en Stock (282 ítems activos al 2026-12-21 15:30 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -297,6 +297,8 @@
 - **Tuerca Mj Tools Insertos Para Madera** (SKU: `56506` | Marca: MJ Tools) — $53,500 ARS (Transf: $48,150 ARS) — En stock — https://mjtools.com.ar/productos/tuerca-mj-tools-insertos-para-madera-1b5az/
 - **Disco De Desbaste Rosca M14 Grano 100** (SKU: `15374` | Marca: MJ Tools) — $14,000 ARS (Transf: $12,600 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-desbaste-rosca-m14-grano-100-cusru/
 - **Soporte Porta Patente Desmontable Rapido Blanco** (SKU: `PORTAPATENTE_MODNUEVO-BLANCO` | Marca: MJ Tools) — $16,500 ARS (Transf: $14,850 ARS) — En stock — https://mjtools.com.ar/productos/soporte-porta-patente-desmontable-rapido-blanco-1wumd/
+- **Disco De Lija C Velcro 125 Mm Antiempaste G 120 X 100 Un. Mj** (SKU: `91103-X100` | Marca: Ruhlmann) — $48,000 ARS (Transf: $43,200 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-c-velcro-125-mm-antiempaste-g-120-x-100-un-mj-c3sow/
+- **Pinza crimpeadora para terminal MJ Tools Crimpeadora y 1200 Punteras** (SKU: `48105,48108` | Marca: MJ Tools) — $75,000 ARS (Transf: $67,500 ARS) — En stock — https://mjtools.com.ar/productos/pinza-crimpeadora-para-terminal-mj-tools-crimpeadora-y-1200-punteras-v97pg/
 
 ### Mecánica automotriz > Carpintería y construcción > Accesorios de perforación > Herramientas de Alto Impacto
 - **Kit Adaptador Hexagonal Para Taladro (x3) de 1/4** (SKU: `8574` | Marca: Ruhlmann) — $12,300 ARS (Transf: $11,070 ARS) — En stock — https://mjtools.com.ar/productos/kit-adaptador-hexagonal-p-taladro-3-pc-1-4-ruhlmann/
@@ -395,9 +397,9 @@
 - **Soporte Porta Patente Desmontable Rapido Exhibicion Auto Par Negro** (SKU: `portaPatente_modNuevo` | Marca: MJ Tools) — $19,000 ARS (Transf: $17,100 ARS) — En stock — https://mjtools.com.ar/productos/soporte-porta-patente-desmontable-rapido-exhibicion-auto-par-negro-1o10f/
 
 ### Repuestos de moto y auto > Repuestos > Repuestos Nissan Tiida
-- **Cerradura Apertura Baúl Nissan Tiida Con Cierre Centralizado** (SKU: `B_baulMultiple` | Marca: MJ Tools) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/cerradura-apertura-baul-nissan-tiida-con-cierre-centralizado/
+- **Cerradura Apertura Baúl Nissan Tiida Con Cierre Centralizado** (SKU: `B_BAULCENTRALIZADO` | Marca: MJ Tools) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/cerradura-apertura-baul-nissan-tiida-con-cierre-centralizado/
 - **Moldura Grilla Parabrisas Izquierda Nissan Tiida 1 Unidad Negro** (SKU: `izq_mold_parabrisa` | Marca: MJ Tools) — $14,500 ARS (Transf: $13,050 ARS) — En stock — https://mjtools.com.ar/productos/moldura-grilla-parabrisas-izquierda-nissan-tiida-1-unidad-negro-pitap/
-- **Cerradura Apertura Baúl Nissan Tiida Con Cierre Centralizado** (SKU: `B_baul` | Marca: MJ Tools) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/cerradura-apertura-baul-nissan-tiida-con-cierre-centralizado-167za/
+- **Cerradura Apertura Baúl Nissan Tiida Con Cierre Centralizado** (SKU: `B_BAULCENTRALIZADO` | Marca: MJ Tools) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/cerradura-apertura-baul-nissan-tiida-con-cierre-centralizado-167za/
 - **Par Soportes Optica Delantera Izq Y Der Nissan Tiida** (SKU: `soporteOpticaKit` | Marca: MJ Tools) — $43,500 ARS (Transf: $39,150 ARS) — En stock — https://mjtools.com.ar/productos/par-soportes-optica-delantera-izq-y-der-nissan-tiida-1rkxf/
 - **Soporte Optica Delantera Lado Derecho Nissan Tiida** (SKU: `soporteOpticaDer` | Marca: MJ Tools) — $27,828 ARS (Transf: $25,045 ARS) — En stock — https://mjtools.com.ar/productos/soporte-optica-delantera-lado-derecho-nissan-tiida-1l3q6/
 - **Soporte Optica Delantera Izquierda Nissan Tiida 07-15** (SKU: `soporteOpticaIzq` | Marca: MJ Tools) — $20,580 ARS (Transf: $18,522 ARS) — En stock — https://mjtools.com.ar/productos/soporte-optica-delantera-izquierda-nissan-tiida-07-15-ds2eo/
