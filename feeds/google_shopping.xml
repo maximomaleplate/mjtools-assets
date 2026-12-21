@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Mon, 21 Dec 2026 15:30:15 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 23:03:18 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -1027,7 +1027,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/fotos-para-portadas-tn-9-bb7ad6ad615419fae717859389811603-1024-1024.png</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_749448-mla78464654431_082024-o-d4679d955e37c9bdd117803284579430-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>9500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
@@ -1971,44 +1971,12 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_626236-mla110789026023_042026-o-dd493db268fe2e795f17804086016791-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_962229-mla110790451519_042026-o-d5582312030cf8c10b17804086018790-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>11500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Minitorno y accesorios &gt; Fresas y puntas</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8520</g:mpn>
-      <g:shipping_weight>0.50 kg</g:shipping_weight>
-      <g:shipping>
-        <g:country>AR</g:country>
-        <g:service>Envío Estándar a Domicilio</g:service>
-        <g:price>6500.00 ARS</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>6751</g:id>
-      <g:item_group_id>347980012</g:item_group_id>
-      <g:title>Juego de 6 Destornillador Torx T10-30 Profesional</g:title>
-      <g:description>Juego de 6 Destornilladores Torx Profesionales Ruhlmann - La solución definitiva para acceder a tornillos en espacios profundos y difíciles
-Este set de destornilladores es la herramienta esencial para profesionales y aficionados que requieren precisión y alcance
-Puntas magnéticas
-Mango: Ergonómico de goma para un agarre firmeAplicaciones Reales - Ideal para mecánicos y técnicos automotrices que necesitan
-Esencial para el montaje y desmontaje de equipos electrónicos y electrodomésticos grandes donde los destornilladores
-Unidades incluidas: 6751
-Ver ficha técnica completa
-Marca Ruhlmann
-Cantidad de unidades 6751</g:description>
-      <g:link>https://mjtools.com.ar/productos/juego-6-destornillador-torx-t10-30-profesional-ruhlmann/</g:link>
-      <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/mjtools_6751_800x800-bc7b9d5118df89253f17960517639400-1024-1024.jpg</g:image_link>
-      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/fotos-para-portadas-tn-25-200afa3f1af2c69b4c17804114057978-1024-1024.png</g:additional_image_link>
-      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_612089-mla50836601948_072022-o-d3793d9f4ecd58028d17804086227068-1024-1024.jpg</g:additional_image_link>
-      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_654773-mla50836716274_072022-o-55328ff27a2ac660bf17804086233470-1024-1024.jpg</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>22835.00 ARS</g:price>
-      <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Herramientas de mano &gt; Destornilladores y puntas</g:product_type>
-      <g:brand>Ruhlmann</g:brand>
-      <g:mpn>6751</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
@@ -2045,43 +2013,6 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:product_type>Herramientas de mano &gt; Destornilladores y puntas</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>6701</g:mpn>
-      <g:shipping_weight>0.50 kg</g:shipping_weight>
-      <g:shipping>
-        <g:country>AR</g:country>
-        <g:service>Envío Estándar a Domicilio</g:service>
-        <g:price>6500.00 ARS</g:price>
-      </g:shipping>
-    </item>
-    <item>
-      <g:id>6750</g:id>
-      <g:item_group_id>347980106</g:item_group_id>
-      <g:title>Juego Destornilladores Torx Tamper T6 T8 T10 A T30</g:title>
-      <g:description>Maximiza la precisión y seguridad en tus reparaciones con el Juego de Destornilladores Torx Tamper Ruhlmann
-Fundamental para técnicos en informática y consolas que necesitan desmontar y reparar equipos como laptops, PC
-Imprescindible para electricistas y mecánicos automotrices al trabajar con módulos electrónicos
-Unidades incluidas: 6
-Ver ficha técnica completa
-Marca Ruhlmann
-Material del mango Goma
-Tipo de mango Ergonómico
-Modelo torx tumper
-Largo de la varilla 25.4 cm
-Forma de la punta Torx
-Tamaño de la punta T6 T8 T10 T20 T25 T30
-Largo total 53.34 cm
-Cantidad de unidades 6
-Con punta magnética Sí
-Garantía Sin garantía</g:description>
-      <g:link>https://mjtools.com.ar/productos/juego-destornilladores-torx-tamper-t6-t8-t10-a-t30-ju42k/</g:link>
-      <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/mjtools_6750_800x800-895af264ea367bac1917960517229973-1024-1024.jpg</g:image_link>
-      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/fotos-para-portadas-tn-27-d970c9e27eaf1c7abd17804121726230-1024-1024.png</g:additional_image_link>
-      <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>16000.00 ARS</g:price>
-      <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Herramientas de mano &gt; Destornilladores y puntas</g:product_type>
-      <g:brand>Ruhlmann</g:brand>
-      <g:mpn>6750</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
@@ -9957,7 +9888,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_765432-mla96078932513_102025-o-9353b342d7d7adb7ff17863723717752-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_615534-mla96627248995_102025-o-c2083269daef5516db17863723719591-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>79900.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Repuestos de moto y auto &gt; Repuestos</g:product_type>
@@ -13298,7 +13229,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_784438-mla119999828280_112026-o-be30d9397b6510bc7317955473426639-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_812276-mla119999323348_112026-o-74a12634f121fcafbe17955473432330-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in_stock</g:availability>
+      <g:availability>out_of_stock</g:availability>
       <g:price>140000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Mecánica automotriz &gt; Motor y distribución &gt; Herramientas de Alto Impacto</g:product_type>
@@ -15373,7 +15304,7 @@ MJ TOOLS - Innovacion y Precision a tu alcance.</g:description>
       </g:shipping>
     </item>
     <item>
-      <g:id>CENTROLLANTAROJO</g:id>
+      <g:id>CENTRO63_X1RMODNUEVO</g:id>
       <g:item_group_id>389574840</g:item_group_id>
       <g:title>Centro de Llanta Tapa Cubo Nissan Frontier Pro-4X 4x4 63,5mm Negro y Rojo</g:title>
       <g:description>Devolvele a tu Nissan Frontier PRO-4X 4x4 su estética original de fábrica con este Centro de Llanta en negro con detalles en rojo, que reemplaza de forma exacta la tapa perdida, dañada o desgastada por el sol y el uso diario.</g:description>
