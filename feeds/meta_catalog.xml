@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Meta Commerce</title>
     <link>https://mjtools.com.ar</link>
     <description>Catálogo oficial sincronizado desde Tiendanube para Facebook, Instagram y Meta Ads.</description>
-    <lastBuildDate>Tue, 22 Dec 2026 15:54:42 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 21:29:51 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -915,7 +915,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_749448-mla78464654431_082024-o-d4679d955e37c9bdd117803284579430-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>14</g:inventory>
+      <g:inventory>12</g:inventory>
       <g:price>9500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8506</g:mpn>
@@ -1753,8 +1753,8 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_626236-mla110789026023_042026-o-dd493db268fe2e795f17804086016791-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_962229-mla110790451519_042026-o-d5582312030cf8c10b17804086018790-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:inventory>1</g:inventory>
+      <g:availability>out of stock</g:availability>
+      <g:inventory>0</g:inventory>
       <g:price>11500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8520</g:mpn>
@@ -1865,7 +1865,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_770542-mla50836771853_072022-o-6684b13b3aa93ff62517804129143979-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>37</g:inventory>
+      <g:inventory>34</g:inventory>
       <g:price>13561.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>15301</g:mpn>
@@ -1989,7 +1989,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_835362-mla87064444821_072025-o-09c61e559eff3c7ea217804997004110-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>21</g:inventory>
+      <g:inventory>20</g:inventory>
       <g:price>27500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8519</g:mpn>
@@ -2150,7 +2150,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_683637-mla88625633615_072025-o-640fd5f4c512ca5e1a17835201590075-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>66</g:inventory>
+      <g:inventory>62</g:inventory>
       <g:price>14000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>90010</g:mpn>
@@ -3273,7 +3273,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_733590-mla95410115616_102025-o-550cee8aa5735b0dca17839484548535-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>1994</g:inventory>
+      <g:inventory>1990</g:inventory>
       <g:price>5177.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X1N</g:mpn>
@@ -3318,7 +3318,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_629851-mla110407479042_052026-o-6814769415950e547217839484810879-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>441</g:inventory>
+      <g:inventory>440</g:inventory>
       <g:price>47096.38 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USB_blanco</g:mpn>
@@ -3354,7 +3354,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_733809-mla95410604560_102025-o-34c6048dda8c5183ce17839484934104-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>332</g:inventory>
+      <g:inventory>331</g:inventory>
       <g:price>24536.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X6N</g:mpn>
@@ -3426,7 +3426,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_938170-mla95410342784_102025-o-5d7aa630573226a68717839485348345-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>997</g:inventory>
+      <g:inventory>995</g:inventory>
       <g:price>9489.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X2N</g:mpn>
@@ -3462,7 +3462,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_947992-mla95849502371_102025-o-3322197ae8dffe0c9617839485443561-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>498</g:inventory>
+      <g:inventory>497</g:inventory>
       <g:price>16486.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X4N</g:mpn>
@@ -4568,7 +4568,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_760426-mla111989001315_052026-o-3d4bb18c722b38c89017842962341053-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>534</g:inventory>
+      <g:inventory>533</g:inventory>
       <g:price>9489.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x2T</g:mpn>
@@ -4609,7 +4609,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_801120-mla111990336271_052026-o-e97aeddf1d230b74c417842962428134-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>356</g:inventory>
+      <g:inventory>355</g:inventory>
       <g:price>13306.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x3T</g:mpn>
@@ -4650,7 +4650,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_856633-mla111989093175_052026-o-7653d8397f96670f7b17842962512827-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>1068</g:inventory>
+      <g:inventory>1067</g:inventory>
       <g:price>5300.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x1T</g:mpn>
@@ -4772,7 +4772,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_819304-mla110739262245_042026-o-c2d92408849998a7eb17842997897470-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>4</g:inventory>
+      <g:inventory>2</g:inventory>
       <g:price>9265.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>18502_x1</g:mpn>
@@ -5442,7 +5442,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_658042-mla110971540348_052026-f-3f6d465c2889b4b9be17853333192376-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>9</g:inventory>
+      <g:inventory>8</g:inventory>
       <g:price>11310.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>valvula_venteo</g:mpn>
@@ -5638,7 +5638,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_725336-mla112745484165_062026-f-881fc026a9c89c7df917853355675579-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>65</g:inventory>
+      <g:inventory>63</g:inventory>
       <g:price>8500.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>8568</g:mpn>
@@ -7556,8 +7556,8 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_621367-mla113979121216_072026-o-b47b526eb23646142217858558786538-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_967908-mla115293348693_072026-o-18c829749584b9682217858558789204-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:inventory>1</g:inventory>
+      <g:availability>out of stock</g:availability>
+      <g:inventory>0</g:inventory>
       <g:price>50000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>portaPatente_Nx4</g:mpn>
@@ -7731,7 +7731,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_736942-mla113035888907_062026-o-71cac0435da0b8b6eb17859405927165-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>22</g:inventory>
+      <g:inventory>21</g:inventory>
       <g:price>34860.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>55053</g:mpn>
@@ -8079,7 +8079,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_861849-mla106753419906_022026-o-8d064af3c5c4cf05ba17861106202346-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>20</g:inventory>
+      <g:inventory>19</g:inventory>
       <g:price>29000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>90060</g:mpn>
@@ -8413,8 +8413,8 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_929463-mla113345832972_072026-o-5d01db4123ab6fb6bd17861107106975-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_906299-mla114594525545_072026-o-260af37413632537e217861107114444-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:inventory>3</g:inventory>
+      <g:availability>out of stock</g:availability>
+      <g:inventory>0</g:inventory>
       <g:price>29000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>portaPatente_Nx2</g:mpn>
@@ -8529,7 +8529,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_905549-mla86294191038_062025-o-3fd833f7bd42629d9117863723266882-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>26</g:inventory>
+      <g:inventory>25</g:inventory>
       <g:price>5031.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>15380</g:mpn>
@@ -8959,7 +8959,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_838072-mla113573780260_072026-o-5a7730df1edb898f3b17863723859865-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>664</g:inventory>
+      <g:inventory>663</g:inventory>
       <g:price>13306.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X3N</g:mpn>
@@ -10165,7 +10165,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_815851-mla93311889835_092025-o-bf403d70efb09612f917955470519257-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>160</g:inventory>
+      <g:inventory>157</g:inventory>
       <g:price>23000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>51225</g:mpn>
@@ -10203,8 +10203,8 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_730290-mla107901606553_032026-o-9d1a39553af0c0797917955470578159-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_793128-mla122225339019_112026-o-33a3e17212ecac1d5717955470583890-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:inventory>6</g:inventory>
+      <g:availability>out of stock</g:availability>
+      <g:inventory>0</g:inventory>
       <g:price>14000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>portapatente_N</g:mpn>
@@ -10620,7 +10620,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_914316-mla110656084421_042026-o-e6a3a8d7a18549656b17955471319568-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>178</g:inventory>
+      <g:inventory>177</g:inventory>
       <g:price>24535.88 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x6T</g:mpn>
@@ -10691,7 +10691,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_684963-mla111990304815_052026-o-1f20d359982e063d0717955471448945-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>267</g:inventory>
+      <g:inventory>266</g:inventory>
       <g:price>16486.36 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x4T</g:mpn>
@@ -10948,8 +10948,8 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_923248-mla115654695457_082026-o-41bdad2eac561e3d0517955471874068-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_992331-mla115653924065_082026-o-5a526faac99cfd01be17955471880054-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:inventory>6</g:inventory>
+      <g:availability>out of stock</g:availability>
+      <g:inventory>0</g:inventory>
       <g:price>26600.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>portaPatente_BN_x2</g:mpn>
@@ -10987,8 +10987,8 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_923248-mla115654695457_082026-o-e621fff85f3c32d7ae17955471930939-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_992331-mla115653924065_082026-o-3b9bfdf79687a5325f17955471938266-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:inventory>3</g:inventory>
+      <g:availability>out of stock</g:availability>
+      <g:inventory>0</g:inventory>
       <g:price>52923.36 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>porta patente</g:mpn>
@@ -11288,7 +11288,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_978555-mla116163262492_092026-o-0dd2db505d6359760e17955472478487-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>441</g:inventory>
+      <g:inventory>440</g:inventory>
       <g:price>26355.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usb2.0Blanco</g:mpn>
@@ -11358,7 +11358,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/mjtools_55009_800x800-0cd2eef90f05ef96f017960523365000-1024-1024.jpg</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>79</g:inventory>
+      <g:inventory>78</g:inventory>
       <g:price>8000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>55009</g:mpn>
@@ -11392,7 +11392,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_684770-mla114847768559_072026-o-81678cb2e0f8aa9e2c17955472637581-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>1068</g:inventory>
+      <g:inventory>1067</g:inventory>
       <g:price>14127.45 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usb-c-ch-2c-n</g:mpn>
@@ -11730,7 +11730,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_794912-mla121284050469_112026-o-6a35150ee2f2d9e8fc17955473309351-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>8</g:inventory>
+      <g:inventory>7</g:inventory>
       <g:price>10000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>43352</g:mpn>
