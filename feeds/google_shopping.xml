@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 11:31:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:01:55 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -2322,8 +2322,8 @@ Garantía 15 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_748428-mla86297069276_062025-o-f3c67b802fd84a24c017817176438994-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_762311-mla86296792004_062025-o-cacb40063433b7311017817176446884-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
-      <g:price>38900.00 ARS</g:price>
+      <g:availability>in_stock</g:availability>
+      <g:price>40000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
       <g:brand>Ruhlmann</g:brand>
@@ -7255,7 +7255,7 @@ Garantía Sin garantía</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_973925-mla87138215447_072025-f-34b4d616200d94fc6617857644862075-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_628545-mla87137423619_072025-f-476039faa0906283e117857644865476-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out_of_stock</g:availability>
+      <g:availability>in_stock</g:availability>
       <g:price>135000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
@@ -12935,7 +12935,7 @@ Tipo de llave Tubo</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_915432-mla117254275642_102026-o-1b6793844423ccc23817955472953057-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>49000.00 ARS</g:price>
+      <g:price>55000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Mecánica automotriz &gt; Electrónica y conectores &gt; Conectores y terminales &gt; Herramientas de Alto Impacto</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
@@ -15090,7 +15090,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_744920-mla121079753004_122026-o-5cefa9744d472730ba17964048392423-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>53500.00 ARS</g:price>
+      <g:price>47600.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Herramientas y Taller</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>

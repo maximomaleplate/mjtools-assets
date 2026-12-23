@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-23 11:31 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-23 19:01 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (283 ítems activos al 2026-12-23 11:31 UTC)
+## Catálogo Completo en Stock (285 ítems activos al 2026-12-23 19:01 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -73,6 +73,7 @@
 - **Mecha Fresa Forstner Widia de 26mm Cazoleta Bisagra para Madera** (SKU: `51202` | Marca: Ruhlmann) — $11,000 ARS (Transf: $9,900 ARS) — En stock — https://mjtools.com.ar/productos/mecha-fresa-forstner-widia-26mm-cazoleta-bisagra-madera-ruhl/
 - **Mecha Copa Diamantada Cónica de 2-38mm para Porcelanato Biselado** (SKU: `15371` | Marca: Ruhlmann) — $32,000 ARS (Transf: $28,800 ARS) — En stock — https://mjtools.com.ar/productos/mecha-copa-diamantada-conica-2-38mm-porcelanato-biselado/
 - **Set de 5 Mecha Copa De Acero Rápido Para Metales Hss** (SKU: `60041` | Marca: Ruhlmann) — $45,000 ARS (Transf: $40,500 ARS) — En stock — https://mjtools.com.ar/productos/set-5-mecha-copa-de-acero-rapido-para-metales-hss/
+- **Juego de Mechas Hss (x8) Cola Rebajada de 1/2 De 14 A 25** (SKU: `56507` | Marca: Ruhlmann) — $135,000 ARS (Transf: $121,500 ARS) — En stock — https://mjtools.com.ar/productos/juego-mechas-hss-x-8-pz-cola-rebajada-1-2-de-14-a-25-mj-ruhl/
 - **Mecha Copa Diamantada de 8mm para Porcelanato Amoladora Tungsteno** (SKU: `15601` | Marca: Ruhlmann) — $11,500 ARS (Transf: $10,350 ARS) — En stock — https://mjtools.com.ar/productos/mecha-copa-diamantada-8mm-porcelanato-amoladora-tungsteno/
 - **Mecha Copa Diamante de 6mm para Cerámica y Mármol Alto Rendimiento** (SKU: `15600` | Marca: Ruhlmann) — $10,500 ARS (Transf: $9,450 ARS) — En stock — https://mjtools.com.ar/productos/mecha-copa-diamante-6mm-ceramica-marmol-alto-rendimiento/
 - **Set de 5 Mechas Copa Diamantada para Porcelanato y Cerámica de 1/4** (SKU: `15603` | Marca: Ruhlmann) — $23,200 ARS (Transf: $20,880 ARS) — En stock — https://mjtools.com.ar/productos/juego-set-5-mechas-copa-diamantada-porcelanato-ceramica-1-4/
@@ -111,6 +112,7 @@
 - **Disco de Lija con Velcro Ø125mm Antiempaste - Grano 60 (x100)** (SKU: `91101-X100` | Marca: Ruhlmann) — $52,000 ARS (Transf: $46,800 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-con-velcro-125mm-antiempaste-grano-60-x100-1m5m0/
 
 ### Discos para amoladora > Accesorios para discos
+- **Soporte De Corte de 45 Grados Amoladora de 115** (SKU: `21021` | Marca: Ruhlmann) — $40,000 ARS (Transf: $36,000 ARS) — En stock — https://mjtools.com.ar/productos/soporte-de-corte-45-grados-amoladora-115-ruhlmann-mj/
 - **Disco con Base de Velcro de 125mm para Amoladora M14, con Adaptador para Taladro de 115mm** (SKU: `15350` | Marca: Ruhlmann) — $8,500 ARS (Transf: $7,650 ARS) — En stock — https://mjtools.com.ar/productos/disco-con-base-de-velcro-de-125mm-para-amoladora-m14-y-adaptador-para-taladro-115/
 - **Fresa Diamantada Conica Biselado de 2-50mm para Porcelanato de M14** (SKU: `15372` | Marca: Ruhlmann) — $28,000 ARS (Transf: $25,200 ARS) — En stock — https://mjtools.com.ar/productos/fresa-diamantada-conica-biselado-2-50mm-porcelanato-m14/
 - **Mandril Boquilla Para Amoladora Vastago de 3 A 6mm de M10** (SKU: `51221` | Marca: Ruhlmann) — $24,500 ARS (Transf: $22,050 ARS) — En stock — https://mjtools.com.ar/productos/mandril-boquilla-para-amoladora-vastago-3-a-6mm-ruhlmann-m10/
@@ -294,7 +296,7 @@
 - **Seguro de Envío y Garantía Extendida MJ Tools - Plan 10% - $15.000** (SKU: `GARANTIA-15000` | Marca: MJ Tools) — $15,000 ARS (Transf: $13,500 ARS) — En stock — https://mjtools.com.ar/productos/seguro-de-envio-y-garantia-extendida-mj-tools-1uyvy/?variant=1646384784
 - **Topes Calibradores Para Escuadra De Carpintero Trazador De Escaleras Escalones Stair Gauge 2 Piezas Aluminio Anodizado Con Gancho Corte De Angulos Gui** (SKU: `51312` | Marca: MJ Tools) — $30,000 ARS (Transf: $27,000 ARS) — En stock — https://mjtools.com.ar/productos/topes-calibradores-para-escuadra-de-carpintero-trazador-de-escaleras-escalones-stair-gauge-2-piezas-aluminio-anodizado-con-gancho-corte-de-angulos-guias-para-regla-mj-tools-zona-norte-ua7i2/
 - **Mj Tools Sondas Doble X26** (SKU: `47454` | Marca: MJ Tools) — $28,500 ARS (Transf: $25,650 ARS) — En stock — https://mjtools.com.ar/productos/mj-tools-sondas-doble-x26-o267q/
-- **Tuerca Mj Tools Insertos Para Madera** (SKU: `56506` | Marca: MJ Tools) — $53,500 ARS (Transf: $48,150 ARS) — En stock — https://mjtools.com.ar/productos/tuerca-mj-tools-insertos-para-madera-1b5az/
+- **Tuerca Mj Tools Insertos Para Madera** (SKU: `56506` | Marca: MJ Tools) — $47,600 ARS (Transf: $42,840 ARS) — En stock — https://mjtools.com.ar/productos/tuerca-mj-tools-insertos-para-madera-1b5az/
 - **Disco De Desbaste Rosca M14 Grano 100** (SKU: `15374` | Marca: MJ Tools) — $14,000 ARS (Transf: $12,600 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-desbaste-rosca-m14-grano-100-cusru/
 - **Soporte Porta Patente Desmontable Rapido Blanco** (SKU: `PORTAPATENTE_MODNUEVO-BLANCO` | Marca: MJ Tools) — $16,500 ARS (Transf: $14,850 ARS) — En stock — https://mjtools.com.ar/productos/soporte-porta-patente-desmontable-rapido-blanco-1wumd/
 - **Disco De Lija C Velcro 125 Mm Antiempaste G 120 X 100 Un. Mj** (SKU: `91103-X100` | Marca: Ruhlmann) — $48,000 ARS (Transf: $43,200 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-c-velcro-125-mm-antiempaste-g-120-x-100-un-mj-c3sow/
@@ -312,7 +314,7 @@
 - **Herramientas Para Molduras Paneles Autos + Clips Set (x238) - Azul** (SKU: `43219` | Marca: Ruhlmann) — $59,000 ARS (Transf: $53,100 ARS) — En stock — https://mjtools.com.ar/productos/herramientas-para-molduras-paneles-autos-clips-set-238-pzs-azul/
 
 ### Mecánica automotriz > Electrónica y conectores > Conectores y terminales > Herramientas de Alto Impacto
-- **Juego 5 Tubos Sonda Lambda Sensor Oxigeno Inyector** (SKU: `43393` | Marca: MJ Tools) — $49,000 ARS (Transf: $44,100 ARS) — En stock — https://mjtools.com.ar/productos/juego-5-tubos-sonda-lambda-sensor-oxigeno-inyector-1u72a/
+- **Juego 5 Tubos Sonda Lambda Sensor Oxigeno Inyector** (SKU: `43393` | Marca: MJ Tools) — $55,000 ARS (Transf: $49,500 ARS) — En stock — https://mjtools.com.ar/productos/juego-5-tubos-sonda-lambda-sensor-oxigeno-inyector-1u72a/
 
 ### Mecánica automotriz > Kits de mecánica
 - **Emulador de Airbag Universal (x2) para Auto y Taller Mecánico** (SKU: `airbag_x2` | Marca: MJ Tools) — $9,000 ARS (Transf: $8,100 ARS) — En stock — https://mjtools.com.ar/productos/emulador-de-airbag-universal-2-unidades-auto-taller-mecanico/

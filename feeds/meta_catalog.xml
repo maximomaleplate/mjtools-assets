@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Meta Commerce</title>
     <link>https://mjtools.com.ar</link>
     <description>Catálogo oficial sincronizado desde Tiendanube para Facebook, Instagram y Meta Ads.</description>
-    <lastBuildDate>Wed, 23 Dec 2026 11:31:21 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 19:01:55 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -39,7 +39,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_884712-mla75632577234_042024-o-321f55cb117581a99c17798912574861-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>20</g:inventory>
+      <g:inventory>19</g:inventory>
       <g:price>22000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15357</g:mpn>
@@ -404,7 +404,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/fotos-para-portadas-tn-9-7c5dea46655fd790d617798962588733-1024-1024.png</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>34</g:inventory>
+      <g:inventory>33</g:inventory>
       <g:price>10000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>38049</g:mpn>
@@ -449,7 +449,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_782142-mla96296229532_102025-o-5cc89f51c2bf8cdba017798964217949-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>1665</g:inventory>
+      <g:inventory>1663</g:inventory>
       <g:price>9215.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usb_negro</g:mpn>
@@ -525,7 +525,7 @@ Garantía Sin garantía</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_824382-mla77519092786_072024-o-2e5eb8e885b43ced8d17798966026347-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>20</g:inventory>
+      <g:inventory>19</g:inventory>
       <g:price>14500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>18501</g:mpn>
@@ -915,7 +915,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_749448-mla78464654431_082024-o-d4679d955e37c9bdd117803284579430-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>11</g:inventory>
+      <g:inventory>9</g:inventory>
       <g:price>9500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8506</g:mpn>
@@ -2067,9 +2067,9 @@ Garantía 15 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_748428-mla86297069276_062025-o-f3c67b802fd84a24c017817176438994-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_762311-mla86296792004_062025-o-cacb40063433b7311017817176446884-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:inventory>0</g:inventory>
-      <g:price>38900.00 ARS</g:price>
+      <g:availability>in stock</g:availability>
+      <g:inventory>100</g:inventory>
+      <g:price>40000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>21021</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
@@ -2150,7 +2150,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_683637-mla88625633615_072025-o-640fd5f4c512ca5e1a17835201590075-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>62</g:inventory>
+      <g:inventory>60</g:inventory>
       <g:price>14000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>90010</g:mpn>
@@ -2634,7 +2634,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_982079-mla81898343279_012025-o-d5344a465fec43036b17836892575335-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>29</g:inventory>
+      <g:inventory>27</g:inventory>
       <g:price>19000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8535</g:mpn>
@@ -2743,7 +2743,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_850397-mla83619190455_042025-o-79b34e8a1993df9a6417836894380924-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>33</g:inventory>
+      <g:inventory>32</g:inventory>
       <g:price>16500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8576</g:mpn>
@@ -2964,7 +2964,7 @@ Garantía 10 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_748961-mla89935420532_082025-o-19b30a37ee37d120be17836958206739-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>121</g:inventory>
+      <g:inventory>120</g:inventory>
       <g:price>9000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>airbag_x2</g:mpn>
@@ -3273,7 +3273,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_733590-mla95410115616_102025-o-550cee8aa5735b0dca17839484548535-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>1974</g:inventory>
+      <g:inventory>1970</g:inventory>
       <g:price>5177.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X1N</g:mpn>
@@ -3354,7 +3354,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_733809-mla95410604560_102025-o-34c6048dda8c5183ce17839484934104-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>329</g:inventory>
+      <g:inventory>328</g:inventory>
       <g:price>24536.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X6N</g:mpn>
@@ -3426,7 +3426,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_938170-mla95410342784_102025-o-5d7aa630573226a68717839485348345-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>987</g:inventory>
+      <g:inventory>985</g:inventory>
       <g:price>9489.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X2N</g:mpn>
@@ -3462,7 +3462,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_947992-mla95849502371_102025-o-3322197ae8dffe0c9617839485443561-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>493</g:inventory>
+      <g:inventory>492</g:inventory>
       <g:price>16486.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X4N</g:mpn>
@@ -3532,7 +3532,7 @@ Garantía Sin garantía</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_699117-mla77272323981_062024-o-74313d50c4e1c2fb4217840366959327-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>330</g:inventory>
+      <g:inventory>328</g:inventory>
       <g:price>14800.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>34106</g:mpn>
@@ -4568,7 +4568,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_760426-mla111989001315_052026-o-3d4bb18c722b38c89017842962341053-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>529</g:inventory>
+      <g:inventory>527</g:inventory>
       <g:price>9489.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x2T</g:mpn>
@@ -4609,7 +4609,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_801120-mla111990336271_052026-o-e97aeddf1d230b74c417842962428134-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>353</g:inventory>
+      <g:inventory>351</g:inventory>
       <g:price>13306.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x3T</g:mpn>
@@ -4650,7 +4650,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_856633-mla111989093175_052026-o-7653d8397f96670f7b17842962512827-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>1059</g:inventory>
+      <g:inventory>1055</g:inventory>
       <g:price>5300.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x1T</g:mpn>
@@ -6073,7 +6073,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_966342-mla113954013019_062026-o-1e947027d5e77bc9e017855113893487-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>32</g:inventory>
+      <g:inventory>31</g:inventory>
       <g:price>28000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15372</g:mpn>
@@ -6492,8 +6492,8 @@ Garantía Sin garantía</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_973925-mla87138215447_072025-f-34b4d616200d94fc6617857644862075-1024-1024.webp</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_628545-mla87137423619_072025-f-476039faa0906283e117857644865476-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>out of stock</g:availability>
-      <g:inventory>0</g:inventory>
+      <g:availability>in stock</g:availability>
+      <g:inventory>10</g:inventory>
       <g:price>135000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>56507</g:mpn>
@@ -6710,7 +6710,7 @@ Garantía Sin garantía</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_890586-mla83780830494_042025-f-c07c6d0e1d38bf2afd17857667594881-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>71</g:inventory>
+      <g:inventory>70</g:inventory>
       <g:price>40000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>14000</g:mpn>
@@ -6854,7 +6854,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_639524-mla86150674026_062025-f-84e8439b58354c030717857668194142-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>29</g:inventory>
+      <g:inventory>28</g:inventory>
       <g:price>24500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>51221</g:mpn>
@@ -7226,7 +7226,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_877941-mla109143770398_042026-o-4872607bb7ffabe95c17858558387154-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>22</g:inventory>
+      <g:inventory>21</g:inventory>
       <g:price>10500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>56515</g:mpn>
@@ -7557,7 +7557,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_967908-mla115293348693_072026-o-18c829749584b9682217858558789204-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>3</g:inventory>
+      <g:inventory>2</g:inventory>
       <g:price>50000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>portaPatente_Nx4</g:mpn>
@@ -7731,7 +7731,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_736942-mla113035888907_062026-o-71cac0435da0b8b6eb17859405927165-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>21</g:inventory>
+      <g:inventory>20</g:inventory>
       <g:price>34860.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>55053</g:mpn>
@@ -8079,7 +8079,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_861849-mla106753419906_022026-o-8d064af3c5c4cf05ba17861106202346-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>17</g:inventory>
+      <g:inventory>16</g:inventory>
       <g:price>29000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>90060</g:mpn>
@@ -8115,7 +8115,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_773250-mla107420976947_022026-o-7718b689aa5e0bbc9817861106209321-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>20</g:inventory>
+      <g:inventory>19</g:inventory>
       <g:price>12500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>56516</g:mpn>
@@ -8414,7 +8414,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_906299-mla114594525545_072026-o-260af37413632537e217861107114444-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>6</g:inventory>
+      <g:inventory>5</g:inventory>
       <g:price>29000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>portaPatente_Nx2</g:mpn>
@@ -8496,7 +8496,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_802660-mla92605911939_092025-o-ec2a973fb71559a6f917863723256829-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>54</g:inventory>
+      <g:inventory>53</g:inventory>
       <g:price>14500.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>15366</g:mpn>
@@ -8959,7 +8959,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_838072-mla113573780260_072026-o-5a7730df1edb898f3b17863723859865-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>658</g:inventory>
+      <g:inventory>656</g:inventory>
       <g:price>13306.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X3N</g:mpn>
@@ -9825,7 +9825,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_891311-mla88372935248_072025-o-b954a9849b3e42aadd17955469920484-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>242</g:inventory>
+      <g:inventory>240</g:inventory>
       <g:price>5000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>airbag_x1</g:mpn>
@@ -10165,7 +10165,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_815851-mla93311889835_092025-o-bf403d70efb09612f917955470519257-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>156</g:inventory>
+      <g:inventory>154</g:inventory>
       <g:price>23000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>51225</g:mpn>
@@ -10204,7 +10204,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_793128-mla122225339019_112026-o-33a3e17212ecac1d5717955470583890-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>12</g:inventory>
+      <g:inventory>10</g:inventory>
       <g:price>14000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>portapatente_N</g:mpn>
@@ -10620,7 +10620,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_914316-mla110656084421_042026-o-e6a3a8d7a18549656b17955471319568-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>176</g:inventory>
+      <g:inventory>175</g:inventory>
       <g:price>24535.88 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x6T</g:mpn>
@@ -10691,7 +10691,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_684963-mla111990304815_052026-o-1f20d359982e063d0717955471448945-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>264</g:inventory>
+      <g:inventory>263</g:inventory>
       <g:price>16486.36 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x4T</g:mpn>
@@ -10840,7 +10840,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_615480-mla94254820628_102025-o-af14e1ac7ba5a5ce1117955471694189-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>3</g:inventory>
+      <g:inventory>2</g:inventory>
       <g:price>20000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>9002</g:mpn>
@@ -10949,7 +10949,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_992331-mla115653924065_082026-o-5a526faac99cfd01be17955471880054-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>12</g:inventory>
+      <g:inventory>10</g:inventory>
       <g:price>26600.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>portaPatente_BN_x2</g:mpn>
@@ -10988,7 +10988,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_992331-mla115653924065_082026-o-3b9bfdf79687a5325f17955471938266-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>6</g:inventory>
+      <g:inventory>5</g:inventory>
       <g:price>52923.36 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>porta patente</g:mpn>
@@ -11327,7 +11327,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_809951-mla116162341624_092026-o-117f6f149be7c5945917955472540201-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>1665</g:inventory>
+      <g:inventory>1663</g:inventory>
       <g:price>9500.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usb2.0Negro</g:mpn>
@@ -11358,7 +11358,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/mjtools_55009_800x800-0cd2eef90f05ef96f017960523365000-1024-1024.jpg</g:image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>78</g:inventory>
+      <g:inventory>77</g:inventory>
       <g:price>8000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>55009</g:mpn>
@@ -11392,7 +11392,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_684770-mla114847768559_072026-o-81678cb2e0f8aa9e2c17955472637581-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>1059</g:inventory>
+      <g:inventory>1055</g:inventory>
       <g:price>14127.45 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usb-c-ch-2c-n</g:mpn>
@@ -11540,8 +11540,8 @@ Tipo de llave Tubo</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_915432-mla117254275642_102026-o-1b6793844423ccc23817955472953057-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>6</g:inventory>
-      <g:price>49000.00 ARS</g:price>
+      <g:inventory>26</g:inventory>
+      <g:price>55000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>43393</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
@@ -11636,7 +11636,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_918667-mla120296866667_102026-o-b6a253c6d67e25794b17955473132317-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>39</g:inventory>
+      <g:inventory>38</g:inventory>
       <g:price>20580.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>soporteOpticaIzq</g:mpn>
@@ -11697,7 +11697,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_985035-mla120000098184_112026-o-e72159bc765a283e1317955473244676-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>25</g:inventory>
+      <g:inventory>23</g:inventory>
       <g:price>20000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>43403</g:mpn>
@@ -12226,7 +12226,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_802660-mla92605911939_092025-o-60f9ad192442898ccb17955474174718-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>54</g:inventory>
+      <g:inventory>53</g:inventory>
       <g:price>15950.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15366</g:mpn>
@@ -12321,7 +12321,7 @@ Zona: Estamos en San Fernando, Buenos Aires.</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_603966-mla78727686403_082024-o-1f8c9276da8402effb17961771784793-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>8</g:inventory>
+      <g:inventory>7</g:inventory>
       <g:price>22000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>91102-X50</g:mpn>
@@ -12354,7 +12354,7 @@ Zona: Estamos en San Fernando, Buenos Aires.</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_830123-mla109774794782_042026-o-db2ccb6b1ca7bebb3017961771854551-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>4</g:inventory>
+      <g:inventory>3</g:inventory>
       <g:price>38856.48 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>91102-X100</g:mpn>
@@ -13358,7 +13358,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_837665-mla122875322817_122026-o-569cf08612424201d617964048111658-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>90</g:inventory>
+      <g:inventory>89</g:inventory>
       <g:price>14100.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>51226</g:mpn>
@@ -13454,8 +13454,8 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_744920-mla121079753004_122026-o-5cefa9744d472730ba17964048392423-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>20</g:inventory>
-      <g:price>53500.00 ARS</g:price>
+      <g:inventory>60</g:inventory>
+      <g:price>47600.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>56506</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
@@ -13487,7 +13487,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_692403-mla106752356322_022026-o-36fe0af5de1842a2c917861106191765-1024-1024-7b6ae40cef68cc74c617971963104271-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>20</g:inventory>
+      <g:inventory>19</g:inventory>
       <g:price>22000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>56515, 56516</g:mpn>
