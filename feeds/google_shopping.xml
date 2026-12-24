@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Thu, 24 Dec 2026 08:55:02 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 17:17:40 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -6472,7 +6472,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_835456-mla77754767284_072024-o-12d1b02ad45d85380217855075676248-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in_stock</g:availability>
-      <g:price>7000.00 ARS</g:price>
+      <g:price>7026.98 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
       <g:product_type>Mecánica automotriz &gt; Kits de mecánica</g:product_type>
       <g:brand>Ruhlmann</g:brand>
@@ -15625,6 +15625,96 @@ Material: ABS automotriz resistente al sol, la lluvia, el barro y los lavados a 
       <g:product_type>Herramientas y Taller</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
+      <g:shipping>
+        <g:country>AR</g:country>
+        <g:service>Envío Estándar a Domicilio</g:service>
+        <g:price>0.00 ARS</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>51053</g:id>
+      <g:item_group_id>390255702</g:item_group_id>
+      <g:title>Escuadra Multifunción Acero Inoxidable 34,5cm Regla de Medición y Trazado 90° 45° Carpintería</g:title>
+      <g:description>Medí, marcá y verificá ángulos con una sola herramienta: esta escuadra multifunción de acero inoxidable reúne regla graduada, escuadra de 90°, guía de inglete a 45° y plantilla de marcado. Es ideal para carpintería, herrería, durlock y trabajos en obra.
+Características:
+Funciones: regla graduada, escuadra a 90°, inglete a 45° y guía de trazado
+Material: acero inoxidable resistente a golpes, humedad y óxido
+Escala: graduación métrica grabada, fácil de leer y resistente al desgaste
+Apoyo: base firme que calza contra el canto del material y evita deslizamientos al marcar
+Superficies: madera, melamina, perfiles metálicos, caños, chapas y placas de yeso</g:description>
+      <g:link>https://mjtools.com.ar/productos/escuadra-multifuncion-acero-inoxidable-345cm-regla-de-medicion-y-trazado-90-45-carpinteria-1r07i/</g:link>
+      <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_837665-mla122560275216_122026-o-a0d739607726c262cf17981206112024-1024-1024.webp</g:image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_662745-mla124435517045_122026-o-0f875811afc31bc5a917981206114263-1024-1024.webp</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_893867-mla122560217550_122026-o-642bd4c0cad2ab57f517981206116236-1024-1024.webp</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_871103-mla122560100470_122026-o-cc20b6ebc806d2d96717981206117934-1024-1024.jpg</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_848791-mla124435771795_122026-o-977a052ac07d8850d517981206127806-1024-1024.jpg</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_842435-mla124435544993_122026-o-3d7e6623db50d2a83317981206136338-1024-1024.jpg</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>25000.00 ARS</g:price>
+      <g:google_product_category>1167</g:google_product_category>
+      <g:product_type>Herramientas y Taller</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.20 kg</g:shipping_weight>
+      <g:shipping>
+        <g:country>AR</g:country>
+        <g:service>Envío Estándar a Domicilio</g:service>
+        <g:price>6500.00 ARS</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>43417</g:id>
+      <g:item_group_id>390256636</g:item_group_id>
+      <g:title>Kit 100 Fichas Conectoras Rápidas de Cable D2 2 Pines Macho y Hembra Sin Soldadura</g:title>
+      <g:description>Hacé empalmes prolijos, firmes y desmontables en segundos con este kit de 100 fichas conectoras rápidas D2 de 2 vías, sin soldadura ni cinta aisladora. Son ideales para luces auxiliares, tiras LED, alarmas y audio en autos y motos.
+Características:
+Contenido: 100 piezas en total, entre conectores macho y hembra
+Configuración: 2 vías / 2 pines (positivo y negativo)
+Conexión: acople rápido a presión, desmontable sin cortar cables
+Fijación: traba mecánica que evita desconexiones por vibraciones o tirones
+Aislamiento: carcasa termoplástica compacta que protege los contactos contra cortocircuitos</g:description>
+      <g:link>https://mjtools.com.ar/productos/kit-100-fichas-conectoras-rapidas-de-cable-d2-2-pines-macho-y-hembra-sin-soldadura-cs5ek/</g:link>
+      <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_884748-mla122561606048_122026-o-716298437f155df01517981211031380-1024-1024.webp</g:image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_846987-mla124437165097_122026-o-db2fa6f7400377eb6c17981211033753-1024-1024.jpg</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_991998-mla122561640536_122026-o-a02323f1da804b437817981211043487-1024-1024.webp</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_806525-mla124437933175_122026-o-77cf8080f4da6c7dbc17981211045832-1024-1024.jpg</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_896274-mla124437163707_122026-o-ee22c03bb2ebbde4dc17981211054580-1024-1024.webp</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>32000.00 ARS</g:price>
+      <g:google_product_category>1167</g:google_product_category>
+      <g:product_type>Herramientas y Taller</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.70 kg</g:shipping_weight>
+      <g:shipping>
+        <g:country>AR</g:country>
+        <g:service>Envío Estándar a Domicilio</g:service>
+        <g:price>6500.00 ARS</g:price>
+      </g:shipping>
+    </item>
+    <item>
+      <g:id>40554</g:id>
+      <g:item_group_id>390257102</g:item_group_id>
+      <g:title>Kit 100 Fichas Conectoras Rápidas de Cable D2 2 Pines Macho y Hembra Sin Soldadura</g:title>
+      <g:description>Hacé empalmes prolijos, firmes y desmontables en segundos con este kit de 100 fichas conectoras rápidas D2 de 2 vías, sin soldadura ni cinta aisladora. Son ideales para luces auxiliares, tiras LED, alarmas y audio en autos y motos.
+Características:
+Contenido: 100 piezas en total, entre conectores macho y hembra
+Configuración: 2 vías / 2 pines (positivo y negativo)
+Conexión: acople rápido a presión, desmontable sin cortar cables
+Fijación: traba mecánica que evita desconexiones por vibraciones o tirones
+Aislamiento: carcasa termoplástica compacta que protege los contactos contra cortocircuitos</g:description>
+      <g:link>https://mjtools.com.ar/productos/kit-100-fichas-conectoras-rapidas-de-cable-d2-2-pines-macho-y-hembra-sin-soldadura-rln1w/</g:link>
+      <g:image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_910422-mla124435842663_122026-o-d29ba2fd1e169ef3d217981213970128-1024-1024.jpg</g:image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_680166-mla124435938099_122026-o-d79fcaf8c2b130954d17981213979826-1024-1024.jpg</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_719927-mla124435879933_122026-o-68b8f372663817ee5517981213989912-1024-1024.webp</g:additional_image_link>
+      <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_848162-mla124436401033_122026-o-7f02316e14414eab6017981213991883-1024-1024.webp</g:additional_image_link>
+      <g:condition>new</g:condition>
+      <g:availability>in_stock</g:availability>
+      <g:price>187500.00 ARS</g:price>
+      <g:google_product_category>1167</g:google_product_category>
+      <g:product_type>Herramientas y Taller</g:product_type>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:shipping_weight>0.50 kg</g:shipping_weight>
       <g:shipping>
         <g:country>AR</g:country>
         <g:service>Envío Estándar a Domicilio</g:service>

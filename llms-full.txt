@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-24 08:55 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-24 17:17 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (285 ítems activos al 2026-12-24 08:55 UTC)
+## Catálogo Completo en Stock (288 ítems activos al 2026-12-24 17:17 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -301,6 +301,9 @@
 - **Soporte Porta Patente Desmontable Rapido Blanco** (SKU: `PORTAPATENTE_MODNUEVO-BLANCO` | Marca: MJ Tools) — $16,500 ARS (Transf: $14,850 ARS) — En stock — https://mjtools.com.ar/productos/soporte-porta-patente-desmontable-rapido-blanco-1wumd/
 - **Disco De Lija C Velcro 125 Mm Antiempaste G 120 X 100 Un. Mj** (SKU: `91103-X100` | Marca: Ruhlmann) — $48,000 ARS (Transf: $43,200 ARS) — En stock — https://mjtools.com.ar/productos/disco-de-lija-c-velcro-125-mm-antiempaste-g-120-x-100-un-mj-c3sow/
 - **Pinza crimpeadora para terminal MJ Tools Crimpeadora y 1200 Punteras** (SKU: `48105,48108` | Marca: MJ Tools) — $75,000 ARS (Transf: $67,500 ARS) — En stock — https://mjtools.com.ar/productos/pinza-crimpeadora-para-terminal-mj-tools-crimpeadora-y-1200-punteras-v97pg/
+- **Escuadra Multifunción Acero Inoxidable 34,5cm Regla de Medición y Trazado 90° 45° Carpintería** (SKU: `51053` | Marca: MJ Tools) — $25,000 ARS (Transf: $22,500 ARS) — En stock — https://mjtools.com.ar/productos/escuadra-multifuncion-acero-inoxidable-345cm-regla-de-medicion-y-trazado-90-45-carpinteria-1r07i/
+- **Kit 100 Fichas Conectoras Rápidas de Cable D2 2 Pines Macho y Hembra Sin Soldadura** (SKU: `43417` | Marca: MJ Tools) — $32,000 ARS (Transf: $28,800 ARS) — En stock — https://mjtools.com.ar/productos/kit-100-fichas-conectoras-rapidas-de-cable-d2-2-pines-macho-y-hembra-sin-soldadura-cs5ek/
+- **Kit 100 Fichas Conectoras Rápidas de Cable D2 2 Pines Macho y Hembra Sin Soldadura** (SKU: `40554` | Marca: MJ Tools) — $187,500 ARS (Transf: $168,750 ARS) — En stock — https://mjtools.com.ar/productos/kit-100-fichas-conectoras-rapidas-de-cable-d2-2-pines-macho-y-hembra-sin-soldadura-rln1w/
 
 ### Mecánica automotriz > Carpintería y construcción > Accesorios de perforación > Herramientas de Alto Impacto
 - **Kit Adaptador Hexagonal Para Taladro (x3) de 1/4** (SKU: `8574` | Marca: Ruhlmann) — $12,300 ARS (Transf: $11,070 ARS) — En stock — https://mjtools.com.ar/productos/kit-adaptador-hexagonal-p-taladro-3-pc-1-4-ruhlmann/
@@ -319,7 +322,7 @@
 ### Mecánica automotriz > Kits de mecánica
 - **Emulador de Airbag Universal (x2) para Auto y Taller Mecánico** (SKU: `airbag_x2` | Marca: MJ Tools) — $9,000 ARS (Transf: $8,100 ARS) — En stock — https://mjtools.com.ar/productos/emulador-de-airbag-universal-2-unidades-auto-taller-mecanico/
 - **Emulador de Airbag Universal (x6)** (SKU: `airbag_x6` | Marca: MJ Tools) — $21,500 ARS (Transf: $19,350 ARS) — En stock — https://mjtools.com.ar/productos/emulador-de-airbag-universal-x-6-unidades/
-- **Kit Reparacion Rueda Auto Moto Bici (x7)** (SKU: `43707` | Marca: Ruhlmann) — $7,000 ARS (Transf: $6,300 ARS) — En stock — https://mjtools.com.ar/productos/kit-reparacion-rueda-auto-moto-bici-7-pc-ruhlmann/
+- **Kit Reparacion Rueda Auto Moto Bici (x7)** (SKU: `43707` | Marca: Ruhlmann) — $7,027 ARS (Transf: $6,324 ARS) — En stock — https://mjtools.com.ar/productos/kit-reparacion-rueda-auto-moto-bici-7-pc-ruhlmann/
 - **Kit Reparacion Rueda Auto Moto Bici (x9)** (SKU: `43706` | Marca: Ruhlmann) — $14,999 ARS (Transf: $13,499 ARS) — En stock — https://mjtools.com.ar/productos/kit-reparacion-rueda-auto-moto-bici-9-pc-ruhlmann/
 - **Kit de 2 Eslinga Cinta Amarre Con Crique Resist de 700kg - Naranja** (SKU: `90100` | Marca: Ruhlmann) — $32,500 ARS (Transf: $29,250 ARS) — En stock — https://mjtools.com.ar/productos/kit-2-eslinga-cinta-amarre-c-crique-resist-700kg-mj-ruhlman-naranja/
 - **Kit Embudo Carga de Aceite de Motor con 12 Adaptadores Antiderrame - MJ Tools** (SKU: `43408` | Marca: MJ Tools) — $94,000 ARS (Transf: $84,600 ARS) — En stock — https://mjtools.com.ar/productos/kit-embudo-carga-aceite-motor-12-adaptadores-antiderrame-mj-tools/
