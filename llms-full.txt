@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-27 13:25 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-27 18:54 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (281 ítems activos al 2026-12-27 13:25 UTC)
+## Catálogo Completo en Stock (280 ítems activos al 2026-12-27 18:54 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -47,7 +47,9 @@
 - **Terraja Macho Roscar Ext. Int. de 1/2 Modelo Ru56515 Redonda** (SKU: `56515` | Marca: Ruhlmann) — $10,500 ARS (Transf: $9,450 ARS) — En stock — https://mjtools.com.ar/productos/terraja-macho-roscar-ext-int-1-2-modelo-ru56515-ruhlmann-redonda/
 - **Terraja Macho Roscar Ext. Int. de 3/4 Para Taladro** (SKU: `56516` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/terraja-macho-roscar-ext-int-3-4-ruhlmann-para-taladro-mj/
 - **Mini Mandril Taladro Encastre de 1/4 Mechas de 0.3 A 6.5mm** (SKU: `56080` | Marca: Ruhlmann) — $22,000 ARS (Transf: $19,800 ARS) — En stock — https://mjtools.com.ar/productos/mini-mandril-taladro-enc-1-4-mechas-0-3-a-6-5mm-ruhlmann/
-- **Combo x2 Terrajas Macho Roscar Ext. e Int. 1/2 y 3/4 Para Taladro - Ruhlmann** (SKU: `56515, 56516` | Marca: Ruhlmann) — $22,000 ARS (Transf: $19,800 ARS) — En stock — https://mjtools.com.ar/productos/combo-x2-terrajas-macho-roscar-ext-int-1-2-y-3-4-para-taladro-ruhlmann/
+
+### Carpintería y construcción > Accesorios de perforación > Envio Especial 51225
+- **Combo x2 Terrajas Macho Roscar Ext. e Int. 1/2 y 3/4 Para Taladro - Ruhlmann** (SKU: `56515, 56516` | Marca: Ruhlmann) — $29,900 ARS (Transf: $26,910 ARS) — En stock — https://mjtools.com.ar/productos/combo-x2-terrajas-macho-roscar-ext-int-1-2-y-3-4-para-taladro-ruhlmann/
 
 ### Carpintería y construcción > Accesorios de perforación > Mechas Cuadradas
 - **Soporte Para Mecha Cuadrada** (SKU: `56505` | Marca: Ruhlmann) — $48,000 ARS (Transf: $43,200 ARS) — En stock — https://mjtools.com.ar/productos/soporte-para-mecha-cuadrada-ruhlmann-mj/
@@ -152,7 +154,6 @@
 - **Conector Usb-c de Carga para Panel a Presión (Transparente) x1** (SKU: `usbc_x1T` | Marca: MJ Tools) — $5,300 ARS (Transf: $4,770 ARS) — En stock — https://mjtools.com.ar/productos/conector-usb-c-de-carga-para-panel-a-presion-2-cables-negro-transparente/
 - **Conectores Usb-c de Carga para Panel a Presión (Transparente) x10** (SKU: `usbc_x10T` | Marca: MJ Tools) — $44,336 ARS (Transf: $39,902 ARS) — En stock — https://mjtools.com.ar/productos/10-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros-transparente/
 - **Ficha Hembra Dc Con Cable Alimentacion Camara Cctv Led - Negro** (SKU: `fichaH_Cable` | Marca: MJ Tools) — $4,000 ARS (Transf: $3,600 ARS) — En stock — https://mjtools.com.ar/productos/ficha-hembra-dc-con-cable-alimentacion-camara-cctv-led-negro/
-- **Conector Estanco Superseal de 6 Vias Kit Completo Macho Hembra - Negro** (SKU: `ficha_6vias` | Marca: MJ Tools) — $10,500 ARS (Transf: $9,450 ARS) — En stock — https://mjtools.com.ar/productos/conector-estanco-superseal-6-vias-kit-completo-macho-hembra-negro/
 - **Set de Clavija y Borne de Bronce para Soldadora, 13mm - Macho y Hembra** (SKU: `57101` | Marca: Ruhlmann) — $37,940 ARS (Transf: $34,146 ARS) — En stock — https://mjtools.com.ar/productos/set-2-clavija-2-borne-bronce-p-soldadora-13mm-macho-hembra/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x100** (SKU: `USBC_X100N` | Marca: MJ Tools) — $299,700 ARS (Transf: $269,730 ARS) — En stock — https://mjtools.com.ar/productos/100-conectores-usb-c-de-carga-panel-presion-2-cables-negros/
 - **Conectores Usb-c de Carga para Panel a Presión (Negro) x50** (SKU: `usbc_x50T` | Marca: MJ Tools) — $158,039 ARS (Transf: $142,235 ARS) — En stock — https://mjtools.com.ar/productos/50-conectores-usb-c-de-carga-panel-a-presion-2-cables-negros/
@@ -188,9 +189,11 @@
 - **100 Precintos Boton En Forma T De Nylon Tapiceria Automovil - Negro** (SKU: `55011` | Marca: MJ Tools) — $31,000 ARS (Transf: $27,900 ARS) — En stock — https://mjtools.com.ar/productos/100-precintos-boton-en-forma-t-de-nylon-tapiceria-automovil-negro/
 - **Zunchos Metálicos Homocinética 6.3x560mm Set (x10) Abrazadera** (SKU: `55010` | Marca: Ruhlmann) — $11,000 ARS (Transf: $9,900 ARS) — En stock — https://mjtools.com.ar/productos/zunchos-metalicos-homocinetica-6-3x560mm-set-x10u-abrazadera/
 - **Juego de 40 Tuercas Rápidas Cachas Clips Tipo U (m4, M5, M6, M8) - Plateado** (SKU: `15401` | Marca: MJ Tools) — $65,811 ARS (Transf: $59,230 ARS) — En stock — https://mjtools.com.ar/productos/juego-40-tuercas-rapidas-cachas-clips-tipo-u-m4-m5-m6-m8-plateado/
-- **Kit de 630 Grampas Clips Para Autos Y Camionetas + Sacaclip** (SKU: `14000` | Marca: Ruhlmann) — $40,000 ARS (Transf: $36,000 ARS) — En stock — https://mjtools.com.ar/productos/kit-630-grampas-clips-para-autos-y-camionetas-sacaclip-mj/
 - **Kit Clips Para Ordenar Cables En El Motor (x56)** (SKU: `14008` | Marca: Ruhlmann) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/kit-set-clips-p-ordenar-cables-en-el-motor-56pzs-ruhlmann/
 - **Sujetador Alta Calidad Clip Abrazadera Palanca de 170mm de M8** (SKU: `90015` | Marca: Ruhlmann) — $25,000 ARS (Transf: $22,500 ARS) — En stock — https://mjtools.com.ar/productos/sujetador-alta-calidad-clip-abrazadera-palanca-170mm-m8/
+
+### Hardware y ferretería > Tornillería y fijaciones > Envio Especial 51225
+- **Kit de 630 Grampas Clips Para Autos Y Camionetas + Sacaclip** (SKU: `14000` | Marca: Ruhlmann) — $44,900 ARS (Transf: $40,410 ARS) — En stock — https://mjtools.com.ar/productos/kit-630-grampas-clips-para-autos-y-camionetas-sacaclip-mj/
 
 ### Herramientas de mano
 - **Rompe Tuercas de 16-22 Mm** (SKU: `23053` | Marca: Ruhlmann) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/rompe-tuercas-16-a-22mm-extractor-tuercas-oxidadas-taller/
@@ -256,7 +259,9 @@
 - **Escuadra Multiangulo Con Sombrero De Aluminio de 12 Pulgadas Rh - Gris** (SKU: `15502` | Marca: Ruhlmann) — $50,000 ARS (Transf: $45,000 ARS) — En stock — https://mjtools.com.ar/productos/escuadra-multiangulo-con-sombrero-de-aluminio-12-pulgadas-rh-gris/
 - **Escuadra Carpinteria Aluminio Reforzado de 300 x 164 mm de 12 Pulgadas - Plateado** (SKU: `15506` | Marca: Ruhlmann) — $13,450 ARS (Transf: $12,105 ARS) — En stock — https://mjtools.com.ar/productos/escuadra-carpinteria-aluminio-reforzado-300-x-164-mm-12-pulg-plateado/
 - **Sondas Milimetricas Valvula Galgas Auto Moto (x20)** (SKU: `47450` | Marca: Ruhlmann) — $13,000 ARS (Transf: $11,700 ARS) — En stock — https://mjtools.com.ar/productos/sondas-milimetricas-valvula-galgas-auto-moto-20-pzs-ruhlmann/
-- **Nivel Laser Tipo Mouse Lineas En Cruz de 10 Mts Profesional de 90°** (SKU: `55053` | Marca: Ruhlmann) — $34,860 ARS (Transf: $31,374 ARS) — En stock — https://mjtools.com.ar/productos/nivel-laser-tipo-mouse-lineas-en-cruz-10-mts-profesional-90/
+
+### Herramientas de mano > Niveles y medición > Envio Especial 51225
+- **Nivel Laser Tipo Mouse Lineas En Cruz de 10 Mts Profesional de 90°** (SKU: `55053` | Marca: Ruhlmann) — $39,900 ARS (Transf: $35,910 ARS) — En stock — https://mjtools.com.ar/productos/nivel-laser-tipo-mouse-lineas-en-cruz-10-mts-profesional-90/
 
 ### Herramientas de mano > Pinzas y extractores
 - **Juego de Extractor De Mecha Tornillo Roto (x4)** (SKU: `23051` | Marca: Ruhlmann) — $28,000 ARS (Transf: $25,200 ARS) — En stock — https://mjtools.com.ar/productos/juego-extractor-de-mecha-tornillo-roto-4-pzas-ruhlmann-mj/
