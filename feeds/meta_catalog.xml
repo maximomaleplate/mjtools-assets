@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Meta Commerce</title>
     <link>https://mjtools.com.ar</link>
     <description>Catálogo oficial sincronizado desde Tiendanube para Facebook, Instagram y Meta Ads.</description>
-    <lastBuildDate>Tue, 29 Dec 2026 02:59:49 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:38:03 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -7731,7 +7731,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_736942-mla113035888907_062026-o-71cac0435da0b8b6eb17859405927165-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>5</g:inventory>
+      <g:inventory>4</g:inventory>
       <g:price>39900.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>55053</g:mpn>
@@ -9316,7 +9316,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_941013-mla111696592247_052026-o-b334ca932e2e43c60917867161425161-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>13</g:inventory>
+      <g:inventory>12</g:inventory>
       <g:price>39500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>6702</g:mpn>
@@ -13486,8 +13486,8 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_997076-mla107653049561_022026-o-525776e82c1ed9252a17858558358278-1024-1024-b1491e47d047f28e0c17971963096329-1024-1024.jpg</g:additional_image_link>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_692403-mla106752356322_022026-o-36fe0af5de1842a2c917861106191765-1024-1024-7b6ae40cef68cc74c617971963104271-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
-      <g:availability>in stock</g:availability>
-      <g:inventory>2</g:inventory>
+      <g:availability>out of stock</g:availability>
+      <g:inventory>0</g:inventory>
       <g:price>29900.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>56515, 56516</g:mpn>
