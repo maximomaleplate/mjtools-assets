@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-29 12:38 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-29 21:15 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (275 ítems activos al 2026-12-29 12:38 UTC)
+## Catálogo Completo en Stock (275 ítems activos al 2026-12-29 21:15 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -46,6 +46,9 @@
 - **Piedra Repuesto Para Afilador De Mechas Y Brocas Universal Chicle - Rosa** (SKU: `8701` | Marca: Ruhlmann) — $6,800 ARS (Transf: $6,120 ARS) — En stock — https://mjtools.com.ar/productos/piedra-repuesto-para-afilador-de-mechas-y-brocas-universal-rosa-chicle/
 - **Terraja Macho Roscar Ext. Int. de 1/2 Modelo Ru56515 Redonda** (SKU: `56515` | Marca: Ruhlmann) — $10,500 ARS (Transf: $9,450 ARS) — En stock — https://mjtools.com.ar/productos/terraja-macho-roscar-ext-int-1-2-modelo-ru56515-ruhlmann-redonda/
 - **Terraja Macho Roscar Ext. Int. de 3/4 Para Taladro** (SKU: `56516` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/terraja-macho-roscar-ext-int-3-4-ruhlmann-para-taladro-mj/
+
+### Carpintería y construcción > Accesorios de perforación > Envio Especial 51225
+- **Combo x2 Terrajas Macho Roscar Ext. e Int. 1/2 y 3/4 Para Taladro - Ruhlmann** (SKU: `56515, 56516` | Marca: Ruhlmann) — $29,900 ARS (Transf: $26,910 ARS) — En stock — https://mjtools.com.ar/productos/combo-x2-terrajas-macho-roscar-ext-int-1-2-y-3-4-para-taladro-ruhlmann/
 
 ### Carpintería y construcción > Accesorios de perforación > Mampostería
 - **Mini Mandril Taladro Encastre de 1/4 Mechas de 0.3 A 6.5mm** (SKU: `56080` | Marca: Ruhlmann) — $22,000 ARS (Transf: $19,800 ARS) — En stock — https://mjtools.com.ar/productos/mini-mandril-taladro-enc-1-4-mechas-0-3-a-6-5mm-ruhlmann/
@@ -246,7 +249,6 @@
 - **Juego de Llaves L Torx Tamper Extra Larg (x9) - Negro** (SKU: `30601` | Marca: Ruhlmann) — $18,000 ARS (Transf: $16,200 ARS) — En stock — https://mjtools.com.ar/productos/juego-de-llaves-l-torx-tumper-extra-larg-9-pzas-mj-ruhlmann-negro/
 - **Llave Saca Filtro De Aceites Cromada de 3 Garras** (SKU: `39005` | Marca: Ruhlmann) — $24,000 ARS (Transf: $21,600 ARS) — En stock — https://mjtools.com.ar/productos/llave-saca-filtro-de-aceites-cromada-3-garras-ruhlmann-mj/
 - **Llave Plana Combinada de 8-10 Mm Tensor Poly-v** (SKU: `43194` | Marca: Ruhlmann) — $18,000 ARS (Transf: $16,200 ARS) — En stock — https://mjtools.com.ar/productos/llave-plana-combinada-8-10-mm-tensor-poly-v-ruhlmann-mj/
-- **Adaptador Extensor De Llave Universal Encastre de 1/2 Pulgada** (SKU: `43212` | Marca: Ruhlmann) — $11,500 ARS (Transf: $10,350 ARS) — En stock — https://mjtools.com.ar/productos/adaptador-extensor-de-llave-universal-encastre-1-2-pulgada/
 - **Set de 5 Llaves Estriadas Largas Polea Tensores Poly V** (SKU: `43015` | Marca: Ruhlmann) — $100,000 ARS (Transf: $90,000 ARS) — En stock — https://mjtools.com.ar/productos/set-5-llaves-estriadas-largas-polea-tensores-poly-v-rulhmann/
 - **Sacafiltro A Fleje de 65-100mm** (SKU: `39016` | Marca: Ruhlmann) — $14,000 ARS (Transf: $12,600 ARS) — En stock — https://mjtools.com.ar/productos/sacafiltro-a-fleje-ruhlmann-65-100mm/
 - **Llave Saca Filtro Aceite Cadena Profesional Sacafiltro** (SKU: `39015` | Marca: Ruhlmann) — $21,000 ARS (Transf: $18,900 ARS) — En stock — https://mjtools.com.ar/productos/llave-saca-filtro-aceite-cadena-profesional-sacafiltro-mj/
