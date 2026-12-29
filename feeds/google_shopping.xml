@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Google Shopping</title>
     <link>https://mjtools.com.ar</link>
     <description>Herramientas profesionales, mecánica, ferretería industrial e insumos de taller - MJ TOOLS Argentina.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 19:06:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:59:49 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -41,7 +41,7 @@ Garantía 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>22000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15357</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -456,7 +456,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>10000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>38049</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -678,7 +678,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>10000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8510</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -725,7 +725,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>19000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8533</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -773,7 +773,7 @@ Garantía 10 días</g:description>
       <g:availability>out_of_stock</g:availability>
       <g:price>7500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15361</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -1030,7 +1030,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>out_of_stock</g:availability>
       <g:price>9500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8506</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -1273,7 +1273,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>22500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15304</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -1308,7 +1308,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>8611.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8511</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -1696,7 +1696,7 @@ Ancho 26 cm</g:description>
       <g:availability>out_of_stock</g:availability>
       <g:price>50000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>58006</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -2100,7 +2100,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>13561.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
       <g:shipping>
@@ -2237,7 +2237,7 @@ Garantía 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>27500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8519</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -2325,7 +2325,7 @@ Garantía 15 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>38900.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>21021</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -2919,7 +2919,7 @@ Garantía 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>14500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15393</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -2966,7 +2966,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>19000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8535</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -4352,7 +4352,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>4600.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8527</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -4546,7 +4546,7 @@ Garantía 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>22500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8518</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -5258,7 +5258,7 @@ Garantía 10 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>8500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15350</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -6789,7 +6789,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>28000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15372</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -6896,7 +6896,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>32000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15371</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -7213,7 +7213,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>12000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15356</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -7393,7 +7393,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>25000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15382</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -7669,7 +7669,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>24500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>51221</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -7902,7 +7902,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>61752.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>58027</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -7955,7 +7955,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>12500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8500</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -8129,7 +8129,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>11500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15601</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -8370,7 +8370,7 @@ Garantía 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>30000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8516</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -8691,7 +8691,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>10500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15600</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -8788,7 +8788,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>19500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15303</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -8834,7 +8834,7 @@ Garantía 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>23500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8502</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -9262,7 +9262,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>23200.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15603</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -9451,7 +9451,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>22000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Accesorios de perforación</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Accesorios de perforación &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>56080</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -9662,7 +9662,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>13999.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15602</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -10066,7 +10066,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>22500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15359</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -10278,7 +10278,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>out_of_stock</g:availability>
       <g:price>32500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>25503</g:mpn>
       <g:shipping_weight>0.50 kg</g:shipping_weight>
@@ -11399,7 +11399,7 @@ Garantía 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>30000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Envio Especial 51225</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Envio Especial 51225 &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>51225</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
@@ -12196,7 +12196,7 @@ Garantía 30 días</g:description>
       <g:availability>out_of_stock</g:availability>
       <g:price>10000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
@@ -12235,7 +12235,7 @@ Garantía 30 días</g:description>
       <g:availability>out_of_stock</g:availability>
       <g:price>11500.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
@@ -13190,7 +13190,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>54000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
@@ -13353,7 +13353,7 @@ Garantía 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>24750.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8518</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
@@ -13399,7 +13399,7 @@ Garantía 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>31350.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8516</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
@@ -14200,7 +14200,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>25628.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>DISCO_GRANITO</g:mpn>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
@@ -14296,7 +14296,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>in_stock</g:availability>
       <g:price>25700.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.03 kg</g:shipping_weight>
       <g:shipping>
@@ -14715,7 +14715,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:availability>out_of_stock</g:availability>
       <g:price>12000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.25 kg</g:shipping_weight>
       <g:shipping>
@@ -14762,7 +14762,7 @@ Garantía 30 días</g:description>
       <g:availability>out_of_stock</g:availability>
       <g:price>11000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Accesorios de perforación</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Accesorios de perforación &gt; Mampostería</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.20 kg</g:shipping_weight>
       <g:shipping>
@@ -15230,7 +15230,7 @@ Grano 100.
       <g:availability>in_stock</g:availability>
       <g:price>14000.00 ARS</g:price>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Herramientas y Taller</g:product_type>
+      <g:product_type>Mampostería</g:product_type>
       <g:identifier_exists>no</g:identifier_exists>
       <g:shipping_weight>0.40 kg</g:shipping_weight>
       <g:shipping>

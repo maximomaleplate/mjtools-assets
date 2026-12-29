@@ -4,7 +4,7 @@
     <title>MJ TOOLS - Catálogo Oficial Meta Commerce</title>
     <link>https://mjtools.com.ar</link>
     <description>Catálogo oficial sincronizado desde Tiendanube para Facebook, Instagram y Meta Ads.</description>
-    <lastBuildDate>Mon, 28 Dec 2026 19:06:47 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 02:59:49 +0000</lastBuildDate>
     <item>
       <g:id>15357</g:id>
       <g:item_group_id>346823128</g:item_group_id>
@@ -39,12 +39,12 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_884712-mla75632577234_042024-o-321f55cb117581a99c17798912574861-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>7</g:inventory>
+      <g:inventory>6</g:inventory>
       <g:price>22000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15357</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>25003</g:id>
@@ -409,7 +409,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>38049</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>usb_negro</g:id>
@@ -608,7 +608,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8510</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>8533</g:id>
@@ -645,12 +645,12 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_769418-mla107442847859_022026-o-1ac6a4aaeee6b4159317798971606467-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>128</g:inventory>
+      <g:inventory>127</g:inventory>
       <g:price>19000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8533</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>15361</g:id>
@@ -693,7 +693,7 @@ Garantía 10 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15361</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>44010</g:id>
@@ -920,7 +920,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8506</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>8507</g:id>
@@ -1138,7 +1138,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15304</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>8511</g:id>
@@ -1168,7 +1168,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8511</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>51203</g:id>
@@ -1511,7 +1511,7 @@ Ancho 26 cm</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>58006</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>51502</g:id>
@@ -1870,7 +1870,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>15301</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>91103-X50</g:id>
@@ -1994,7 +1994,7 @@ Garantía 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8519</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>21014</g:id>
@@ -2073,7 +2073,7 @@ Garantía 15 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>21021</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>51000</g:id>
@@ -2597,7 +2597,7 @@ Garantía 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15393</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>8535</g:id>
@@ -2639,7 +2639,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8535</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>30505</g:id>
@@ -3876,7 +3876,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8527</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>llavetapon</g:id>
@@ -4052,7 +4052,7 @@ Garantía 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8518</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>75000</g:id>
@@ -4528,7 +4528,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_901470-mla111016485646_052026-o-1f9970660dd5e0c6ac17842962254209-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>202</g:inventory>
+      <g:inventory>201</g:inventory>
       <g:price>21832.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x5T</g:mpn>
@@ -4568,7 +4568,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_760426-mla111989001315_052026-o-3d4bb18c722b38c89017842962341053-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>506</g:inventory>
+      <g:inventory>504</g:inventory>
       <g:price>9489.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x2T</g:mpn>
@@ -4609,7 +4609,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_801120-mla111990336271_052026-o-e97aeddf1d230b74c417842962428134-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>337</g:inventory>
+      <g:inventory>336</g:inventory>
       <g:price>13306.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x3T</g:mpn>
@@ -4650,7 +4650,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_856633-mla111989093175_052026-o-7653d8397f96670f7b17842962512827-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>1012</g:inventory>
+      <g:inventory>1008</g:inventory>
       <g:price>5300.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x1T</g:mpn>
@@ -4697,7 +4697,7 @@ Garantía 10 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15350</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>usbc_x10T</g:id>
@@ -4732,7 +4732,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_977481-mla111989922267_052026-o-9a590af10b93eaf38817842994234558-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>101</g:inventory>
+      <g:inventory>100</g:inventory>
       <g:price>44336.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x10T</g:mpn>
@@ -6078,7 +6078,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15372</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>90014</g:id>
@@ -6175,7 +6175,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15371</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>30250</g:id>
@@ -6458,7 +6458,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15356</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>56507</g:id>
@@ -6618,7 +6618,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15382</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>23052</g:id>
@@ -6710,7 +6710,7 @@ Garantía Sin garantía</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_890586-mla83780830494_042025-f-c07c6d0e1d38bf2afd17857667594881-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>66</g:inventory>
+      <g:inventory>65</g:inventory>
       <g:price>44900.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>14000</g:mpn>
@@ -6859,7 +6859,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>51221</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>26701</g:id>
@@ -7067,7 +7067,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>58027</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>8500</g:id>
@@ -7115,7 +7115,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8500</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>ficha_2_vias_cat</g:id>
@@ -7270,7 +7270,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15601</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>34107</g:id>
@@ -7487,7 +7487,7 @@ Garantía 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8516</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Compatibles Dremel &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>2705</g:id>
@@ -7770,12 +7770,12 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_641573-mla112721118120_062026-o-c6207c5e419f37ea7917859406005185-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>20</g:inventory>
+      <g:inventory>19</g:inventory>
       <g:price>10500.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15600</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>24021</g:id>
@@ -7862,7 +7862,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15303</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>8502</g:id>
@@ -7903,7 +7903,7 @@ Garantía 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8502</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas</g:product_type>
+      <g:product_type>Minitorno y accesorios &gt; Fresas y puntas &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>USBC_X100N</g:id>
@@ -8285,7 +8285,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15603</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>conector_rapido_2vias_x50</g:id>
@@ -8457,7 +8457,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>56080</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Accesorios de perforación</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Accesorios de perforación &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>15366</g:id>
@@ -8645,7 +8645,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15602</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>90015</g:id>
@@ -9007,7 +9007,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>15359</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>USBC_X1B</g:id>
@@ -9196,7 +9196,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>25503</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>51500</g:id>
@@ -9851,7 +9851,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_959271-mla86417101235_062025-o-223747284afa7d983317955469973832-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>7</g:inventory>
+      <g:inventory>6</g:inventory>
       <g:price>14375.68 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>43014</g:mpn>
@@ -10165,12 +10165,12 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_815851-mla93311889835_092025-o-bf403d70efb09612f917955470519257-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>127</g:inventory>
+      <g:inventory>126</g:inventory>
       <g:price>30000.00 ARS</g:price>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>51225</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Envio Especial 51225</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Envio Especial 51225 &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>portapatente_N</g:id>
@@ -10691,7 +10691,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_684963-mla111990304815_052026-o-1f20d359982e063d0717955471448945-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>253</g:inventory>
+      <g:inventory>252</g:inventory>
       <g:price>16486.36 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usbc_x4T</g:mpn>
@@ -10880,7 +10880,7 @@ Garantía 30 días</g:description>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>soporteAmoladoraAngular</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>soporteParedAmoladora</g:id>
@@ -10915,7 +10915,7 @@ Garantía 30 días</g:description>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>soporteParedAmoladora</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>portaPatente_BN_x2</g:id>
@@ -11392,7 +11392,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_684770-mla114847768559_072026-o-81678cb2e0f8aa9e2c17955472637581-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>1012</g:inventory>
+      <g:inventory>1008</g:inventory>
       <g:price>14127.45 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>usb-c-ch-2c-n</g:mpn>
@@ -11697,7 +11697,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_985035-mla120000098184_112026-o-e72159bc765a283e1317955473244676-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>13</g:inventory>
+      <g:inventory>12</g:inventory>
       <g:price>20000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>43403</g:mpn>
@@ -11770,7 +11770,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>6962</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Mechas y brocas</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Mechas y brocas &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>30026</g:id>
@@ -11917,7 +11917,7 @@ Garantía 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8518</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>8516-1645846785</g:id>
@@ -11958,7 +11958,7 @@ Garantía 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>8516</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>USBC_X10T</g:id>
@@ -11988,7 +11988,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_892866-mla114845991469_072026-o-5c022edd32351517db17955473772171-1024-1024.jpg</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>101</g:inventory>
+      <g:inventory>100</g:inventory>
       <g:price>44000.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>USBC_X10T</g:mpn>
@@ -12666,7 +12666,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>Ruhlmann</g:brand>
       <g:mpn>DISCO_GRANITO</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>51002</g:id>
@@ -12752,7 +12752,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>DISCO_GRANITONEGRO</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Discos de corte</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Discos de corte &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>43150</g:id>
@@ -13123,7 +13123,7 @@ Garantía Garantía de fábrica: 30 días</g:description>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>8561</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Discos para amoladora &gt; Accesorios para discos</g:product_type>
+      <g:product_type>Discos para amoladora &gt; Accesorios para discos &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>COLECTORPOLVO</g:id>
@@ -13166,7 +13166,7 @@ Garantía 30 días</g:description>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>COLECTORPOLVO</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Carpintería y construcción &gt; Accesorios de perforación</g:product_type>
+      <g:product_type>Carpintería y construcción &gt; Accesorios de perforación &gt; Mampostería</g:product_type>
     </item>
     <item>
       <g:id>FICHA_2VIAS</g:id>
@@ -13454,7 +13454,7 @@ Garantía 30 días</g:description>
       <g:additional_image_link>https://dcdn-us.mitiendanube.com/stores/005/441/529/products/d_744920-mla121079753004_122026-o-5cefa9744d472730ba17964048392423-1024-1024.webp</g:additional_image_link>
       <g:condition>new</g:condition>
       <g:availability>in stock</g:availability>
-      <g:inventory>59</g:inventory>
+      <g:inventory>58</g:inventory>
       <g:price>47600.00 ARS</g:price>
       <g:brand>MJ Tools</g:brand>
       <g:mpn>56506</g:mpn>
@@ -13583,7 +13583,7 @@ Grano 100.
       <g:brand>MJ Tools</g:brand>
       <g:mpn>15374</g:mpn>
       <g:google_product_category>1167</g:google_product_category>
-      <g:product_type>Herramientas y Taller</g:product_type>
+      <g:product_type>Mampostería</g:product_type>
     </item>
     <item>
       <g:id>PORTAPATENTE_MODNUEVO-BLANCO</g:id>
