@@ -23,7 +23,7 @@
 
 ## Integración para Agentes de IA (MCP y Feeds de Catálogo)
 - **Storefront MCP Público (Streamable HTTP JSON-RPC 2.0, sin autenticación):** `https://mjtools.com.ar/api/mcp` — Herramientas: `search_products`, `get_cart`, `update_cart`, `get_shipping_methods`, `get_payment_methods`, `get_promotions`, `get_order_status`.
-- **Catálogo completo para LLMs (actualizado 2026-12-29 21:15 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
+- **Catálogo completo para LLMs (actualizado 2026-12-30 02:43 UTC):** https://maximomaleplate.github.io/mjtools-assets/llms-full.txt
 - **OpenAI Product Feed (JSONL.gz):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.jsonl.gz
 - **OpenAI Product Feed (CSV):** https://maximomaleplate.github.io/mjtools-assets/feeds/openai_product_feed.csv
 - **Google Shopping / Perplexity / Microsoft Feed (XML):** https://maximomaleplate.github.io/mjtools-assets/feeds/google_shopping.xml
@@ -34,7 +34,7 @@
 - [Cambios y Devoluciones](https://mjtools.com.ar/cambios-y-devoluciones/): 30 días de cobertura y botón de arrepentimiento.
 - [Catálogo completo](https://mjtools.com.ar/productos/): Listado de todas las herramientas disponibles.
 
-## Catálogo Completo en Stock (275 ítems activos al 2026-12-29 21:15 UTC)
+## Catálogo Completo en Stock (274 ítems activos al 2026-12-30 02:43 UTC)
 
 ### Carpintería y construcción
 - **Mecha Escalonada Baño Titanio 4 - 12 Milímetros** (SKU: `51500` | Marca: Ruhlmann) — $12,500 ARS (Transf: $11,250 ARS) — En stock — https://mjtools.com.ar/productos/mecha-escalonada-bano-titanio-4-12-milimetros-22vzl/
@@ -205,7 +205,6 @@
 ### Herramientas de mano
 - **Rompe Tuercas de 16-22 Mm** (SKU: `23053` | Marca: Ruhlmann) — $26,000 ARS (Transf: $23,400 ARS) — En stock — https://mjtools.com.ar/productos/rompe-tuercas-16-a-22mm-extractor-tuercas-oxidadas-taller/
 - **Emulador De Airbag Cinturones Detonados Diagnóstico Auto Negra - Air Electronic Ing** (SKU: `airbag_x1` | Marca: MJ Tools) — $5,000 ARS (Transf: $4,500 ARS) — En stock — https://mjtools.com.ar/productos/emulador-de-airbag-cinturones-detonados-diagnostico-auto-negra-air-electronic-ing-1sojk/
-- **Goniómetro Angular Encastre 1/2 Torquiemetro** (SKU: `43014` | Marca: Ruhlmann) — $14,376 ARS (Transf: $12,938 ARS) — En stock — https://mjtools.com.ar/productos/goniometro-angular-encastre-1-2-torquiemetro-1tt40/
 - **Emulador De Airbag Universal (x 4 Unidades) Modulo Auto** (SKU: `airbag_x4` | Marca: MJ Tools) — $17,000 ARS (Transf: $15,300 ARS) — En stock — https://mjtools.com.ar/productos/emulador-de-airbag-universal-x-4-unidades-modulo-auto-1dxcq/
 - **Set Hoja Curva Para Sierra Caladora 5pzs T142hb** (SKU: `18502` | Marca: Ruhlmann) — $23,000 ARS (Transf: $20,700 ARS) — En stock — https://mjtools.com.ar/productos/set-hoja-curva-para-sierra-caladora-5pzs-t142hb-1eg4i/
 - **Tapa Filtro Aire Alto Flujo Snorkel Royal Enfield 650 - Royal Enfield** (SKU: `FiltroAireRE650` | Marca: MJ Tools) — $15,939 ARS (Transf: $14,345 ARS) — En stock — https://mjtools.com.ar/productos/tapa-filtro-aire-alto-flujo-snorkel-royal-enfield-650-royal-enfield-1ga1c/
